@@ -1,8 +1,8 @@
 {
   "title": "Voyager 1 is now a full light-day from home",
   "description": "On November 18th, 2026, Voyager 1 became the first spacecraft to be one light-day from Earth: about 25.9 billion kilometers.",
+  "hashtags": ["#space", "#voyager1", "#shorts"],
   "tags": ["voyager 1", "space", "nasa", "light day", "astronomy", "facts", "shorts"],
-  "category": "28",
   "voice": "am_michael",
   "palette": { "bg": "#0B1026", "ink": "#F4EFE1", "accent": "#FFB627", "muted": "#5B6BA8" },
   "sources": [

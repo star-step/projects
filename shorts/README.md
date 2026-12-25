@@ -1,6 +1,6 @@
 # Shorts
 
-Makes one narrated, captioned video a day for each channel and publishes it to YouTube. A scheduled Claude session per channel follows
+Makes one narrated, captioned video a day for each channel and delivers it on Telegram, ready to upload to YouTube. A scheduled Claude session per channel follows
 [the daily-short skill](../.claude/skills/daily-short/SKILL.md): it researches, writes and draws; the scripts here do the rest.
 
 | File | Job |
@@ -10,24 +10,16 @@ Makes one narrated, captioned video a day for each channel and publishes it to Y
 | `channels/<channel>/videos/<slug>/` | One video: `script.json` (words, sources, sounds) and `Scenes.tsx` (drawings) |
 | `voice.py` | Narration, sound effects, and the timing of every word |
 | `make.sh` | Voice, render, loudness, contact sheet |
-| `youtube.py` | List and upload |
+| `telegram.py` | Send the video, title, description and keywords to the channel's topic |
 
-YouTube is the record of what has been published, so nothing needs to be saved between runs.
+The `videos` folders are the record of what has been covered.
 
-## YouTube access
+## Telegram
 
-Once:
-
-1. In [Google Cloud](https://console.cloud.google.com), create a project and enable **YouTube Data API v3**.
-2. Set up the OAuth consent screen as **External**, then set its publishing status to **In production**. In "Testing", access ends after 7 days.
-3. Create an OAuth client of type **Web application** with the redirect URI `https://developers.google.com/oauthplayground`.
-4. Save the client in the cloud environment as a network secret for `oauth2.googleapis.com`, type username and password: the client ID is the username, the client secret is the password.
-
-For each channel:
-
-5. In the [OAuth Playground](https://developers.google.com/oauthplayground), open the settings, tick **Use your own OAuth credentials** and enter the client. Authorise these scopes, choosing the channel when Google asks, then exchange the code for tokens:
-   `https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly`
-6. Save the refresh token in the cloud environment's settings as `YOUTUBE_REFRESH_TOKEN_<CHANNEL>`, for example `YOUTUBE_REFRESH_TOKEN_FACTS`.
+1. In Telegram, message **@BotFather**, send `/newbot`, and copy the token.
+2. Create a group, turn on **Topics** in its settings, and add the bot as an admin that may **Manage topics**.
+3. Save the token in the cloud environment's settings as the environment variable `TELEGRAM_BOT_TOKEN`.
+4. Within 24 hours, run `.venv/bin/python telegram.py setup`. It creates one topic per channel and writes `topics.json`, to be committed.
 
 ## Licences
 

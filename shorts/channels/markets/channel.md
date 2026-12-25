@@ -6,4 +6,4 @@
 - **Never:** tell anyone to buy, sell or hold, forecast a price, or name a stock as a beneficiary. Never take a side in a conflict or an election. If the facts are still moving, choose another event.
 - **Look:** a briefing board: map, pins, arrows, one chart (read `skills/lemo-opuscar/styles/briefing-board/STYLE.md`). Every chart uses real numbers and a labelled axis.
 - **Description:** add the line `For information only. Not investment advice.`
-- **Voice:** `bm_daniel`. **Category:** 25.
+- **Voice:** `bm_daniel`.

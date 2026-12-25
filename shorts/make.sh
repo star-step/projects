@@ -8,7 +8,7 @@ mkdir -p build
 
 .venv/bin/python voice.py "$video"
 npx tsc
-npx remotion render src/index.ts Short build/raw.mp4 --codec h264 --crf 18 --concurrency 100% --gl swangle --log error \
+timeout 900 npx remotion render src/index.ts Short build/raw.mp4 --codec h264 --crf 18 --concurrency 100% --gl swangle --log error \
   --browser-executable /opt/pw-browsers/chromium_headless_shell --chrome-mode headless-shell
 
 ffmpeg -v error -y -i build/raw.mp4 -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 -c:a aac -b:a 192k \

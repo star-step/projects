@@ -5,3 +5,4 @@ build/
 public/
 src/current.ts
 skills/
+__pycache__/

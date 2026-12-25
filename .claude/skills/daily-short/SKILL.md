@@ -1,19 +1,17 @@
 ---
 name: daily-short
-description: Make one narrated, captioned vertical video for one of the channels in shorts/channels, from research to a published YouTube Short. Use for the scheduled daily videos, or when asked to make or publish a video for a channel.
+description: Make one narrated, captioned vertical video for one of the channels in shorts/channels, from research to a finished YouTube Short delivered on Telegram. Use for the scheduled daily videos, or when asked to make a video for a channel.
 ---
 
 # Daily short
 
-One run makes and publishes one video for the channel named in the request. Work in `shorts/`. Any command that fails stops the run: report the error, and do not publish.
+One run makes one video for the channel named in the request and delivers it on Telegram, where the owner uploads it by hand. Work in `shorts/`. Any command that fails stops the run: report the error, and do not send the video.
 
 ## 1. Set up
 
-Run `./setup.sh`, then `.venv/bin/python youtube.py list <channel>`. The list is the record of what has been covered. If its newest video was published today (UTC), stop: today is done.
+Look in `channels/<channel>/videos/`: it is the record of what has been covered. If a folder there starts with today's date (UTC), stop: today is done. Otherwise run `./setup.sh`.
 
 Read `channels/<channel>/channel.md`. It sets the subject, the look, the voice and any extra rules, and it wins over this file where they differ.
-
-Use the views to learn: name what the best and the worst videos of the last month have in common, and lean towards the first. With fewer than ten videos, ignore the views.
 
 ## 2. Find the subject
 
@@ -29,7 +27,9 @@ Leave out: medical, legal or investment advice, accusations about living people,
 
 ## 3. Write `channels/<channel>/videos/<slug>/script.json`
 
-Copy the shape of `channels/facts/videos/voyager-light-day/script.json`.
+The slug is the date and the subject: `2026-12-25-voyager-light-day`.
+
+Copy the shape of `channels/facts/videos/2026-12-25-voyager-light-day/script.json`.
 
 - 5 to 7 scenes, 90 to 130 words in total, for 30 to 50 seconds. One idea a scene.
 - The first sentence is the surprise itself. No greeting, no "did you know". Write five openings, rank them with `python3 -I skills/instagram-agent-skill/skills/ig-reel/hookscore.py --hook "..."`, and use the score to drop weak ones, not to pick a false one.
@@ -37,6 +37,7 @@ Copy the shape of `channels/facts/videos/voyager-light-day/script.json`.
 - Write what should be said: `5 billion dollars`, `40 percent`, `US`. Symbols and abbreviations with full stops are rejected.
 - `sources`: every link used, and which claim it supports. These go in the description.
 - `title`: under 60 characters, true, and no stronger than the sources.
+- `hashtags`: three to five, the most specific first. `tags`: eight to fifteen search phrases a viewer would type.
 - `palette`: chosen for this subject. Text needs strong contrast with `bg`.
 - `sfx`: two to five in the whole video, each on the word where something happens on screen. Ask for plain things ("a soft whoosh", "a camera shutter"). An unknown sound is an error: choose another.
 
@@ -54,14 +55,15 @@ Follow the look in `channel.md`. The style guides it names describe materials, t
 
 ## 5. Render and check
 
-Run `./make.sh <channel>/<slug>`, then look at `build/<slug>.jpg` (one frame every 3 seconds) and at single frames of any scene with movement:
+Run `./make.sh <channel>/<slug>` (never two renders at once: they block each other), then look at `build/<slug>.jpg` (one frame every 3 seconds) and at single frames of any scene with movement:
 
 `ffmpeg -v error -y -ss 7 -i build/<slug>.mp4 -frames:v 1 build/check.png`
 
 Fix and render again until: nothing overlaps or is cut off at any point in a movement, no scene is empty, every drawing is recognisable, and every number on screen matches the narration and the sources.
 
-## 6. Publish
+## 6. Deliver
 
-Run `.venv/bin/python youtube.py upload <channel>/<slug>`. It publishes publicly and prints the link. Run it once: if it fails part way, look at `youtube.py list <channel>` before anything else.
+1. Run `.venv/bin/python telegram.py send <channel>/<slug>`, once.
+2. Commit the video's folder, and only that, then `git pull --rebase` and `git push` to the current branch. This is what keeps tomorrow's run from repeating the subject.
 
-Finish by reporting the link, the subject in one sentence, and the sources. If the link says anything but `public`, say so first.
+Finish by reporting the title, the subject in one sentence, and the sources. If the video was sent but the push failed, say so first.

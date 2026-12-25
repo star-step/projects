@@ -4,4 +4,4 @@
 - **Shape:** the number first, then the decision that caused it, then the lesson in one line.
 - **Sources:** filings, court records, books or major business press. No accusation beyond what a court or a regulator found. No investment advice.
 - **Look:** a spreadsheet that comes alive: cells, sums, charts that grow out of rows (read `skills/lemo-opuscar/styles/spreadsheet/STYLE.md`).
-- **Voice:** `am_fenrir`. **Category:** 27.
+- **Voice:** `am_fenrir`.
