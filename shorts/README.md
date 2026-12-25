@@ -1,0 +1,36 @@
+# Shorts
+
+Makes one narrated, captioned video a day for each channel and publishes it to YouTube. A scheduled Claude session per channel follows
+[the daily-short skill](../.claude/skills/daily-short/SKILL.md): it researches, writes and draws; the scripts here do the rest.
+
+| File | Job |
+|---|---|
+| `setup.sh` | Install dependencies, the Kokoro voice model, and pinned copies of the skills used |
+| `channels/<channel>/channel.md` | What the channel covers, its look, voice and rules |
+| `channels/<channel>/videos/<slug>/` | One video: `script.json` (words, sources, sounds) and `Scenes.tsx` (drawings) |
+| `voice.py` | Narration, sound effects, and the timing of every word |
+| `make.sh` | Voice, render, loudness, contact sheet |
+| `youtube.py` | List and upload |
+
+YouTube is the record of what has been published, so nothing needs to be saved between runs.
+
+## YouTube access
+
+Once:
+
+1. In [Google Cloud](https://console.cloud.google.com), create a project and enable **YouTube Data API v3**.
+2. Set up the OAuth consent screen as **External**, then set its publishing status to **In production**. In "Testing", access ends after 7 days.
+3. Create an OAuth client of type **Web application** with the redirect URI `https://developers.google.com/oauthplayground`.
+4. Save the client in the cloud environment as a network secret for `oauth2.googleapis.com`, type username and password: the client ID is the username, the client secret is the password.
+
+For each channel:
+
+5. In the [OAuth Playground](https://developers.google.com/oauthplayground), open the settings, tick **Use your own OAuth credentials** and enter the client. Authorise these scopes, choosing the channel when Google asks, then exchange the code for tokens:
+   `https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly`
+6. Save the refresh token in the cloud environment's settings as `YOUTUBE_REFRESH_TOKEN_<CHANNEL>`, for example `YOUTUBE_REFRESH_TOKEN_FACTS`.
+
+## Licences
+
+Remotion is free for individuals and companies of up to 3 people. Larger companies need a licence.
+
+The style guides in `lemo-opuscar` are CC BY-NC and are fetched, not copied here. Its licence says that films made with them are yours, commercial ones included, with no credit needed. The other skills are MIT.

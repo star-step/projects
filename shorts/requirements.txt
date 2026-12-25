@@ -1,0 +1,6 @@
+kokoro-onnx==0.6.1
+onnx
+soundfile
+soxr
+requests
+earshot @ git+https://github.com/Leonxlnx/earshot@613c86743cc912c1dbbbf7a8c54ac472184b5b05

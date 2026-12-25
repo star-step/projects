@@ -2,6 +2,7 @@
   "title": "Voyager 1 is now a full light-day from home",
   "description": "On November 18th, 2026, Voyager 1 became the first spacecraft to be one light-day from Earth: about 25.9 billion kilometers.",
   "tags": ["voyager 1", "space", "nasa", "light day", "astronomy", "facts", "shorts"],
+  "category": "28",
   "voice": "am_michael",
   "palette": { "bg": "#0B1026", "ink": "#F4EFE1", "accent": "#FFB627", "muted": "#5B6BA8" },
   "sources": [
@@ -11,8 +12,8 @@
     { "url": "https://www.eweek.com/cloud/nasa-s-voyager-1-spacecraft-launched-in-1977-continues-explorations/", "supports": "launched in 1977" }
   ],
   "scenes": [
-    { "narration": "Something we built is now so far away, that light needs a whole day to reach it." },
-    { "narration": "Voyager 1 left Earth in 1977. In November 2026, it became the first spacecraft ever to be one light-day from home." },
+    { "narration": "Voyager 1 is so far away, light needs 24 hours to reach it.", "sfx": [{ "word": "24", "sound": "a deep cinematic impact" }] },
+    { "narration": "It left Earth in 1977. In November 2026, it became the first spacecraft ever to be one light-day from home.", "sfx": [{ "word": "light-day", "sound": "a soft whoosh" }] },
     { "narration": "Sunlight reaches us in about eight minutes. Voyager is 26 billion kilometers out." },
     { "narration": "So say hello today, and the fastest possible reply arrives in two days." },
     { "narration": "And it does all this with 68 kilobytes of memory. One photo on your phone is far bigger." },

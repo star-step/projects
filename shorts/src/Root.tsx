@@ -14,7 +14,7 @@ if (scenes.length !== timing.length) {
 
 const Short = () => (
   <AbsoluteFill style={{ background: palette.bg, color: palette.ink, fontFamily: FONT }}>
-    <Audio src={staticFile("voice.wav")} />
+    <Audio src={staticFile("audio.wav")} />
     {timing.map((t, i) => {
       const Scene = scenes[i];
       return (

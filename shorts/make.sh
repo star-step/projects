@@ -2,12 +2,13 @@
 # Script + scenes -> build/<slug>.mp4, plus build/<slug>.jpg: a contact sheet for checking the picture.
 set -euo pipefail
 cd "$(dirname "$0")"
-slug=$1
+video=$1  # <channel>/<slug>
+slug=${video#*/}
 mkdir -p build
 
-.venv/bin/python voice.py "$slug"
+.venv/bin/python voice.py "$video"
 npx tsc
-npx remotion render src/index.ts Short build/raw.mp4 --codec h264 --crf 18 --concurrency 100% --log error \
+npx remotion render src/index.ts Short build/raw.mp4 --codec h264 --crf 18 --concurrency 100% --gl swangle --log error \
   --browser-executable /opt/pw-browsers/chromium_headless_shell --chrome-mode headless-shell
 
 ffmpeg -v error -y -i build/raw.mp4 -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 -c:a aac -b:a 192k \

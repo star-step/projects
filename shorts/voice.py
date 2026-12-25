@@ -1,26 +1,31 @@
-"""videos/<slug>/script.json -> public/voice.wav + src/current.ts (scene and word timings, in frames)."""
+"""channels/<channel>/videos/<slug>/script.json -> public/audio.wav + src/current.ts (scene and word timings, in frames)."""
 import json
 import re
+import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
 import soundfile as sf
+import soxr
 from kokoro_onnx import Kokoro
 
 ROOT = Path(__file__).parent
 FPS = 30
+RATE = 48000
+SFX_GAIN = 0.35
 SCENE_GAP_S = 0.3
 TAIL_S = 0.8
 MIN_S, MAX_S = 20, 58
 PAUSES = ".,!?:;"
 
 
-def check_script(script: dict) -> None:
+def check_script(script: dict, fiction: bool) -> None:
     if not 1 <= len(script["title"]) <= 100:
         raise ValueError("title must be 1-100 characters")
-    if len({s["url"].split("/")[2] for s in script["sources"]}) < 2:
-        raise ValueError("a fact needs sources from at least 2 different sites")
+    if not fiction and len({s["url"].split("/")[2] for s in script["sources"]}) < 2:
+        raise ValueError("needs sources from at least 2 different sites")
     for scene in script["scenes"]:
         if bad := re.findall(r"[^\w\s.,!?'’:;-]", scene["narration"]):
             raise ValueError(f"spell out {bad} in: {scene['narration']!r}")
@@ -58,12 +63,32 @@ def word_starts(kokoro: Kokoro, text: str, phonemes: list) -> list[tuple[str, fl
     return starts
 
 
-def main(slug: str) -> None:
-    script = json.loads((ROOT / "videos" / slug / "script.json").read_text())
-    check_script(script)
+def sound_effect(words: str) -> np.ndarray:
+    """A mono effect made by earshot. Fails when earshot has no such sound and would only guess."""
+    with tempfile.TemporaryDirectory() as folder:
+        path = Path(folder) / "sfx.wav"
+        run = subprocess.run([Path(sys.executable).parent / "earshot", "make", words, "-o", path],
+                             capture_output=True, text=True, check=True)
+        if "the pick is a guess" in run.stdout:
+            raise ValueError(f"no sound effect for {words!r}: {run.stdout}")
+        samples, rate = sf.read(path, dtype="float32", always_2d=True)
+    return soxr.resample(samples.mean(axis=1), rate, RATE)
+
+
+def mix(track: np.ndarray, effect: np.ndarray, at: float) -> None:
+    """Add an effect so that its loudest moment lands `at` seconds in."""
+    start = max(0, round(at * RATE) - int(np.abs(effect).argmax()))
+    part = effect[: len(track) - start]
+    track[start : start + len(part)] += part * SFX_GAIN
+
+
+def main(video: str) -> None:
+    folder = ROOT / "channels" / video.split("/")[0] / "videos" / video.split("/")[1]
+    script = json.loads((folder / "script.json").read_text())
+    check_script(script, fiction=video.startswith("story/"))
     kokoro = Kokoro(str(ROOT / "models/kokoro.onnx"), str(ROOT / "models/voices.bin"))
 
-    audio, scenes, now = [], [], 0.0
+    audio, effects, scenes, now = [], [], [], 0.0
     for scene in script["scenes"]:
         samples, rate, phonemes = kokoro.create_timed(scene["narration"], script["voice"], speed=1.05)
         words = word_starts(kokoro, scene["narration"], phonemes)
@@ -74,16 +99,24 @@ def main(slug: str) -> None:
             "frames": round((now + length) * FPS) - round(now * FPS),
             "words": [{"text": w, "frame": round(t * FPS)} for w, t in words],
         })
-        audio += [samples, np.zeros(int(gap * rate), dtype=samples.dtype)]
+        audio.append((soxr.resample(samples, rate, RATE), now))
+        for sfx in scene.get("sfx", []):
+            effects.append((sound_effect(sfx["sound"]), now + dict(reversed(words))[sfx["word"]]))
         now += length
 
     if not MIN_S <= now <= MAX_S:
         raise ValueError(f"video is {now:.1f}s, must be {MIN_S}-{MAX_S}s")
 
     (ROOT / "public").mkdir(exist_ok=True)
-    sf.write(ROOT / "public/voice.wav", np.concatenate(audio), rate)
+    track = np.zeros(round(now * RATE), dtype=np.float32)
+    for samples, at in audio:
+        start = round(at * RATE)
+        track[start : start + len(samples)] = samples
+    for effect, at in effects:
+        mix(track, effect, at)
+    sf.write(ROOT / "public/audio.wav", track, RATE, subtype="FLOAT")
     (ROOT / "src/current.ts").write_text(
-        f'export {{ scenes }} from "../videos/{slug}/Scenes";\n'
+        f'export {{ scenes }} from "../{folder.relative_to(ROOT)}/Scenes";\n'
         f"export const palette = {json.dumps(script['palette'])};\n"
         f"export const timing = {json.dumps(scenes)};\n"
     )

@@ -1,6 +1,6 @@
 import { random, useCurrentFrame } from "remotion";
-import { palette } from "../../src/current";
-import { Canvas, Line, useCue, useProgress, useTiming } from "../../src/kit";
+import { palette } from "../../../../src/current";
+import { Canvas, Line, useCue, useProgress, useTiming } from "../../../../src/kit";
 
 const Stars = ({ speed = 1 }: { speed?: number }) => {
   const frame = useCurrentFrame();
@@ -52,9 +52,9 @@ const Opening = () => {
         <Stars speed={5} />
         <Voyager x={540} y={640} scale={0.35 + 2.4 * zoom} tilt={-18 + frame * 0.08} />
       </Canvas>
-      <div style={{ opacity: p(cue("whole") - 4, 6) }}>
-        <Line at={cue("whole") - 4} y={1010} size={190} color={palette.accent}>24 hours</Line>
-        <Line at={cue("day") - 4} y={1150} size={56} weight={500}>at the speed of light</Line>
+      <div style={{ opacity: p(cue("24") - 4, 6) }}>
+        <Line at={cue("24") - 4} y={1010} size={190} color={palette.accent}>24 hours</Line>
+        <Line at={cue("hours") + 6} y={1150} size={56} weight={500}>at the speed of light</Line>
       </div>
     </>
   );
