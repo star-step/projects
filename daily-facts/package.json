@@ -1,0 +1,16 @@
+{
+  "name": "daily-facts",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@fontsource/bricolage-grotesque": "5.2.10",
+    "@remotion/cli": "4.0.551",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}
