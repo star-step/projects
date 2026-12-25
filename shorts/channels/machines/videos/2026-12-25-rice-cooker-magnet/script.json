@@ -1,0 +1,24 @@
+{
+  "title": "The magnet that knows when your rice is done",
+  "description": "A basic rice cooker switches itself off with a piece of ferrite that stops being magnetic just above the boiling point of water. While there is water in the pot, it cannot get that hot. The drawing is simplified and the temperature curve is a sketch, not a measurement.",
+  "hashtags": ["#ricecooker", "#howitworks", "#engineering", "#shorts"],
+  "tags": ["how a rice cooker works", "rice cooker magnet", "curie temperature", "curie point", "thermal ferrite", "rice cooker switch", "how things work", "clever engineering", "mechanism explained", "kitchen science"],
+  "voice": "bm_george",
+  "palette": { "bg": "#F2EFE7", "ink": "#1D2330", "accent": "#C4301C", "muted": "#6C7280" },
+  "sources": [
+    { "url": "https://www.tdk.com/en/tech-mag/inductive/thermal-sensors", "supports": "ferrite holds the magnet; near the end of cooking the pot heats up, the ferrite loses its magnetism at its Curie temperature, and a spring retracts the magnet and turns the cooker off" },
+    { "url": "https://patents.justia.com/patent/4431906", "supports": "Toshiba patent: conventional cooker has a magnetic shunt member at the bottom of the pot, with a permanent magnet held to it against a coil spring" },
+    { "url": "https://patents.google.com/patent/CN1899171A/en", "supports": "ferrite with a Curie temperature of 90 to 105 degrees; magnet stays attracted and the contact closed while the cooker does not exceed 100 degrees" },
+    { "url": "https://en.wikipedia.org/wiki/Rice_cooker", "supports": "temperature rises above boiling once the water is absorbed, which trips the thermostat" },
+    { "url": "https://physics.tamu.edu/curie-temperature-demo", "supports": "magnetism is lost above the Curie temperature and returns on cooling" }
+  ],
+  "scenes": [
+    { "narration": "The click of a rice cooker is a magnet losing its grip.", "sfx": [{ "word": "click", "sound": "a switch click" }] },
+    { "narration": "A basic cooker needs no timer and no chip. It only has to notice when the water is gone." },
+    { "narration": "Under the pot sits a small piece of ferrite. Push the lever, and a magnet rises and grabs it. That switches the heater on.", "sfx": [{ "word": "grabs", "sound": "a switch click" }] },
+    { "narration": "While there is water in the pot, it boils at about 100 degrees Celsius, and the pot stays close to that." },
+    { "narration": "Then the rice soaks up the last of it. With no water left to boil, the pot gets hotter." },
+    { "narration": "Just above boiling point, the ferrite stops being magnetic. The magnet lets go, a spring snaps it away, and the heater cuts out.", "sfx": [{ "word": "snaps", "sound": "a switch click" }] },
+    { "narration": "Once it cools, the ferrite is magnetic again, ready for tomorrow. It never checked the rice. It just noticed the water was gone.", "sfx": [{ "word": "gone.", "sound": "a switch click" }] }
+  ]
+}
