@@ -9,7 +9,7 @@ One run makes one video for the channel named in the request and delivers it on 
 
 ## 1. Set up
 
-Look in `channels/<channel>/videos/`: it is the record of what has been covered. If a folder there starts with today's date (UTC), stop: today is done. Otherwise run `./setup.sh`.
+Look in `channels/<channel>/videos/`: it is the record of what has been covered. If a folder there starts with today's date (UTC), stop: today is done. Run `git push --dry-run`; if it is refused, stop and report that `star-step/projects` must be added on the scheduled task's page, because a video that cannot be recorded would be repeated. Then run `./setup.sh`.
 
 Read `channels/<channel>/channel.md`. It sets the subject, the look, the voice and any extra rules, and it wins over this file where they differ.
 
