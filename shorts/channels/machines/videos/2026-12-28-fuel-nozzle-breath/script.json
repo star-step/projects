@@ -1,0 +1,24 @@
+{
+  "title": "How a fuel nozzle knows your tank is full",
+  "description": "A fuel nozzle switches itself off mechanically. Flowing fuel makes suction, a tiny hole near the tip lets air in to satisfy it, and when fuel covers the hole the suction pulls a latch open instead. The drawing is simplified: real nozzles differ in layout, and the fuel passage goes around the latch.",
+  "hashtags": ["#fuelnozzle", "#howitworks", "#engineering", "#shorts"],
+  "tags": ["how a gas pump knows when to stop", "gas pump automatic shut off", "fuel nozzle", "petrol pump click", "venturi effect", "gas nozzle cutaway", "how things work", "clever engineering", "mechanism explained", "diaphragm valve"],
+  "voice": "bm_george",
+  "palette": { "bg": "#E4EEE9", "ink": "#14231E", "accent": "#0A5FBF", "muted": "#5E726A" },
+  "sources": [
+    { "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4139031", "supports": "US patent 4139031: venturi suction draws air from the chamber; when the spout opening is covered, the diaphragm rises and lifts a retaining pin from between three balls, which move inward and free the latch plunger" },
+    { "url": "https://patents.justia.com/patent/4286635", "supports": "US patent 4286635: same venturi, diaphragm and latch pin; once the plunger is released a spring closes the main poppet valve" },
+    { "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4031930", "supports": "US patent 4031930: vent tube ending near the mouth of the spout; while it is open the vacuum in the diaphragm chamber is broken and the nozzle stays open" },
+    { "url": "https://www.hagerty.com/media/maintenance-and-tech/how-the-venturi-effect-enables-gas-pump-shutoffs-and-carburetors/", "supports": "vacuum spikes when the tip is in fuel instead of air, moving a diaphragm that changes the pivot point of the trigger and stops the flow" },
+    { "url": "https://www.scienceabc.com/pure-sciences/how-does-the-gas-pump-automatically-shut-off-when-the-tank-is-full.html", "supports": "air drawn through a tiny port near the tip; the shut-off is not an electronic sensor" }
+  ],
+  "scenes": [
+    { "narration": "Your fuel pump clicks off because the nozzle can't breathe.", "sfx": [{ "word": "clicks", "sound": "a switch click" }] },
+    { "narration": "Near the tip of the spout there is a tiny hole. A thin tube runs from it, back up into the handle." },
+    { "narration": "In there, the fuel squeezes through a narrow gap. It speeds up, its pressure drops, and that sucks air up the tube.", "sfx": [{ "word": "sucks", "sound": "a soft whoosh" }] },
+    { "narration": "While air can get in, the fuel keeps flowing. Then the tank fills up, and fuel covers the hole." },
+    { "narration": "Now there is no air to suck in. So the suction pulls on a flexible disc instead, a diaphragm." },
+    { "narration": "The disc lifts a pin. Three little balls slip inward, the plunger they were holding drops, and a spring slams the valve shut.", "sfx": [{ "word": "slams", "sound": "a switch click" }] },
+    { "narration": "That click needs no electronics. Just moving fuel, and one tiny hole gasping for air.", "sfx": [{ "word": "gasping", "sound": "a switch click" }] }
+  ]
+}
