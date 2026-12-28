@@ -1,0 +1,28 @@
+{
+  "title": "The first movie crowd never ran from a train",
+  "description": "On December 28th, 1895, the Lumière brothers held their first paying film show in the basement of the Grand Café in Paris. Legend says the audience fled from a film of an arriving train. The programme for that day lists ten films, and the train is not one of them. It was shown in January 1896, and film historian Martin Loiperdinger found no reports from the time of a crowd in panic. Some reference works still put the train on the first programme; this video follows the programme itself. The drawings are illustrations, not copies of the films.",
+  "hashtags": ["#lumiere", "#filmhistory", "#onthisday", "#shorts"],
+  "tags": ["lumiere brothers", "first movie ever shown", "arrival of a train", "arrival of a train myth", "train movie audience panic", "december 28 1895", "history of cinema", "cinematographe", "on this day in history", "history myths", "film history"],
+  "voice": "bf_emma",
+  "palette": { "bg": "#F1E8D2", "ink": "#1C1510", "accent": "#A3301C", "muted": "#7A6A55" },
+  "sources": [
+    { "url": "https://fresques.ina.fr/sudorama/fiche-media/00000000386/un-jour-un-train-arriva-en-gare-de-la-ciotat.html", "supports": "INA, the French national audiovisual archive: the train film is not on the programme of the first show" },
+    { "url": "https://www.lesoleil.com/2021/01/25/il-y-a-125-ans-aujourdhui--la-legende-de-larrivee-dun-train-en-gare-de-la-ciotat-3edca09ac24f7a8f6b2205d5724d9c44/", "supports": "reading of the first programme: no train film; shown in January 1896" },
+    { "url": "https://www.researchgate.net/publication/236802861_Lumiere's_Arrival_of_the_Train_Cinema's_Founding_Myth", "supports": "Martin Loiperdinger, The Moving Image, 2004: no contemporary reports of audience panic" },
+    { "url": "https://en.wikipedia.org/wiki/L%27Arriv%C3%A9e_d%27un_train_en_gare_de_La_Ciotat", "supports": "programme of ten films makes no mention of the train; at most some people drew back" },
+    { "url": "https://www.unjourdeplusaparis.com/en/paris-insolite/premiere-seance-publique-cinema", "supports": "the ten films in order: factory 1, baby's meal 7, sea bathing 10" },
+    { "url": "https://www.guinnessworldrecords.com/world-records/first-cinema-in-operation", "supports": "audience of 35, one franc each (other sources give 30 to 40, so the video says a few dozen); disagrees with the programme by including the train" },
+    { "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8090140/lumiere-cinematographe-35mm-motion-picture-camera-printer-projector", "supports": "Science Museum Group: combined camera, printer and projector; paying show on 28 December 1895 at the Grand Café" },
+    { "url": "https://collections.eastman.org/objects/53841/lumiere-cinematographe", "supports": "George Eastman Museum: wooden, hand-cranked, camera, projector and printer" },
+    { "url": "https://www.smithsonianmag.com/smart-news/poster-one-earliest-public-movie-screenings-heading-auction-180970067/", "supports": "ten short films, each less than a minute long" }
+  ],
+  "scenes": [
+    { "narration": "The famous first movie crowd did not run from a train. There was no train.", "sfx": [{ "word": "There", "sound": "a soft whoosh" }] },
+    { "narration": "On December 28th, 1895, the Lumière brothers held their first paying show, in the basement of a Paris café." },
+    { "narration": "A few dozen people came. They paid one franc each.", "sfx": [{ "word": "franc", "sound": "a coin drop" }] },
+    { "narration": "The programme listed ten films. Workers leaving a factory. A baby being fed. Bathers jumping into the sea. No train." },
+    { "narration": "That film was shown in January. Historians have found no report from the time of a crowd running away. At most, some people flinched.", "sfx": [{ "word": "film", "sound": "a steam train whistle" }] },
+    { "narration": "The real marvel was the machine. One wooden box, with a hand crank. It shot the film, printed it, and projected it.", "sfx": [{ "word": "crank.", "sound": "a ratchet" }] },
+    { "narration": "Every film ran for less than a minute. Tiny moving pictures, one after another. You are watching one right now." }
+  ]
+}
