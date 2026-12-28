@@ -1,0 +1,25 @@
+{
+  "title": "One bad paste cost this company $24 million",
+  "description": "In 2003 the Canadian power company TransAlta sent mismatched bids to a New York auction for transmission congestion contracts. Its own filing blamed a clerical error in a spreadsheet and put the loss at US$24 million before tax.\n\nThe table rows in the video are an illustration, not the real bids. The \"15 times\" figure comes from press reports, not from the company's filing.",
+  "hashtags": ["#spreadsheet", "#excel", "#business", "#shorts"],
+  "tags": ["transalta", "spreadsheet error", "excel mistake", "expensive excel mistakes", "copy paste error", "24 million dollar mistake", "business stories", "business failures", "new york power auction", "transmission congestion contracts", "excel fail"],
+  "voice": "am_fenrir",
+  "palette": { "bg": "#E9E7E0", "ink": "#17120A", "accent": "#C4231A", "muted": "#77736A" },
+  "sources": [
+    { "url": "https://www.sec.gov/Archives/edgar/data/1144800/000113717103000189/tac6k0603.htm", "supports": "TransAlta's own filing, June 3 2003: clerical error, spreadsheet with mismatched bids, New York ISO contracts for May 2003, more contracts at higher prices than intended, US$24 million before tax, value determined daily through May" },
+    { "url": "https://www.sec.gov/Archives/edgar/data/0001144800/000113717103000290/tac6k0724.htm", "supports": "second quarter filing: loss of US$24.0 million before tax in May 2003" },
+    { "url": "https://www.theregister.com/2003/06/19/excel_snafu_costs_firm_24m/", "supports": "chief executive's words: literally a cut-and-paste error in an Excel spreadsheet, not detected in the final sorting and ranking of bids" },
+    { "url": "https://www.petroleumnews.com/pnarchpop/490715843.shtml", "supports": "misaligned spreadsheet rows; 15 times the amount required" },
+    { "url": "https://www.treasuryandrisk.com/2004/02/01/is-there-life-without-excel/", "supports": "15 times the number of contracts intended; transactions could not be reversed" },
+    { "url": "https://www.siliconrepublic.com/enterprise/spreadsheet-errors-could-cost-irish-firms-dearly", "supports": "auction rules did not allow the bids to be reversed" }
+  ],
+  "scenes": [
+    { "narration": "One bad paste cost a power company 24 million US dollars.", "sfx": [{ "word": "24", "sound": "a deep cinematic impact" }] },
+    { "narration": "In 2003, TransAlta of Canada was bidding in a New York auction, for contracts that protect against the cost of crowded power lines." },
+    { "narration": "Its spreadsheet matched each contract with a bid. Then a cut and paste went wrong, and the rows slipped out of line.", "sfx": [{ "word": "slipped", "sound": "a soft whoosh" }] },
+    { "narration": "So it bought more contracts than it wanted, at higher prices. Reportedly, 15 times as many." },
+    { "narration": "The bids could not be reversed. And the damage was settled day by day, all through May.", "sfx": [{ "word": "reversed.", "sound": "an error buzzer" }] },
+    { "narration": "The chief executive called it, literally, a cut and paste error. The final check had missed it." },
+    { "narration": "Because a right number, in the wrong row, is a wrong number.", "sfx": [{ "word": "row,", "sound": "a small switch flipped" }] }
+  ]
+}
