@@ -1,0 +1,22 @@
+{
+  "title": "Why you look up when a stranger does",
+  "description": "In a 1969 New York study of 1,424 pedestrians, one person staring up at a window got 42 percent of passersby to look up. Fifteen people got 86 percent. When researchers returned to the question in 2012, the pull was still there, but weaker: 27.5 percent of 2,701 passersby followed the gaze, averaged over groups of different sizes. The two studies differed in place, era and method, so the percentages are not a like-for-like comparison.",
+  "hashtags": ["#socialproof", "#psychology", "#crowds", "#shorts"],
+  "tags": ["social proof", "milgram looking up experiment", "drawing power of crowds", "gaze following", "crowd psychology", "why people follow the crowd", "psychology experiment", "herd behavior", "stanley milgram 1969", "human behavior", "conformity experiment"],
+  "voice": "af_sarah",
+  "palette": { "bg": "#F3F0EA", "ink": "#24242C", "accent": "#C8371A", "muted": "#8A8578" },
+  "sources": [
+    { "url": "http://www.communicationcache.com/uploads/1/0/8/8/10887248/note_on_the_drawing_power_of_crowds_of_different_size.pdf", "supports": "Milgram, Bickman and Berkowitz 1969: 1,424 pedestrians, New York, crowds of 1 to 15 looking at a sixth-floor window, 42 percent and 86 percent looked up" },
+    { "url": "https://mindhacks.com/2012/06/11/berlin-plan-2-contagious-attention/", "supports": "summary of the 1969 study and of the 2012 follow-up" },
+    { "url": "https://www.pnas.org/content/109/19/7245", "supports": "Gallup and colleagues 2012: Oxford, 27.5 percent (742 of 2,701) followed the gaze, response rises with group size, no tipping point" },
+    { "url": "https://medicalxpress.com/news/2012-04-field-response.html", "supports": "weaker than expected; people behind or beside the starers were more likely to look, people walking toward them less likely" }
+  ],
+  "scenes": [
+    { "narration": "One person stared up at a window, and four in ten strangers looked up too.", "sfx": [{ "word": "four", "sound": "a soft whoosh" }] },
+    { "narration": "This was a New York sidewalk, in a study published in 1969. A camera caught over fourteen hundred people walking past.", "sfx": [{ "word": "camera", "sound": "a camera shutter" }] },
+    { "narration": "Then the team added more starers. With 15 people looking up, 86 percent of passersby looked too.", "sfx": [{ "word": "86", "sound": "a soft whoosh" }] },
+    { "narration": "In 2012, another team tested it again in England. The pull was real, but weaker. On average, about 27 percent looked." },
+    { "narration": "And it worked better from behind. People walking straight toward the starers were less likely to look." },
+    { "narration": "So a crowd can't control your eyes. It can only tempt them. Next time everyone stares up, try not to look.", "sfx": [{ "word": "look.", "sound": "a pop" }] }
+  ]
+}
