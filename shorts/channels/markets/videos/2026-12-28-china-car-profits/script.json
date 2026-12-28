@@ -1,0 +1,23 @@
+{
+  "title": "China's record car exports, and 28.5% less profit",
+  "description": "From January to November 2026, China's car industry shipped a record 10.3 million vehicles abroad, while its profit fell 28.5 percent to 314 billion yuan. The figures come from China's National Bureau of Statistics (December 27th) and the China Association of Automobile Manufacturers.\n\nProfit figures cover car and parts makers above the bureau's size threshold. Year-ago levels on the charts are worked out from the published growth rates.\n\nFor information only. Not investment advice.",
+  "hashtags": ["#China", "#carindustry", "#economy", "#trade", "#shorts"],
+  "tags": ["china car exports", "china car industry profit", "chinese carmakers", "china price war cars", "china ev exports", "china economy 2026", "industrial profits china", "global car market", "car exports record", "world trade explained", "economy explained"],
+  "voice": "bm_daniel",
+  "palette": { "bg": "#E9ECE8", "ink": "#20262E", "accent": "#1C55AD", "muted": "#8B949B" },
+  "sources": [
+    { "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html", "supports": "primary, National Bureau of Statistics, December 27th 2026: car manufacturing January to November, revenue 10127.01 billion yuan (up 1.1 percent), costs 9043.71 billion (up 2.4 percent), profit 314.21 billion (down 28.5 percent); profit is therefore 3.1 yuan per 100 of revenue, against 4.4 a year earlier" },
+    { "url": "https://finance.yahoo.com/economy/articles/profits-chinese-carmakers-slump-28-050323733.html", "supports": "profit down 28.5 percent despite the export boom; domestic sales down 23 percent to around 19 million" },
+    { "url": "https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuce4555545.shtml", "supports": "China Association of Automobile Manufacturers: 10.303 million vehicles exported in January to November, up 62.4 percent" },
+    { "url": "https://wtop.com/world/2026/12/china-passenger-car-exports-soar-nearly-43-in-november-as-total-vehicle-exports-surpass-10-million", "supports": "Associated Press: record exports above 10 million, weak home demand, prolonged price war hurting profitability" }
+  ],
+  "scenes": [
+    { "narration": "China's car industry has never exported more, and it is earning 28.5 percent less.", "sfx": [{ "word": "exported", "sound": "a soft whoosh" }, { "word": "28.5", "sound": "a deep cinematic impact" }] },
+    { "narration": "The statistics bureau published the numbers on December 27th. From January to November, profit fell to 314 billion yuan." },
+    { "narration": "Exports are booming. The industry association counts 10.3 million vehicles shipped abroad, up 62 percent.", "sfx": [{ "word": "10.3", "sound": "a soft whoosh" }] },
+    { "narration": "But the home market is bigger, and it is shrinking. Sales inside China fell 23 percent, to 19 million." },
+    { "narration": "Carmakers at home are locked in a price war. Revenue grew just 1.1 percent, while costs grew 2.4." },
+    { "narration": "The gap looks tiny, but out of every 100 yuan of sales, only about 3 are left as profit. A year ago, it was more than 4.", "sfx": [{ "word": "3", "sound": "a switch click" }] },
+    { "narration": "So a Chinese car on your street comes from the side of the business that is still growing." }
+  ]
+}
