@@ -1,0 +1,30 @@
+{
+  "title": "Why Avengers: Doomsday isn't in US IMAX theaters",
+  "description": "Avengers: Doomsday had the biggest opening weekend ever in the US and Canada, about $365 million, without US IMAX screens. Dune: Part Three had booked them for about three weeks. The reason is a calendar: Dune's studio claimed December 18 first, and Avengers was moved from May 2026 onto the same day.\n\nDoomsday did play in IMAX in some other countries, including China. All box office figures here are for the US and Canada opening weekend, December 18 to 20, 2026. Drawings are illustrations; the dots and bars are to scale.",
+  "hashtags": ["#AvengersDoomsday", "#DunePartThree", "#IMAX", "#boxoffice", "#shorts"],
+  "tags": ["avengers doomsday imax", "why is avengers doomsday not in imax", "dune part three imax", "dunesday", "infinity vision explained", "avengers doomsday box office", "dune 3 box office", "imax exclusive", "opening weekend record", "movie release dates", "imax screens"],
+  "voice": "af_bella",
+  "palette": { "bg": "#062B27", "ink": "#FFF3E2", "accent": "#FF7A59", "muted": "#2F6B62" },
+  "sources": [
+    { "url": "https://www.boxofficemojo.com/title/tt21357150/", "supports": "Avengers: Doomsday domestic opening of $365,317,242" },
+    { "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/", "supports": "opening weekend record of $365 million; Dune opened to $78 million" },
+    { "url": "https://www.yahoo.com/entertainment/movies/articles/why-avengers-doomsday-isn-t-152551930.html", "supports": "Dune: Part Three has an exclusive three-week window in domestic IMAX theaters; its December date was claimed in June 2024, before Doomsday moved from May 2026" },
+    { "url": "https://www.pcworld.com/article/3311459/disney-sacrificed-avengers-doomsdays-imax-debut-fans-deserve-better.html", "supports": "Doomsday was moved from May 1, 2026 to the same day as Dune" },
+    { "url": "https://www.imax.com/movie/dune-part-three", "supports": "Dune: Part Three was shot with IMAX film cameras, with over an hour of expanded picture" },
+    { "url": "https://petapixel.com/2025/07/09/dune-part-three-will-be-shot-on-imax-cameras/", "supports": "only part of the film was shot with IMAX cameras" },
+    { "url": "https://investors.imax.com/news-releases/news-release-details/imax-shatters-multiple-records-its-way-second-best-weekend", "supports": "Dune made $31.4 million in IMAX in North America, 40 percent of its opening; Doomsday played in IMAX in China" },
+    { "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/dune-3-overtakes-odysseys-record-112733781.html", "supports": "450 North American IMAX screens" },
+    { "url": "https://www.boxofficemojo.com/title/tt31378509/", "supports": "Dune: Part Three opened to $78,001,145 in 3,602 theaters" },
+    { "url": "https://thewaltdisneycompany.com/news/infinity-vision-movie-theaters/", "supports": "Infinity Vision certifies premium large screens" },
+    { "url": "https://bgr.com/2347921/infinity-vision-avengers-doomsday-marvel-studios-explained/", "supports": "Infinity Vision is a certification for existing premium screens, not a new format" }
+  ],
+  "scenes": [
+    { "narration": "Avengers broke the opening record without one US IMAX screen.", "sfx": [{ "word": "broke", "sound": "a deep cinematic impact" }] },
+    { "narration": "Doomsday took 365 million dollars in its first weekend. But those IMAX screens had already gone to Dune Part Three." },
+    { "narration": "Blame the calendar. Dune claimed December 18 back in 2024. Avengers was due in May, then moved onto the same day.", "sfx": [{ "word": "same", "sound": "a deep cinematic impact" }] },
+    { "narration": "Dune was partly shot on IMAX film, and it got the screens to itself for about three weeks." },
+    { "narration": "Worth the fight? Dune opened in about 3,600 theaters. Just 450 IMAX screens made 40 percent of the money.", "sfx": [{ "word": "450", "sound": "a soft whoosh" }] },
+    { "narration": "So Disney pushed its own label, Infinity Vision. Not a new screen, just a stamp for big ones that already exist.", "sfx": [{ "word": "stamp", "sound": "a camera shutter" }] },
+    { "narration": "Avengers still won the weekend. But the IMAX screens went to whoever booked first." }
+  ]
+}
