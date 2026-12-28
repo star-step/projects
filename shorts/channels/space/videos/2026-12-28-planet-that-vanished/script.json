@@ -1,0 +1,26 @@
+{
+  "title": "A giant planet slipped out of view in seven years",
+  "description": "TOI-2535 b is a giant planet about 1,000 light-years away. It circles its star roughly every eight and a quarter days, and NASA's TESS telescope used to see the star dim each time it crossed. Between April 2019 and March 2026 the crossings slid to the edge of the star and stopped. The planet is still there: its orbit is tilting, most likely because of the gravity of a second planet that has not been seen directly. The team, led from UCLA, calls it the first confirmed planet around a single star whose crossings have been directly observed to disappear, and expects them to return in roughly 30 to 50 years. In the crossing scenes the star and planet are drawn to the same scale. The paths are illustrated from the measured drift, and the tilts and orbits are not to scale.",
+  "hashtags": ["#TOI2535b", "#exoplanets", "#astronomy", "#space", "#shorts"],
+  "tags": ["disappearing planet", "toi-2535 b", "planet that vanished", "exoplanet transit", "hot jupiter", "nasa tess", "exoplanet discovery 2026", "hidden planet", "orbital precession", "astronomy news", "space facts", "giant planet"],
+  "voice": "af_heart",
+  "palette": { "bg": "#020207", "ink": "#F5F1EA", "accent": "#FFB347", "muted": "#8C93AD" },
+  "sources": [
+    { "url": "https://arxiv.org/abs/2611.13343", "supports": "Yee et al., the study itself: hot Jupiter, about 8.2-day orbit, crossings moved off the star over seven years of TESS data at 0.16 star radii per year, tilted unseen planet as the likely cause, wobble period of 30 to 50 years" },
+    { "url": "https://iopscience.iop.org/article/10.3847/2041-8213/aeb4a4", "supports": "the published paper, The Astrophysical Journal Letters, 2026" },
+    { "url": "https://newsroom.ucla.edu/releases/first-known-disappearing-planet-neighbor-wobble-like-top", "supports": "UCLA: the two planets make each other's orbits wobble like a top" },
+    { "url": "https://earthsky.org/space/disappearing-exoplanet-toi-2535-b-hot-jupiter/", "supports": "about 1,000 light-years away, 8.25-day orbit" },
+    { "url": "https://www.sci.news/astronomy/vanishing-transits-toi-2535b-15188.html", "supports": "TESS observations from April 2019 to March 2026, crossings gone by March 2026" },
+    { "url": "https://www.skyatnightmagazine.com/news/toi-2535-b-disappearing-planet", "supports": "why it disappeared and when it is expected back" },
+    { "url": "https://exoplanet.eu/catalog/toi_2535_b--12713/", "supports": "sizes used for the drawings: planet 0.844 Jupiter radii, star 0.877 Sun radii; distance 343.6 parsecs" }
+  ],
+  "scenes": [
+    { "narration": "This giant planet crossed its star every eight days. Then it vanished.", "sfx": [{ "word": "vanished.", "sound": "a deep cinematic impact" }] },
+    { "narration": "It is about a thousand light-years away, so close to its star that its whole year is just over eight days." },
+    { "narration": "Each time it passed in front, a NASA telescope saw the star dim, just a little." },
+    { "narration": "But year after year, the path slid toward the edge. The dips shrank. By March 2026, there was nothing.", "sfx": [{ "word": "nothing.", "sound": "a soft whoosh" }] },
+    { "narration": "The planet is still there. Its orbit is tilting. Seen from Earth, it now misses the star." },
+    { "narration": "The likely cause is a second planet, one nobody has seen. Each pulls on the other, and both orbits wobble like spinning tops." },
+    { "narration": "Astronomers expect it back in thirty to fifty years. A baby born today could grow up, and watch it return.", "sfx": [{ "word": "return.", "sound": "a soft whoosh" }] }
+  ]
+}
