@@ -1,0 +1,23 @@
+{
+  "title": "Dogs weigh as much as all wild land mammals",
+  "description": "Scientists estimate that the world's dogs weigh about 20 million tonnes, roughly the same as every wild land mammal on Earth put together. These are estimates: the study's range for wild land mammals is 13 to 38 million tonnes.",
+  "hashtags": ["#wildlife", "#dogs", "#animals", "#shorts"],
+  "tags": ["wild mammals biomass", "dogs vs wild animals", "how much do all animals weigh", "biomass of mammals", "wildlife decline", "dog facts", "animal facts", "elephants", "nature facts", "science facts", "shorts"],
+  "voice": "am_michael",
+  "palette": { "bg": "#F7EAD3", "ink": "#1D2B2A", "accent": "#BF3A10", "muted": "#7F9C8C" },
+  "sources": [
+    { "url": "https://www.pnas.org/doi/10.1073/pnas.2204892120", "supports": "wild land mammals about 20 million tonnes (range 13 to 38); dogs about the same; humans about 390 and cattle about 420 million tonnes" },
+    { "url": "https://www.nature.com/articles/s41559-023-02284-6", "supports": "390 million tonnes of humans, 420 of cattle, 20 of dogs" },
+    { "url": "https://www.nature.com/articles/s41467-025-63888-z", "supports": "wild land mammals fell from about 50 to about 20 million tonnes since 1850" },
+    { "url": "https://www.biology.ox.ac.uk/node/2443921", "supports": "independent count of more than 700 million dogs, consistent with about 20 million tonnes" },
+    { "url": "https://www.mammaldiversity.org", "supports": "more than 6,000 living wild mammal species" }
+  ],
+  "scenes": [
+    { "narration": "The world's dogs weigh as much as every wild land mammal combined.", "sfx": [{ "word": "combined.", "sound": "a heavy thud" }] },
+    { "narration": "That means every elephant, every deer, every mouse, every bat. More than 6,000 species, and together, about 20 million tonnes." },
+    { "narration": "Dogs are one species. Scientists estimate they also come to about 20 million tonnes.", "sfx": [{ "word": "one", "sound": "a dog bark" }] },
+    { "narration": "Now add us. Humans weigh about 390 million tonnes. And our cattle weigh even more, around 420 million.", "sfx": [{ "word": "Humans", "sound": "a soft whoosh" }] },
+    { "narration": "It was not always this lopsided. In 1850, wild land mammals weighed about 50 million tonnes. More than half of that is gone." },
+    { "narration": "The wild still feels enormous. But on the scales, it weighs about as much as our best friend." }
+  ]
+}
