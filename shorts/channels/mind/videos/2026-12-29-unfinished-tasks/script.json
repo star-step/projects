@@ -1,0 +1,22 @@
+{
+  "title": "The famous unfinished-tasks rule that fell apart",
+  "description": "The Zeigarnik effect says we remember unfinished tasks better than finished ones. In Bluma Zeigarnik's 1927 paper, the first 32 people recalled 1.9 times as many interrupted tasks as completed ones. A 2025 meta-analysis pooled 37 other publications and found a ratio of 0.99: no memory advantage. What did hold up is the Ovsiankina effect, the pull to go back. Across 20 publications, interrupted tasks were resumed about 67 percent of the time without the experimenter forcing it. The authors call that figure indicative, because the studies measured resumption in different ways.",
+  "hashtags": ["#zeigarnikeffect", "#psychology", "#memory", "#shorts"],
+  "tags": ["zeigarnik effect", "zeigarnik effect debunked", "ovsiankina effect", "unfinished tasks", "bluma zeigarnik", "memory psychology", "psychology experiment", "replication crisis", "interrupted tasks", "famous psychology studies", "meta-analysis psychology", "why we go back to unfinished work"],
+  "voice": "af_sarah",
+  "palette": { "bg": "#FBE7B2", "ink": "#23222B", "accent": "#1D46C9", "muted": "#7A683C" },
+  "sources": [
+    { "url": "https://www.nature.com/articles/s41599-025-05000-w", "supports": "Ghibellini and Meier 2025 meta-analysis: recall ratio 0.99 across 37 publications without Zeigarnik 1927 (interrupted tasks are 49.16 percent of recalled tasks); resumption rate 66.79 percent across 20 publications; no memory advantage, but a general tendency to resume" },
+    { "url": "https://gwern.net/doc/psychology/willpower/1927-zeigarnik.pdf", "supports": "Zeigarnik 1927 in translation: 18 to 22 tasks, half interrupted; first 32 subjects recalled interrupted tasks 1.9 times as often" },
+    { "url": "https://www.simplypsychology.org/zeigarnik-effect.html", "supports": "independent summary of the 1927 experiment: 32 adults, 22 tasks, half interrupted" },
+    { "url": "https://en.wikipedia.org/wiki/Zeigarnik_effect", "supports": "later studies in other countries failed to find the difference" }
+  ],
+  "scenes": [
+    { "narration": "Unfinished tasks do not stick in your memory any better than finished ones. A famous psychology rule says they do.", "sfx": [{ "word": "not", "sound": "a pop" }] },
+    { "narration": "It began with Bluma Zeigarnik in 1927. She gave people about 20 small jobs and interrupted half.", "sfx": [{ "word": "interrupted", "sound": "a soft whoosh" }] },
+    { "narration": "She asked what they remembered. Her first 32 people recalled almost twice as many unfinished jobs as finished ones." },
+    { "narration": "But a 2025 review pooled 37 other publications. The advantage was gone. For every 51 finished jobs, people recalled 49 unfinished." },
+    { "narration": "Something else survived. About two times in three, interrupted people went back to the job, and nobody made them.", "sfx": [{ "word": "back", "sound": "a soft whoosh" }] },
+    { "narration": "Unfinished work has no extra grip on your memory, only on your hands. Subscribe, and see which famous ideas about your mind survive a second look.", "sfx": [{ "word": "hands.", "sound": "a pop" }] }
+  ]
+}
