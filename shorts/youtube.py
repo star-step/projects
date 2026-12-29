@@ -30,9 +30,9 @@ CATEGORIES = {"facts": "28", "history": "27", "machines": "28", "markets": "25",
               "money": "27", "space": "28", "story": "1", "trends": "24"}
 OWNER_PUBLISHES = {"markets", "trends"}  # live news, prices and real companies
 INDIA = ZoneInfo("Asia/Kolkata")
-US = ZoneInfo("America/New_York")
-# Studies of Shorts favour late afternoon and evening where the viewers are. Which viewers is what the rotation finds out.
-SLOTS = [(21, INDIA), (16, US), (19, US)]
+# Hours in India. Its morning is the evening in the US, so the two halves also show where the viewers are.
+MORNING = (6, 8)
+EVENING = (18, 21)
 
 
 def ok(response: requests.Response) -> requests.Response:
@@ -66,16 +66,14 @@ def recent_titles(s: requests.Session) -> set[str]:
 
 
 def publish_time(channel: str, now: datetime) -> datetime:
-    """Today's slot for the channel: the next time it comes round that leaves the owner an hour to stop the video.
+    """Videos made before 2 pm in India go out that evening, later ones the next morning.
 
-    The slots rotate, so that every channel uses each one equally often, on every day of the week.
+    The hour changes daily, so that every channel uses each one equally often, on every day of the week.
     """
-    turn = now.astimezone(INDIA).toordinal() + sorted(CATEGORIES).index(channel)
-    hour, zone = SLOTS[turn % len(SLOTS)]
-    at = now.astimezone(zone).replace(hour=hour, minute=0, second=0, microsecond=0)
-    while at.timestamp() - now.timestamp() < 3600:
-        at += timedelta(days=1)
-    return at
+    now = now.astimezone(INDIA)
+    day, hours = (now, EVENING) if now.hour < 14 else (now + timedelta(days=1), MORNING)
+    hour = hours[(day.toordinal() + sorted(CATEGORIES).index(channel)) % len(hours)]
+    return day.replace(hour=hour, minute=0, second=0, microsecond=0)
 
 
 def upload(channel: str, slug: str, check: str) -> None:
@@ -91,7 +89,7 @@ def upload(channel: str, slug: str, check: str) -> None:
     else:
         goes_public = publish_time(channel, datetime.now(INDIA))
         status["publishAt"] = goes_public.isoformat()
-        plan = f"Goes public by itself on {goes_public.astimezone(INDIA):%d %B at %H:%M} India time. To stop it, set Visibility to Private."
+        plan = f"Goes public by itself on {goes_public:%d %B at %H:%M} India time. To stop it, set Visibility to Private."
 
     start = ok(s.post(
         "https://www.googleapis.com/upload/youtube/v3/videos",
@@ -132,17 +130,16 @@ def slots() -> None:
         videos = ok(s.get(f"{API}/videos", params={"part": "snippet,statistics,status", "id": ids}, timeout=60)).json()["items"]
         found = []
         for video in videos:
-            at = datetime.fromisoformat(video["snippet"]["publishedAt"])
-            slot = next((x for x in SLOTS if (at.astimezone(x[1]).hour, at.minute % 30) == (x[0], 0)), None)
-            if slot and video["status"]["privacyStatus"] == "public" and datetime.now(INDIA) - at >= timedelta(days=7):
-                found.append((slot, int(video["statistics"]["viewCount"])))
+            at = datetime.fromisoformat(video["snippet"]["publishedAt"]).astimezone(INDIA)
+            if at.hour in MORNING + EVENING and at.minute == 0 and video["status"]["privacyStatus"] == "public" and datetime.now(INDIA) - at >= timedelta(days=7):
+                found.append((at.hour, int(video["statistics"]["viewCount"])))
         typical = median([views for _, views in found]) if found else 0
-        for slot, views in found:
+        for hour, views in found:
             if typical:
-                scores[slot].append(views / typical)
-    for hour, zone in SLOTS:
-        ratios = scores[hour, zone]
-        print(f"{hour}:00 {zone.key:<17} {len(ratios):>4} videos   " + (f"{median(ratios):.2f} x the channel's usual views" if ratios else "no data yet"))
+                scores[hour].append(views / typical)
+    for hour in MORNING + EVENING:
+        ratios = scores[hour]
+        print(f"{hour:>2}:00 India {len(ratios):>4} videos   " + (f"{median(ratios):.2f} x the channel's usual views" if ratios else "no data yet"))
 
 
 if __name__ == "__main__":
