@@ -1,0 +1,29 @@
+{
+  "title": "The country that deleted a Friday",
+  "description": "In Samoa, Thursday, December 29th, 2011 was followed by Saturday, December 31st. The country moved to the other side of the International Date Line, to share working days with New Zealand and Australia, its main trading partners. In 1892 it had moved the opposite way, and had the Fourth of July twice. American Samoa did not move in 2011, so the two neighbors now show the same time on different dates. The jump is recorded in the public time zone database that phones and computers rely on. Coastlines are from Natural Earth; the date line is simplified and the other drawings are illustrations.",
+  "hashtags": ["#samoa", "#dateline", "#timezones", "#history", "#shorts"],
+  "tags": ["samoa skipped a day", "samoa december 30 2011", "international date line", "country that skipped a day", "samoa time zone", "american samoa time difference", "samoa two fourths of july", "1892 samoa date line", "time zone history", "history of the calendar", "pacific history"],
+  "voice": "bf_emma",
+  "palette": { "bg": "#F1E8D2", "ink": "#1C1510", "accent": "#0E6271", "muted": "#7A6A55" },
+  "sources": [
+    { "url": "https://raw.githubusercontent.com/eggert/tz/main/australasia", "supports": "IANA time zone database: International Date Line Act 2011, from UT -11 to +13 at midnight ending Thursday 29 December 2011; official notice that Friday 30 December is skipped; Fourth of July twice in 1892; American Samoa stayed at -11" },
+    { "url": "https://raw.githubusercontent.com/eggert/tz/main/tz-link.html", "supports": "the database is used by Android, iOS and other systems" },
+    { "url": "https://source.android.com/docs/core/permissions/timezone-rules", "supports": "Android takes its time zone rules from the IANA database" },
+    { "url": "https://www.aljazeera.com/news/2011/12/30/pacific-islands-lose-a-day-in-dateline-warp", "supports": "the skipped Friday, and trade as the reason" },
+    { "url": "https://www.nbcnews.com/id/wbna45825600", "supports": "the skipped Friday; two working days a week lost, according to the prime minister" },
+    { "url": "https://newsinfo.inquirer.net/120311/party-as-samoa-loses-friday-in-time-zone-jump", "supports": "Samoa had been 23 hours behind New Zealand" },
+    { "url": "https://webspace.science.uu.nl/~gent0113/idl/idl_alaska_samoa.htm", "supports": "Utrecht University: American traders, 1892, and the proclamation that 4 July would be celebrated twice" },
+    { "url": "https://www.smithsonianmag.com/smart-news/why-time-zones-make-work-worse-180961569/", "supports": "the 1892 shift and two Fourths of July" },
+    { "url": "https://en.wikipedia.org/wiki/Samoa_Time_Zone", "supports": "Samoa is 24 hours ahead of American Samoa, all year since 2021" },
+    { "url": "https://oceanservice.noaa.gov/facts/international-date-line.html", "supports": "the date line has no legal status; countries choose their own dates" }
+  ],
+  "scenes": [
+    { "narration": "In 2011, an entire country deleted a Friday. In Samoa, December 30th never happened.", "sfx": [{ "word": "never", "sound": "a paper tear" }] },
+    { "narration": "At midnight on Thursday the 29th, the calendar jumped straight to Saturday.", "sfx": [{ "word": "jumped", "sound": "a page turn" }] },
+    { "narration": "The reason was trade. Samoa sat on the American side of the date line, almost a day behind New Zealand." },
+    { "narration": "Friday in Samoa was Saturday there. The prime minister counted two working days lost every week.", "sfx": [{ "word": "two", "sound": "a rubber stamp thud" }] },
+    { "narration": "It had jumped before. In 1892, Samoa went the other way, to suit American traders, and had the Fourth of July twice.", "sfx": [{ "word": "1892,", "sound": "a ship horn" }] },
+    { "narration": "Next door, American Samoa stayed put. Its clocks show the same time, but the date is still yesterday." },
+    { "narration": "That missing Friday is written into your phone's time zone rules. Even a date is a decision. Subscribe, and find out what else in your day somebody once decided.", "sfx": [{ "word": "Subscribe,", "sound": "a page turn" }] }
+  ]
+}
