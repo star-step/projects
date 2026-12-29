@@ -1,0 +1,29 @@
+{
+  "title": "This star spins 716 times every second",
+  "description": "PSR J1748-2446ad is the fastest-spinning pulsar known. It sits in the star cluster Terzan 5 and was found with the Green Bank Telescope. It turns 716 times a second, and the counter in this video keeps pace with it from the first frame. Its size has not been measured directly: the spin sets a limit of about 20 miles across (a radius under 16 km, if it holds less than two Suns of mass), and the quarter of light speed at its equator is the figure for that largest size. The star is drawn slowed down, and its surface, light beams and gas stream are illustrations. In the size scene, the star and Mount Everest are to the same scale. In the Moon scene, Earth, the Moon and the gap between them are to scale, and the trip runs in real time.",
+  "hashtags": ["#pulsar", "#neutronstar", "#astronomy", "#space", "#shorts"],
+  "tags": ["fastest spinning star", "fastest pulsar", "psr j1748-2446ad", "neutron star", "pulsar explained", "millisecond pulsar", "neutron star size", "terzan 5", "716 times a second", "speed of light", "space facts", "astronomy"],
+  "voice": "af_heart",
+  "palette": { "bg": "#020208", "ink": "#F2F6FF", "accent": "#74E4FF", "muted": "#8E9AB8" },
+  "sources": [
+    { "url": "https://arxiv.org/abs/astro-ph/0601337", "supports": "Hessels et al., Science 2006, the discovery paper: 716 turns a second, radius under 16 km if the mass is below two Suns, companion star" },
+    { "url": "https://public.nrao.edu/?p=3906", "supports": "National Radio Astronomy Observatory: fastest-spinning, about 20 miles across, faster than kitchen blender blades (250 to 500 turns a second), sped up by material from a companion star" },
+    { "url": "https://www.mcgill.ca/newsroom/node/14444", "supports": "McGill University: 716 turns a second, faster than a kitchen blender" },
+    { "url": "https://arxiv.org/pdf/0705.1730", "supports": "Astrophysics in 2006, a review: speed at the equator approaches a quarter of the speed of light" },
+    { "url": "https://www.astronomy.com/science/weird-object-neutron-star-psr-j1748-2446/", "supports": "equator speed, about 43,000 miles (70,000 km) per second" },
+    { "url": "https://www.universetoday.com/articles/astronomers-have-found-the-fastest-spinning-neutron-star", "supports": "still the pulsar record; a larger star would fling surface material into orbit" },
+    { "url": "https://www.nasa.gov/universe/nasas-fermi-finds-a-transformer-pulsar/", "supports": "NASA: gas from a companion star speeds up a pulsar's spin" },
+    { "url": "https://www.nasa.gov/feature/goddard/2017/extreme-telescopes-find-second-fastest-pulsar", "supports": "NASA: a neutron star is the crushed core left by a supernova, with more mass than the Sun; the second-fastest pulsar turns 707 times a second" },
+    { "url": "https://www.rmg.co.uk/stories/space-astronomy/how-far-away-moon", "supports": "average distance to the Moon, 384,400 km" },
+    { "url": "https://www.nationalgeographic.com/science/article/new-height-of-mount-everest-announced-by-china-and-nepal", "supports": "height of Mount Everest, 8,849 m or about 5.5 miles" }
+  ],
+  "scenes": [
+    { "narration": "This star spins 716 times every second. That is faster than the blades of a kitchen blender.", "sfx": [{ "word": "716", "sound": "a soft whoosh" }] },
+    { "narration": "Slowed down a thousand times, each full turn still takes less than a second and a half." },
+    { "narration": "It is a pulsar, the crushed core of a star that exploded. Pulsars pack more mass than our Sun into a tiny ball. This one is 20 miles wide at most.", "sfx": [{ "word": "ball.", "sound": "a deep cinematic impact" }] },
+    { "narration": "At that size, its equator would move at almost a quarter of the speed of light. Fast enough to go from Earth to the Moon in under six seconds." },
+    { "narration": "What made it so fast? Most likely a companion star. Gas poured onto the pulsar, and wound it up like a spinning top." },
+    { "narration": "If it were any bigger, material from its surface would be flung into orbit." },
+    { "narration": "And it never waited for you. Since this video began, it has turned more than 30,000 times.", "sfx": [{ "word": "30,000", "sound": "a deep cinematic impact" }] }
+  ]
+}
