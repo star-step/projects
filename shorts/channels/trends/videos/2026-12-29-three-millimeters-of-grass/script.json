@@ -1,0 +1,31 @@
+{
+  "title": "How 3 mm of grass helped end a 5-day match in 2",
+  "description": "The Boxing Day Test in Melbourne has gone to a fifth day this week. A year ago, the one on the same ground was over in two. One thing that changed is the grass: 7 millimeters in 2024, 10 in 2025, and a plan for 6 to 8 this year.\n\nGrass was not the whole story. In 2019 the ground left 12 millimeters without a collapse, batting and weather matter too, and rain cut day one to 29 overs this year. The 6 to 8 millimeters was the target announced before the match; we found no published figure for the final cut. Scores are up to the end of day four, December 29, 2026.\n\nDrawings are illustrations. Grass heights and bars are to scale with each other.",
+  "hashtags": ["#BoxingDayTest", "#AUSvNZ", "#MCG", "#cricket", "#shorts"],
+  "tags": ["boxing day test 2026", "mcg pitch", "australia vs new zealand test", "mcg pitch grass", "why did the ashes test end in two days", "two day test", "cricket pitch explained", "green pitch cricket", "melbourne cricket ground", "test cricket", "seam movement", "ashes 2025 melbourne"],
+  "voice": "af_bella",
+  "palette": { "bg": "#FBF1D9", "ink": "#1C2416", "accent": "#C4231F", "muted": "#4C8F33" },
+  "sources": [
+    { "url": "https://www.espncricinfo.com/story/the-three-millimetres-of-grass-which-created-a-melbourne-ashes-firestorm-1517335", "supports": "7 mm of grass in 2024, 10 mm in 2025; the ground staff feared a flat pitch in the forecast heat" },
+    { "url": "https://www.abc.net.au/news/2025-12-28/mcc-boss-defends-curator-after-two-day-ashes-test/106182802", "supports": "grass left longer because hot weather was expected; the pitch favoured bowlers too much" },
+    { "url": "https://www.icc-cricket.com/media-releases/melbourne-pitch-rated-as-unsatisfactory", "supports": "official rating of the 2025 pitch as unsatisfactory; 36 wickets in two days" },
+    { "url": "https://www.espncricinfo.com/ci/content/story/1517220.html", "supports": "loss of about 10 million Australian dollars; more than 90,000 day three tickets refunded" },
+    { "url": "https://www.cricket.com.au/news/4425241/mcg-pitch-curator-matt-page-state-of-shock-cricket-australia-ceo-todd-greenberg-financial-loss-10million-seam-balance-bat-and-ball-melbourne-cricket-ground-ashes", "supports": "10 mm in 2025, 12 mm in 2019, loss of about 10 million Australian dollars" },
+    { "url": "https://www.flashscore.com/news/cricket-the-ashes-icc-rates-mcg-boxing-day-pitch-as-unsatisfactory/4vjh9RD4/", "supports": "10 million Australian dollars is about 6.7 million US dollars" },
+    { "url": "https://downloads.cricinfo.com/link_to_database/ABOUT_CRICKET/PITCHES/PREP_OF_PITCHES.html", "supports": "a green pitch lets the ball seam, or move sideways" },
+    { "url": "https://www.pitchcare.com/blogs/news/wicket-prep", "supports": "an excessively green pitch favours sideways seam movement" },
+    { "url": "https://www.cricketnews.com/en/cricket/news/aus-vs-nz-boxing-day-test-pitch-mcg-2024-india-blueprint-ashes/847bb13715d11d119c0dac98", "supports": "target of 6 to 8 mm for 2026" },
+    { "url": "https://iol.co.za/sport/cricket/2026-12-26-rain-cuts-short-boxing-day-test-with-australia-813-as-mcg-honours-shane-warne/", "supports": "rain cut day one of 2026 to 29 overs" },
+    { "url": "https://www.abc.net.au/news/2026-12-29/australia-new-zealand-boxing-day-test-day-four-analysis/107542982", "supports": "the 2026 match goes to a fifth day: Australia 228 and 233 for 4, New Zealand 374, which is 24 wickets" },
+    { "url": "https://www.thebrief.news/en/standard/article/53362/play-goes-on-at-the-mcg-as-melbourne-hits-41c", "supports": "Melbourne reached 41 C on December 29, 2026" }
+  ],
+  "scenes": [
+    { "narration": "Three millimeters of grass helped end a five day cricket match in two.", "sfx": [{ "word": "two.", "sound": "a deep cinematic impact" }] },
+    { "narration": "That was last year. This week, the same ground went to day five. The plan? A haircut." },
+    { "narration": "A pitch is rolled soil with a thin cover of grass. The greener it is, the more balls dart sideways." },
+    { "narration": "In 2024, the grass was 7 millimeters. In 2025 they left 10, fearing heat would flatten it. 36 wickets fell in two days.", "sfx": [{ "word": "36", "sound": "a deep cinematic impact" }] },
+    { "narration": "Over 90,000 tickets were refunded. The loss, about 10 million Australian dollars.", "sfx": [{ "word": "refunded.", "sound": "a soft whoosh" }] },
+    { "narration": "This year's plan was 6 to 8. Rain ate most of day one, but in four days, only 24 fell." },
+    { "narration": "And that heat? 41 degrees Celsius, Tuesday. One year late. Subscribe, and see the tiny reason behind a big story, every day." }
+  ]
+}
