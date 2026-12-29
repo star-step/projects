@@ -1,0 +1,28 @@
+{
+  "title": "How Diwali bent India's industrial growth number",
+  "description": "India's industrial output grew 2.8 percent in November 2026, after 14.2 percent in October. The statistics ministry says the slowdown is partly due to a shift in the festive calendar, which left fewer working days.\n\nNovember is a quick estimate and may be revised; October is the revised figure (first published as 13.2 percent). The 8.4 percent compares the October and November index levels added together: 245.2 in 2026 against 226.2 in 2025. Economists disagree on how much the calendar explains: ICRA prefers the two-month average, while Bank of Baroda's chief economist called November a disappointment.\n\nFor information only. Not investment advice.",
+  "hashtags": ["#IndiaEconomy", "#Diwali", "#IIP", "#economy", "#shorts"],
+  "tags": ["india industrial production november 2026", "iip november 2026", "india iip data", "india economy", "diwali economy", "festive calendar effect", "base effect explained", "year on year growth explained", "india factory output", "rbi repo rate", "economy explained"],
+  "voice": "bm_daniel",
+  "palette": { "bg": "#17352F", "ink": "#FBF4E4", "accent": "#FFB43A", "muted": "#8FB0A5" },
+  "sources": [
+    { "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355902&reg=48&lang=2", "supports": "primary, Ministry of Statistics, December 28th 2026: growth 2.8 percent in November, index 117.8 against 114.6 a year earlier" },
+    { "url": "https://www.millenniumpost.in/business/index-of-industrial-production-records-28-growth-in-november-688678", "supports": "ministry says the slowdown is partly attributable to the festive calendar and fewer working days; mining down 4.7 percent" },
+    { "url": "https://www.forbesindia.com/business/economy/indias-industrial-output-growth-slows-to-2-8-in-november-article/3002097", "supports": "October revised to 14.2 percent; ICRA and Bank of Baroda views" },
+    { "url": "https://english.gujaratsamachar.com/news/business/indias-industrial-growth-crashes-to-28percent-from-142percent-in-a-month-blame-diwali-mostly-17258868042", "supports": "Diwali on October 20th 2025 and November 8th 2026; October had an easy comparison; two months together 8.4 percent" },
+    { "url": "https://www.indiangovtscheme.com/indias-index-of-industrial-production-records-growth-of-13-2-in-october-2026/", "supports": "October 2025 index 111.6" },
+    { "url": "https://www.drikpanchang.com/hindu-festivals/diwali/diwali.html", "supports": "Diwali dates" },
+    { "url": "https://upstox.com/news/market-news/economy/rbi-mpc-meeting-live-updates-governor-sanjay-malhotra-speech-address-highlights-repo-rate-december-4-2026/liveblog-204453/", "supports": "Reserve Bank raised its key rate to 6 percent on December 4th 2026, and discussed growth and inflation" },
+    { "url": "https://www.angelone.in/news/research/rbi-monetary-policy-review-report-december-2026-repo-rate-hiked-by-50-bps-to-6-growth-and-inflation-projections", "supports": "rate of 6 percent, set alongside growth and inflation projections" },
+    { "url": "https://www.business-standard.com/article/finance/link-all-new-floating-rate-home-auto-loans-to-repo-from-oct-rbi-to-banks-119090401264_1.html", "supports": "new floating-rate home loans are linked to an outside benchmark, mostly the Reserve Bank's key rate" }
+  ],
+  "scenes": [
+    { "narration": "India's industrial growth dropped from 14.2 percent to 2.8, partly because a festival moved.", "sfx": [{ "word": "2.8,", "sound": "a deep cinematic impact" }] },
+    { "narration": "The statistics ministry published the new number on December 28th. It compares each month with the same month a year before." },
+    { "narration": "Last year, Diwali fell on October 20th. This year, it came on November 8th. The holiday had switched months.", "sfx": [{ "word": "November", "sound": "a soft whoosh" }] },
+    { "narration": "So October was compared with a festival month, and looked brilliant. November lost working days, and looked weak." },
+    { "narration": "Put both months together, and growth is 8.4 percent. But the calendar is only part of it. Mining shrank by 4.7 percent.", "sfx": [{ "word": "8.4", "sound": "a switch click" }] },
+    { "narration": "Why care? The Reserve Bank weighs growth and prices when it sets its key rate, now 6 percent. And that rate feeds into home loans." },
+    { "narration": "One holiday can bend a whole country's number. Subscribe, and we'll trace the next big number back to its cause.", "sfx": [{ "word": "Subscribe,", "sound": "a page turn" }] }
+  ]
+}
