@@ -1,6 +1,6 @@
 # Shorts
 
-Makes one narrated, captioned video a day for each channel and delivers it on Telegram and as a private YouTube draft, which the owner publishes. A scheduled Claude session per channel follows
+Makes one narrated, captioned video a day for each channel and delivers it on Telegram and YouTube. Videos go public at 9 pm India time unless the owner stops them; markets and trends wait for the owner. A scheduled Claude session per channel follows
 [the daily-short skill](../.claude/skills/daily-short/SKILL.md): it researches, writes and draws; the scripts here do the rest.
 
 | File | Job |
@@ -11,7 +11,7 @@ Makes one narrated, captioned video a day for each channel and delivers it on Te
 | `voice.py` | Narration, sound effects, and the timing of every word |
 | `make.sh` | Voice, render, loudness, contact sheet |
 | `post.py` | Description and keywords, within YouTube's limits |
-| `youtube.py` | Upload a private draft, and send its link on Telegram |
+| `youtube.py` | Upload a video as private, schedule it, and send its link on Telegram |
 | `telegram.py` | Send the video, title, description and keywords to the channel's topic |
 
 The `videos` folders are the record of what has been covered.
@@ -25,7 +25,7 @@ The `videos` folders are the record of what has been covered.
 
 ## YouTube
 
-A channel gets drafts as soon as its key is saved. Once:
+Once:
 
 1. In [Google Cloud](https://console.cloud.google.com), create a project and enable **YouTube Data API v3**.
 2. Set up the OAuth consent screen as **External**, then set its publishing status to **In production**. In "Testing", access ends after 7 days.
