@@ -1,0 +1,28 @@
+{
+  "title": "It dropped coupons and lost $4.3 billion in sales",
+  "description": "In February 2012 the US department store J.C. Penney replaced nearly all of its coupons and sales events with lower everyday prices. Net sales for that year fell from $17.26 billion to $12.985 billion. In a later annual report the company put the fall mainly down to that strategy, which had not resonated with customers.\n\nThe strategy also changed the stores and the merchandise, so pricing was not the only thing that moved. The count of 590 sales events and the full-price share come from the company's own statements to the press. The $20 and $12 prices near the end are an illustration.",
+  "hashtags": ["#jcpenney", "#pricing", "#retail", "#business", "#shorts"],
+  "tags": ["jcpenney", "jc penney coupons", "fair and square pricing", "jcpenney failure", "pricing psychology", "reference price", "price anchoring", "retail history", "business stories", "business mistakes", "why stores have sales", "coupon psychology"],
+  "voice": "am_fenrir",
+  "palette": { "bg": "#DCE8F0", "ink": "#10203A", "accent": "#C2255C", "muted": "#566579" },
+  "sources": [
+    { "url": "https://www.sec.gov/Archives/edgar/data/1166126/000116612614000017/jcp-0201201410k.htm", "supports": "annual report: net sales $12,985 million in 2012 against $17,260 million in 2011, down $4,275 million or 24.8%; decline attributed primarily to the prior strategy of everyday low prices and substantially eliminated promotions, which did not resonate with customers" },
+    { "url": "https://www.csmonitor.com/Business/Latest-News-Wires/2013/0228/JCPenney-shares-plunge-after-no-sales-bust", "supports": "2012 revenue down 24.8% to $12.98 billion from $17.26 billion; coupons and most sales dropped for everyday low prices" },
+    { "url": "https://fortune.com/2012/01/25/ron-johnsons-rx-for-jc-penney/", "supports": "590 promotional events in a year, more than one a day" },
+    { "url": "https://www.washingtontimes.com/news/2012/jul/26/jc-penney-tweaks-pricing-strategy-again/", "supports": "company statement: 590 unique sale events simplified into three types of pricing" },
+    { "url": "https://uk.fashionnetwork.com/news/Penney-to-simplify-pricing-in-strategy-overhaul,515974.html", "supports": "Reuters: only 0.2 percent of sales came from full price items" },
+    { "url": "https://business.time.com/2013/01/30/j-c-penney-brings-back-sales-but-whats-the-deal-with-those-suggested-prices/", "supports": "less than 1% of revenue at list price; suggested retail prices now displayed" },
+    { "url": "https://www.washingtonpost.com/lifestyle/style/jc-penney-prices-put-to-the-test/2012/02/06/gIQAypmK4Q_story.html", "supports": "suggested retail prices cut by 40 percent to everyday prices" },
+    { "url": "https://www.sciencenews.org/article/psychology-jc-penney-why-shoppers-it-when-retailers-play-games-prices", "supports": "everyday prices in many cases 40% lower than before; why shoppers respond to a comparison price" },
+    { "url": "https://www.mprnews.org/story/2013/01/28/business/jc-penney-sales", "supports": "AP, January 28 2013: sales events coming back; tags or signs planned for more than half the merchandise, showing the manufacturer's suggested price beside the everyday price, because shoppers want a reference price" }
+  ],
+  "scenes": [
+    { "narration": "A store dropped its coupons, and lost 4.3 billion dollars in sales.", "sfx": [{ "word": "lost", "sound": "a deep cinematic impact" }] },
+    { "narration": "In 2011, JC Penney ran 590 sales events. More than one a day. Less than 1 percent of sales were at full price." },
+    { "narration": "So in 2012, it wiped out nearly all of them. Instead, it set many everyday prices about 40 percent lower.", "sfx": [{ "word": "wiped", "sound": "a soft whoosh" }] },
+    { "narration": "But in one year, sales fell from 17.3 billion dollars to 13 billion." },
+    { "narration": "Its own report blamed the strategy. And within a year, sales events were coming back." },
+    { "narration": "It also planned new tags on more than half its goods, showing a second price, suggested by the maker." },
+    { "narration": "Because a low price is just a number, until it sits beside a bigger one. Subscribe, and see the decisions hiding behind everyday numbers.", "sfx": [{ "word": "bigger", "sound": "a pop" }] }
+  ]
+}
