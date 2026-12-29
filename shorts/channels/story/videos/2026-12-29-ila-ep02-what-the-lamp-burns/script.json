@@ -1,0 +1,17 @@
+{
+  "title": "Ila and the Last Lamp, Ep 2: What the Lamp Burns",
+  "description": "Last time, the sea forgot a whole island, and Ila, a lamplighter's apprentice, used her last oil to save an old woman who says Ila was born there.\n\nEpisode 2: now the sea has forgotten the woman's name, and she is fading. The lamp is dry, but there is something else it will burn, and Ila has to choose what to give it. An original story told with shadow puppets, about loss and memory.",
+  "hashtags": ["#shadowpuppets", "#animatedstory", "#fantasy", "#shorts"],
+  "tags": ["ila and the last lamp", "shadow puppet story", "animated story", "fantasy series", "story about memory", "story about loss", "sea story", "clockwork heron", "magic lamp story", "episode 2", "original animation"],
+  "voice": "bf_emma",
+  "palette": { "bg": "#160D0A", "ink": "#FFF3DC", "accent": "#FFD23F", "muted": "#7A3618" },
+  "sources": [],
+  "scenes": [
+    { "narration": "An old woman was vanishing, one finger at a time. The sea had forgotten her name.", "sfx": [{ "word": "vanishing,", "sound": "a soft whoosh" }] },
+    { "narration": "Whatever Ila's lamp shines on is remembered. So she raised it. One, two, three. But the lamp was dry." },
+    { "narration": "Oil is not all it burns, said Bosun, her clockwork heron, who cannot lie. It burns memories.", "sfx": [{ "word": "clockwork", "sound": "a clock ticking" }] },
+    { "narration": "So Ila chose a small one. A song, and somebody in a big warm coat, singing. She fed it to the lamp." },
+    { "narration": "The lamp roared gold. Back came the woman's hands. Then her face. Then her name. Maren.", "sfx": [{ "word": "roared", "sound": "a fire whoosh" }, { "word": "Maren.", "sound": "a bell chime" }] },
+    { "narration": "That, said Bosun, was your mother's song. Ila looked down at her coat, far too big for her. What, she asked, is a mother? Subscribe, and sail on with Ila each day, until she finds who wore that coat." }
+  ]
+}
