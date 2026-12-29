@@ -13,6 +13,8 @@ from pathlib import Path
 
 import requests
 
+import post
+
 ROOT = Path(__file__).parent
 TOPICS = ROOT / "topics.json"
 
@@ -46,21 +48,22 @@ def setup() -> None:
 
 def messages(script: dict) -> list[str]:
     """Title, description and keywords, each in its own message, so that one tap copies it."""
-    links = "\n".join(source["url"] for source in script["sources"])
-    description = "\n\n".join(filter(None, [
-        script["description"],
-        f"Sources:\n{links}" if links else "",
-        "Narrated with a synthetic voice.",
-        " ".join(script["hashtags"]),
-    ]))
-    parts = [("Title", script["title"]), ("Description", description), ("Keywords", ", ".join(script["tags"]))]
+    parts = [("Title", script["title"]), ("Description", post.description(script)), ("Keywords", post.keywords(script))]
     return [f"<b>{name}</b>\n<pre>{html.escape(text)}</pre>" for name, text in parts]
+
+
+def topic(channel: str) -> dict:
+    config = json.loads(TOPICS.read_text())
+    return {"chat_id": config["chat"], "message_thread_id": config["topics"][channel]}
+
+
+def say(channel: str, text: str) -> None:
+    call("sendMessage", json={**topic(channel), "text": text})
 
 
 def send(channel: str, slug: str) -> None:
     script = json.loads((ROOT / "channels" / channel / "videos" / slug / "script.json").read_text())
-    config = json.loads(TOPICS.read_text())
-    target = {"chat_id": config["chat"], "message_thread_id": config["topics"][channel]}
+    target = topic(channel)
     with open(ROOT / "build" / f"{slug}.mp4", "rb") as video:
         call("sendVideo", data={**target, "width": 1080, "height": 1920, "supports_streaming": "true"},
              files={"video": (f"{slug}.mp4", video, "video/mp4")})

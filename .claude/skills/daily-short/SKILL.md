@@ -5,7 +5,7 @@ description: Make one narrated, captioned vertical video for one of the channels
 
 # Daily short
 
-One run makes one video for the channel named in the request and delivers it on Telegram, where the owner uploads it by hand. Work in `shorts/`. Any command that fails stops the run: report the error, and do not send the video.
+One run makes one video for the channel named in the request and delivers it on Telegram and, for channels that are connected, as a private YouTube draft. The owner publishes it. Work in `shorts/`. Any command that fails stops the run: report the error, and do not send the video.
 
 ## 1. Set up
 
@@ -37,6 +37,7 @@ Copy the shape of `channels/facts/videos/2026-12-25-voyager-light-day/script.jso
 - Write what should be said: `5 billion dollars`, `40 percent`, `US`. Symbols and abbreviations with full stops are rejected.
 - `sources`: every link used, and which claim it supports. These go in the description.
 - `title`: under 60 characters, true, and no stronger than the sources.
+- `description`: two to six sentences. With the sources, hashtags and keywords it must stay under 5000 bytes; `make.sh` checks this.
 - `hashtags`: three to five, the most specific first. `tags`: eight to fifteen search phrases a viewer would type.
 - `palette`: chosen for this subject. Text needs strong contrast with `bg`.
 - `sfx`: two to five in the whole video, each on the word where something happens on screen. Ask for plain things ("a soft whoosh", "a camera shutter"). An unknown sound is an error: choose another.
@@ -65,5 +66,6 @@ Fix and render again until: nothing overlaps or is cut off at any point in a mov
 
 1. Run `.venv/bin/python telegram.py send <channel>/<slug>`, once.
 2. Commit the video's folder, and only that, then `git pull --rebase` and `git push` to the current branch. This is what keeps tomorrow's run from repeating the subject.
+3. If `YOUTUBE_REFRESH_TOKEN_<CHANNEL>` is set, run `.venv/bin/python youtube.py upload <channel>/<slug>`, once. It uploads a private draft, which the owner publishes, and sends its link on Telegram. Never make a video public. If it fails, report the exact error and do not run it again: the draft may already be there.
 
-Finish by reporting the title, the subject in one sentence, and the sources. If the video was sent but the push failed, say so first.
+Finish by reporting the title, the subject in one sentence, and the sources. If the video was sent but the push or the upload failed, say so first. Say whether there is a YouTube draft.

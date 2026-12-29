@@ -11,6 +11,8 @@ import soundfile as sf
 import soxr
 from kokoro_onnx import Kokoro
 
+import post
+
 ROOT = Path(__file__).parent
 FPS = 30
 RATE = 48000
@@ -26,6 +28,7 @@ def check_script(script: dict, fiction: bool) -> None:
         raise ValueError("title must be 1-100 characters")
     if not fiction and len({s["url"].split("/")[2] for s in script["sources"]}) < 2:
         raise ValueError("needs sources from at least 2 different sites")
+    post.description(script)
     for scene in script["scenes"]:
         if bad := re.findall(r"[^\w\s.,!?'’:;-]", scene["narration"]):
             raise ValueError(f"spell out {bad} in: {scene['narration']!r}")
