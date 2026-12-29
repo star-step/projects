@@ -1,8 +1,9 @@
-"""Puts finished videos on YouTube, private until 9 pm in India. Markets and trends stay private until the owner publishes them.
+"""Puts finished videos on YouTube, private until their publishing slot. Markets and trends stay private until the owner publishes them.
 
   youtube.py channels                            the YouTube channel behind every saved key
   youtube.py upload <channel>/<slug> "<check>"   upload build/<slug>.mp4, and send its link on Telegram
                                                  with what the owner should check before it goes public
+  youtube.py slots                               how videos did in each publishing slot
 
 The OAuth client id and secret are never here: they are a network secret for oauth2.googleapis.com
 that the environment's proxy puts on the token request. Each channel has its own refresh token, in
@@ -11,8 +12,10 @@ YOUTUBE_REFRESH_TOKEN_<CHANNEL>, which is useless without them.
 import json
 import os
 import sys
+from collections import defaultdict
 from datetime import datetime, timedelta
 from pathlib import Path
+from statistics import median
 from zoneinfo import ZoneInfo
 
 import requests
@@ -27,6 +30,9 @@ CATEGORIES = {"facts": "28", "history": "27", "machines": "28", "markets": "25",
               "money": "27", "space": "28", "story": "1", "trends": "24"}
 OWNER_PUBLISHES = {"markets", "trends"}  # live news, prices and real companies
 INDIA = ZoneInfo("Asia/Kolkata")
+US = ZoneInfo("America/New_York")
+# Studies of Shorts favour late afternoon and evening where the viewers are. Which viewers is what the rotation finds out.
+SLOTS = [(21, INDIA), (16, US), (19, US)]
 
 
 def ok(response: requests.Response) -> requests.Response:
@@ -59,10 +65,17 @@ def recent_titles(s: requests.Session) -> set[str]:
     return {item["snippet"]["title"] for item in ok(response).json()["items"]}
 
 
-def publish_time(now: datetime) -> datetime:
-    """The next 9 pm in India that leaves the owner at least an hour to stop the video."""
-    nine = now.astimezone(INDIA).replace(hour=21, minute=0, second=0, microsecond=0)
-    return nine if nine - now >= timedelta(hours=1) else nine + timedelta(days=1)
+def publish_time(channel: str, now: datetime) -> datetime:
+    """Today's slot for the channel: the next time it comes round that leaves the owner an hour to stop the video.
+
+    The slots rotate, so that every channel uses each one equally often, on every day of the week.
+    """
+    turn = now.astimezone(INDIA).toordinal() + sorted(CATEGORIES).index(channel)
+    hour, zone = SLOTS[turn % len(SLOTS)]
+    at = now.astimezone(zone).replace(hour=hour, minute=0, second=0, microsecond=0)
+    while at.timestamp() - now.timestamp() < 3600:
+        at += timedelta(days=1)
+    return at
 
 
 def upload(channel: str, slug: str, check: str) -> None:
@@ -76,9 +89,9 @@ def upload(channel: str, slug: str, check: str) -> None:
     if channel in OWNER_PUBLISHES:
         plan = "Draft. It stays private until you publish it."
     else:
-        goes_public = publish_time(datetime.now(INDIA))
+        goes_public = publish_time(channel, datetime.now(INDIA))
         status["publishAt"] = goes_public.isoformat()
-        plan = f"Goes public by itself on {goes_public:%d %B at %H:%M} India time. To stop it, set Visibility to Private."
+        plan = f"Goes public by itself on {goes_public.astimezone(INDIA):%d %B at %H:%M} India time. To stop it, set Visibility to Private."
 
     start = ok(s.post(
         "https://www.googleapis.com/upload/youtube/v3/videos",
@@ -108,10 +121,36 @@ def channels() -> None:
         print(f"{name:<9} {found['snippet']['title']}  {found['snippet'].get('customUrl', '')}")
 
 
+def slots() -> None:
+    """Views after at least a week, as a multiple of the channel's own median, so that big channels do not decide."""
+    scores = defaultdict(list)
+    for channel in sorted(CATEGORIES.keys() - OWNER_PUBLISHES):
+        s = session(channel)
+        playlist = own_channel(s)["contentDetails"]["relatedPlaylists"]["uploads"]
+        items = ok(s.get(f"{API}/playlistItems", params={"part": "contentDetails", "maxResults": 50, "playlistId": playlist}, timeout=60)).json()["items"]
+        ids = ",".join(item["contentDetails"]["videoId"] for item in items)
+        videos = ok(s.get(f"{API}/videos", params={"part": "snippet,statistics,status", "id": ids}, timeout=60)).json()["items"]
+        found = []
+        for video in videos:
+            at = datetime.fromisoformat(video["snippet"]["publishedAt"])
+            slot = next((x for x in SLOTS if (at.astimezone(x[1]).hour, at.minute % 30) == (x[0], 0)), None)
+            if slot and video["status"]["privacyStatus"] == "public" and datetime.now(INDIA) - at >= timedelta(days=7):
+                found.append((slot, int(video["statistics"]["viewCount"])))
+        typical = median([views for _, views in found]) if found else 0
+        for slot, views in found:
+            if typical:
+                scores[slot].append(views / typical)
+    for hour, zone in SLOTS:
+        ratios = scores[hour, zone]
+        print(f"{hour}:00 {zone.key:<17} {len(ratios):>4} videos   " + (f"{median(ratios):.2f} x the channel's usual views" if ratios else "no data yet"))
+
+
 if __name__ == "__main__":
     match sys.argv[1:]:
         case ["channels"]:
             channels()
+        case ["slots"]:
+            slots()
         case ["upload", video, check]:
             upload(*video.split("/"), check)
         case _:

@@ -66,6 +66,6 @@ Fix and render again until: nothing overlaps or is cut off at any point in a mov
 
 1. Run `.venv/bin/python telegram.py send <channel>/<slug>`, once.
 2. Commit the video's folder, and only that, then `git pull --rebase` and `git push` to the current branch. This is what keeps tomorrow's run from repeating the subject.
-3. Run `.venv/bin/python youtube.py upload <channel>/<slug> "<check>"`, once. It uploads the video as private and sends its link on Telegram. Most channels then go public by themselves at 9 pm India time, so `<check>` is the owner's only warning: in one to three plain sentences, name every claim that rests on one source, that sources dispute, or that you could not confirm. Write "Nothing found" only if that is true. If it fails, report the exact error and do not run it again: the video may already be there.
+3. Run `.venv/bin/python youtube.py upload <channel>/<slug> "<check>"`, once. It uploads the video as private and sends its link on Telegram. Most videos then go public by themselves a few hours later, so `<check>` is the owner's only warning: in one to three plain sentences, name every claim that rests on one source, that sources dispute, or that you could not confirm. Write "Nothing found" only if that is true. If it fails, report the exact error and do not run it again: the video may already be there.
 
 Finish by reporting the title, the subject in one sentence, and the sources. If the video was sent but the push or the upload failed, say so first. Say when the video goes public, or that it is a draft.
