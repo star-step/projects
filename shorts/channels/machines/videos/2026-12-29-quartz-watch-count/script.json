@@ -1,0 +1,27 @@
+{
+  "title": "A quartz watch counts to 32,768 between ticks",
+  "description": "Inside a typical quartz watch, a tiny tuning fork of quartz crystal vibrates 32,768 times a second. That number is two multiplied by itself fifteen times, so a chip can halve it fifteen times and get exactly one pulse a second, which a small motor turns into a tick. The drawing is simplified: the layout, the gear teeth and the size of the bending are illustrations, and the vibration is slowed down. Some quartz watches step their hands at other rates.",
+  "hashtags": ["#quartzwatch", "#howitworks", "#engineering", "#shorts"],
+  "tags": ["how a quartz watch works", "quartz watch", "32768 Hz", "quartz crystal", "tuning fork crystal", "why 32768", "watch stepping motor", "inside a watch", "how things work", "clever engineering", "mechanism explained"],
+  "voice": "bm_george",
+  "palette": { "bg": "#F3EDF7", "ink": "#221A33", "accent": "#6B2FB3", "muted": "#746A85" },
+  "sources": [
+    { "url": "https://www.nist.gov/system/files/documents/calibrations/sp432-02.pdf", "supports": "NIST Special Publication 432: when the crystal has oscillated 32,768 times, the watch records that one second has elapsed" },
+    { "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication960-12e1.pdf", "supports": "NIST Special Publication 960-12: 32,768 is a power of two, converted to one pulse per second by a simple 15 stage divide-by-two circuit; the battery powers the oscillator and the counting circuitry" },
+    { "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/TN/nbstechnicalnote695.pdf", "supports": "a voltage across a quartz crystal makes it expand or contract, depending on its polarity" },
+    { "url": "https://www.microcrystal.com/en/products/khz-quartz-crystals/ds10/", "supports": "watch crystal: a tuning fork resonator under vacuum in a sealed tubular metal can" },
+    { "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6903618", "supports": "tuning fork quartz crystal; the two tines vibrate in inverse phase" },
+    { "url": "https://patents.google.com/patent/US4028880A/en", "supports": "watch divider with fifteen stages taking 32,768 Hz down to 1 Hz" },
+    { "url": "https://patents.google.com/patent/US4912692", "supports": "a pulse in the drive coil turns the magnet rotor half a revolution, and a gear train passes it on as one step of the seconds hand" },
+    { "url": "https://patents.google.com/patent/US4312059A/en", "supports": "the current in the coil changes direction every second, so the two-pole rotor keeps turning one way" }
+  ],
+  "scenes": [
+    { "narration": "A typical quartz watch counts to 32,768 between ticks.", "sfx": [{ "word": "ticks.", "sound": "a clock tick" }] },
+    { "narration": "What it counts is hidden in this metal can: a tiny tuning fork, cut from quartz crystal." },
+    { "narration": "Put a voltage across quartz, and it changes shape. So a battery can keep the fork vibrating, 32,768 times a second." },
+    { "narration": "Why such a strange number? Because you can halve it, and halve it again. Fifteen times, and you land on exactly one." },
+    { "narration": "A chip does the halving. Each of its fifteen stages passes on only every second beat, until a single pulse comes out.", "sfx": [{ "word": "pulse", "sound": "a soft bell" }] },
+    { "narration": "That pulse fires a coil. The coil flips a magnet half a turn, and gears make that one step of the hand.", "sfx": [{ "word": "flips", "sound": "a switch click" }, { "word": "step", "sound": "a clock tick" }] },
+    { "narration": "So a tick is not the heartbeat of the watch. It is every 32,768th beat.", "sfx": [{ "word": "beat.", "sound": "a clock tick" }] }
+  ]
+}
