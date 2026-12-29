@@ -29,6 +29,8 @@ def check_script(script: dict, fiction: bool) -> None:
     if not fiction and len({s["url"].split("/")[2] for s in script["sources"]}) < 2:
         raise ValueError("needs sources from at least 2 different sites")
     post.description(script)
+    if "subscribe" not in script["scenes"][-1]["narration"].lower():
+        raise ValueError("the last scene must invite the viewer to subscribe")
     for scene in script["scenes"]:
         if bad := re.findall(r"[^\w\s.,!?'’:;-]", scene["narration"]):
             raise ValueError(f"spell out {bad} in: {scene['narration']!r}")

@@ -35,7 +35,8 @@ Copy the shape of `channels/facts/videos/2026-12-25-voyager-light-day/script.jso
 
 - 5 to 7 scenes, 90 to 130 words in total, for 30 to 50 seconds. One idea a scene.
 - The first sentence is the surprise itself. No greeting, no "did you know". Write five openings, rank them with `python3 -I skills/instagram-agent-skill/skills/ig-reel/hookscore.py --hook "..."`, and use the score to drop weak ones, not to pick a false one.
-- Plain spoken English, short sentences, concrete comparisons. The last line should land, not ask for likes.
+- Plain spoken English, short sentences, concrete comparisons. The story ends on a line that lands.
+- After that line, in the same last scene, one sentence of 6 to 14 words invites the viewer to subscribe. It must contain the word "subscribe" and grow out of this video's own subject: a promise the channel keeps, a small joke or a callback. For a quartz watch: "Subscribe. It takes about 32,768 beats." For a story: "Subscribe, before the sea forgets this one too." Never a bare "subscribe for more", never the wording of an earlier video on the channel, and never a promise of a particular next subject. No begging, and nothing about likes or comments. Draw it as part of the scene, in the channel's look, without YouTube's logo or button.
 - Write what should be said: `5 billion dollars`, `40 percent`, `US`. Symbols and abbreviations with full stops are rejected.
 - `sources`: every link used, and which claim it supports. These go in the description.
 - `title`: under 60 characters, true, and no stronger than the sources.
