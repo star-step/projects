@@ -1,6 +1,6 @@
 # Shorts
 
-Makes two narrated, captioned videos a day for each channel and delivers it on Telegram and YouTube. Videos go public by themselves, one in the morning and one in the evening in India, at hours that alternate until `youtube.py slots` shows which work best; markets and trends wait for the owner. A scheduled Claude session per channel follows
+Makes two narrated, captioned videos a day for each channel and delivers it on Telegram and YouTube. Videos go public by themselves, one in the morning and one in the evening in India, at hours that alternate until `youtube.py slots` shows which work best. A scheduled Claude session per channel follows
 [the daily-short skill](../.claude/skills/daily-short/SKILL.md): it researches, writes and draws; the scripts here do the rest.
 
 | File | Job |

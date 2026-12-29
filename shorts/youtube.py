@@ -1,4 +1,4 @@
-"""Puts finished videos on YouTube, private until their publishing slot. Markets and trends stay private until the owner publishes them.
+"""Puts finished videos on YouTube, private until their publishing slot.
 
   youtube.py channels                            the YouTube channel behind every saved key
   youtube.py upload <channel>/<slug> "<check>"   upload build/<slug>.mp4, and send its link on Telegram
@@ -28,7 +28,6 @@ API = "https://www.googleapis.com/youtube/v3"
 KEY = "YOUTUBE_REFRESH_TOKEN_"
 CATEGORIES = {"facts": "28", "history": "27", "machines": "28", "markets": "25", "mind": "27",
               "money": "27", "space": "28", "story": "1", "trends": "24"}
-OWNER_PUBLISHES = {"markets", "trends"}  # live news, prices and real companies
 INDIA = ZoneInfo("Asia/Kolkata")
 # Hours in India. Its morning is the evening in the US, so the two halves also show where the viewers are.
 MORNING = (6, 8)
@@ -83,14 +82,7 @@ def upload(channel: str, slug: str, check: str) -> None:
     if script["title"] in recent_titles(s):
         raise RuntimeError(f"already on the channel: {script['title']!r}")
 
-    status = {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False}
-    if channel in OWNER_PUBLISHES:
-        plan = "Draft. It stays private until you publish it."
-    else:
-        goes_public = publish_time(channel, datetime.now(INDIA))
-        status["publishAt"] = goes_public.isoformat()
-        plan = f"Goes public by itself on {goes_public:%d %B at %H:%M} India time. To stop it, set Visibility to Private."
-
+    goes_public = publish_time(channel, datetime.now(INDIA))
     start = ok(s.post(
         "https://www.googleapis.com/upload/youtube/v3/videos",
         params={"uploadType": "resumable", "part": "snippet,status"},
@@ -103,14 +95,20 @@ def upload(channel: str, slug: str, check: str) -> None:
                 "categoryId": CATEGORIES[channel],
                 "defaultLanguage": "en",
             },
-            "status": status,
+            "status": {
+                "privacyStatus": "private",
+                "publishAt": goes_public.isoformat(),
+                "selfDeclaredMadeForKids": False,
+                "containsSyntheticMedia": False,
+            },
         },
         timeout=60,
     ))
     result = ok(s.put(start.headers["Location"], data=video, headers={"Content-Type": "video/mp4"}, timeout=600)).json()
     link = f"https://studio.youtube.com/video/{result['id']}/edit"
     print(f"{link} ({result['status']['privacyStatus']}, publishAt {result['status'].get('publishAt')})")
-    telegram.say(channel, f"{plan}\n{link}\n\nCheck: {check}")
+    telegram.say(channel, f"Goes public by itself on {goes_public:%d %B at %H:%M} India time. "
+                          f"To stop it, set Visibility to Private.\n{link}\n\nCheck: {check}")
 
 
 def channels() -> None:
@@ -122,7 +120,7 @@ def channels() -> None:
 def slots() -> None:
     """Views after at least a week, as a multiple of the channel's own median, so that big channels do not decide."""
     scores = defaultdict(list)
-    for channel in sorted(CATEGORIES.keys() - OWNER_PUBLISHES):
+    for channel in sorted(CATEGORIES):
         s = session(channel)
         playlist = own_channel(s)["contentDetails"]["relatedPlaylists"]["uploads"]
         items = ok(s.get(f"{API}/playlistItems", params={"part": "contentDetails", "maxResults": 50, "playlistId": playlist}, timeout=60)).json()["items"]
