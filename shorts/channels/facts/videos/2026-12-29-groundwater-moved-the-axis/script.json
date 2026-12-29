@@ -1,0 +1,26 @@
+{
+  "title": "We pumped so much water that Earth's axis moved",
+  "description": "Between 1993 and 2010, the world lost an estimated 2,150 billion metric tons of groundwater, much of which ended up in the sea. A 2023 study found that moving that much weight shifted the pole Earth spins around by about 80 centimeters. The groundwater total comes from a model, and the study used the measured drift of the pole to test it. The shift does not change the seasons: the pole naturally wanders by several meters within a year. Tilts and paths in the drawings are exaggerated to show the idea.",
+  "hashtags": ["#groundwater", "#earth", "#geography", "#shorts"],
+  "tags": ["groundwater moved earth's axis", "earth axis shift", "north pole moving", "groundwater pumping", "polar motion", "earth's rotation", "aquifer depletion", "sea level rise", "geography facts", "earth science", "science facts", "shorts"],
+  "voice": "am_michael",
+  "palette": { "bg": "#FFCF56", "ink": "#14213D", "accent": "#0A46B4", "muted": "#C9822B" },
+  "sources": [
+    { "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023GL103509", "supports": "2,150 billion tons of groundwater lost 1993 to 2010 (model estimate); pole drift of about 78.5 cm from it; the measured drift matches only with groundwater included" },
+    { "url": "https://news.agu.org/press-release/weve-pumped-so-much-groundwater-that-weve-nudged-the-earths-spin", "supports": "nearly 80 cm east; model off by 78.5 cm without groundwater; spinning top comparison; pole moves several meters within a year; no risk to the seasons" },
+    { "url": "https://www.jpl.nasa.gov/news/nasa-study-solves-two-mysteries-about-wobbling-earth/", "supports": "independent NASA study: water moved off the land shifts the spin axis" },
+    { "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4846461", "supports": "the NASA study itself: land water storage and ice explain recent polar motion" },
+    { "url": "https://www.nasa.gov/earth/nasa-funded-studies-explain-how-climate-is-changing-earths-rotation/", "supports": "loss of groundwater is among the causes of polar motion; the pole has moved about 10 meters in 120 years, mostly for other reasons" },
+    { "url": "https://unhabitat.org/sites/default/files/2022/09/380721eng.pdf", "supports": "UN World Water Development Report 2022: 69 percent of groundwater withdrawn goes to agriculture" },
+    { "url": "https://www.epa.gov/greatlakes/physical-features-great-lakes", "supports": "Lake Erie holds 484 cubic kilometers, so 2,150 is about 4.4 Lake Eries" }
+  ],
+  "scenes": [
+    { "narration": "We have pumped so much water out of the ground that Earth's axis moved.", "sfx": [{ "word": "axis", "sound": "a soft whoosh" }] },
+    { "narration": "From 1993 to 2010, the world lost an estimated 2 trillion tons of groundwater. That would fill Lake Erie more than four times." },
+    { "narration": "Most of the groundwater we pump goes to farms. In the end, much of it reaches the sea.", "sfx": [{ "word": "reaches", "sound": "a water splash" }] },
+    { "narration": "And Earth spins like a top. Move some of the weight, and it spins a little differently." },
+    { "narration": "The pole shifted by about 80 centimeters. That is not quite a yardstick.", "sfx": [{ "word": "80", "sound": "a soft thud" }] },
+    { "narration": "The seasons are safe: the pole wanders by several meters a year anyway. But scientists could only explain where it was drifting once they counted the missing groundwater." },
+    { "narration": "Every well is just a small hole in the ground. Together, they nudged the Earth." }
+  ]
+}
