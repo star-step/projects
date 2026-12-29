@@ -1,0 +1,27 @@
+{
+  "title": "Your body makes nearly 4 million cells a second",
+  "description": "Scientists estimate that an adult body replaces about 330 billion cells a day, close to 4 million every second. Most of them are blood cells. But the nerve cells in your cortex are, as far as carbon dating can tell, as old as you are. The figures are estimates for a typical adult, and the running count in the video assumes a steady 330 billion cells a day.",
+  "hashtags": ["#humanbody", "#cells", "#brain", "#shorts"],
+  "tags": ["how many cells does your body make", "330 billion cells a day", "human body facts", "does your body replace itself", "red blood cells", "how old are your cells", "brain cells as old as you", "carbon dating neurons", "biology facts", "science facts", "shorts"],
+  "voice": "am_michael",
+  "palette": { "bg": "#CDEBE3", "ink": "#1A1F3D", "accent": "#BE123C", "muted": "#7FB3A8" },
+  "sources": [
+    { "url": "https://www.nature.com/articles/s41591-020-01182-9", "supports": "about 330 billion cells and 80 grams replaced a day; close to 90 percent are blood cells" },
+    { "url": "https://wis-wander.weizmann.ac.il/node/11205", "supports": "about 80 days to make as many cells as the body has" },
+    { "url": "https://www.scientificamerican.com/article/our-bodies-replace-billions-of-cells-every-day/", "supports": "330 billion a day; 30 trillion in 80 to 100 days" },
+    { "url": "https://www.merckmanuals.com/professional/hematology/approach-to-the-patient-with-anemia/red-blood-cell-production", "supports": "red blood cells last about 120 days" },
+    { "url": "https://pubmed.ncbi.nlm.nih.gov/16901981/", "supports": "nerve cells of the cortex date from around birth, from bomb-test carbon-14 in their DNA" },
+    { "url": "https://pubmed.ncbi.nlm.nih.gov/16009139/", "supports": "carbon dating of DNA in human cells" },
+    { "url": "https://gml.noaa.gov/ccgg/isotopes/bombspike.html", "supports": "the spike of carbon-14 in the air from nuclear tests" },
+    { "url": "https://eos.org/articles/radiocarbons-blast-from-the-past", "supports": "the size and later fall of the carbon-14 spike" }
+  ],
+  "scenes": [
+    { "narration": "Your body makes nearly 4 million new cells every second.", "sfx": [{ "word": "4", "sound": "a bubble pop" }] },
+    { "narration": "That adds up to about 330 billion a day. Together, they weigh about as much as a kiwi fruit.", "sfx": [{ "word": "kiwi", "sound": "a soft thud" }] },
+    { "narration": "Almost nine in ten are blood cells. A red blood cell lasts only about four months, so your bone marrow never stops making more." },
+    { "narration": "In roughly three months, you make as many new cells as you have in your entire body.", "sfx": [{ "word": "entire", "sound": "a soft whoosh" }] },
+    { "narration": "But you are not all new. The nerve cells in your cortex, the folded outer layer of your brain, are about as old as you are." },
+    { "narration": "Scientists worked it out by carbon dating their DNA. Cold War nuclear tests had left a date stamp in the air.", "sfx": [{ "word": "stamp", "sound": "a heavy thud" }] },
+    { "narration": "So your blood is a few months old. But the cells you are thinking with have been there since the start." }
+  ]
+}
