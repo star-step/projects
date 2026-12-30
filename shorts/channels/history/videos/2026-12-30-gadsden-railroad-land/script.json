@@ -1,0 +1,28 @@
+{
+  "title": "The bottom of Arizona was bought for a train",
+  "description": "On December 30th, 1853, the United States and Mexico signed the Gadsden Purchase. The US wanted land for a southern railroad to the Pacific, and also hoped to settle quarrels left over from the Mexican-American War. The Senate cut the deal down to 10 million dollars for nearly 30,000 square miles, and it took effect in 1854. The first railroad to the Pacific then took a route through Utah, and trains reached Tucson only in 1880. The Tohono O'odham Nation says its people were not told of the sale, and that their land was divided almost in half. Maps are from Natural Earth: the border before the deal is simplified, because its eastern end was disputed, and the rail lines are simplified too. The other drawings are illustrations.",
+  "hashtags": ["#gadsdenpurchase", "#arizona", "#railroad", "#history", "#shorts"],
+  "tags": ["gadsden purchase", "gadsden purchase explained", "why is arizona's border slanted", "us mexico border history", "arizona history", "tucson history", "southern pacific railroad", "transcontinental railroad", "december 30 1853", "tohono o'odham history", "how the us got its shape", "sunset route"],
+  "voice": "bf_emma",
+  "palette": { "bg": "#F1E8D2", "ink": "#1C1510", "accent": "#8A4B08", "muted": "#7A6A55" },
+  "sources": [
+    { "url": "https://history.state.gov/milestones/1830-1860/gadsden-purchase", "supports": "US State Department historians: land for a southern transcontinental railroad, and conflicts left after the war; price cut from 15 to 10 million dollars" },
+    { "url": "https://www.archives.gov/legislative/features/nm-az-statehood/gadsden.html", "supports": "National Archives: roughly 30,000 square miles; ratified with changes by the Senate; final in June 1854" },
+    { "url": "https://avalon.law.yale.edu/19th_century/mx1853.asp", "supports": "the treaty, dated December 30, 1853" },
+    { "url": "https://ebsco.com/research-starters/history/gadsden-purchase", "supports": "29,670 square miles; with 10 million dollars, just over 50 cents an acre" },
+    { "url": "https://www.tonation-nsn.gov/history-culture/", "supports": "Tohono O'odham Nation: land divided almost in half; people not informed that a purchase had been made" },
+    { "url": "https://www.nps.gov/articles/goldenspike.htm", "supports": "National Park Service: first transcontinental railroad completed in Utah in 1869" },
+    { "url": "https://www.library.pima.gov/content/train-first-in-tucson/", "supports": "first train in Tucson, March 20, 1880" },
+    { "url": "https://www.up.com/content/dam/upcom/corp-comm/documents/us-guide/pdf-arizona-usguide.pdf", "supports": "Union Pacific: the Arizona line from Yuma to San Simon is part of its Los Angeles to El Paso freight corridor; Tucson is its principal terminal in Arizona" },
+    { "url": "https://www.hmdb.org/m.asp?m=38177", "supports": "the 1851 survey line at 32 degrees 22 minutes north, used for the old border on the map" }
+  ],
+  "scenes": [
+    { "narration": "The bottom of Arizona was bought for a train.", "sfx": [{ "word": "train.", "sound": "a steam train whistle" }] },
+    { "narration": "In the early eighteen fifties, the US wanted a railroad to the Pacific. A promising southern route dipped into Mexico." },
+    { "narration": "So on December 30th, eighteen fifty-three, a treaty was signed. The final price was ten million dollars, for nearly thirty thousand square miles. Just over fifty cents an acre.", "sfx": [{ "word": "signed.", "sound": "a rubber stamp thud" }] },
+    { "narration": "The O'odham people already lived there. They were not told that their land had been sold. The new border cut it almost in half." },
+    { "narration": "Then the railroad went somewhere else. In eighteen sixty-nine, the first line to the Pacific crossed Utah instead.", "sfx": [{ "word": "Utah", "sound": "a hammer hitting metal" }] },
+    { "narration": "The first train did not reach the area's main town until eighteen eighty, twenty-six years after the deal." },
+    { "narration": "Freight still rolls through today. And that slanted corner on the US map is what a railroad plan left behind. Subscribe, and find the old deals still hiding in the maps you use.", "sfx": [{ "word": "Subscribe,", "sound": "a soft whoosh" }] }
+  ]
+}
