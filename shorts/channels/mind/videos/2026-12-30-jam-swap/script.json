@@ -1,0 +1,25 @@
+{
+  "title": "The jam swap that most shoppers missed",
+  "description": "In a study published in 2010, researchers ran a tasting stall in a Swedish supermarket with 180 shoppers. Two-ended jars let them secretly swap the jam or tea a shopper had just picked for the one they had turned down. Only 33.3 percent of the jam swaps, and 32.2 percent of the tea swaps, were detected. Psychologists call this choice blindness. An earlier version with photos of faces has been repeated by a separate team in Singapore. Researchers still debate how much of the silence is people who did notice and did not say so.",
+  "hashtags": ["#choiceblindness", "#psychology", "#mind", "#shorts"],
+  "tags": ["choice blindness", "jam experiment", "psychology experiment", "psychology facts", "decision making", "why we choose", "Swedish supermarket study", "Petter Johansson Lars Hall", "consumer psychology", "human behavior", "confabulation", "stick figure explainer"],
+  "voice": "af_sarah",
+  "palette": { "bg": "#CFE8E1", "ink": "#1D2733", "accent": "#B3124E", "muted": "#4F7770" },
+  "sources": [
+    { "url": "https://www.sciencedirect.com/science/article/abs/pii/S0010027710001381", "supports": "Hall et al. 2010, Cognition: supermarket tasting stall, 180 consumers, jam and tea, no more than a third of swaps detected, no more than half for Cinnamon-Apple and bitter Grapefruit" },
+    { "url": "https://portal.research.lu.se/en/publications/magic-at-the-marketplace-choice-blindness-for-the-taste-of-jam-an/", "supports": "Lund University record of the same study: shoppers explained the choice while sampling the swapped jam" },
+    { "url": "https://www.scientificamerican.com/article/when-free-choice-is-an-illusion/", "supports": "jars with two compartments, open at both ends, flipped in secret; the switch noticed about a third of the time" },
+    { "url": "https://www.bps.org.uk/research-digest/what-do-i-want-dont-ask-me-choice-blindness-market-stall", "supports": "British Psychological Society report on the jam study" },
+    { "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0108515", "supports": "Singapore repeat of the faces version, 2014: 16.9 percent of swaps detected on the spot, against 13 percent in the original" },
+    { "url": "https://courses.lumenlearning.com/suny-hvcc-psychology-1/chapter/psych-in-real-life-choice-blindness/", "supports": "the original faces study with 120 people, 13 percent of swaps detected immediately, and the Singapore repeat" },
+    { "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1598254/full", "supports": "the debate over people who notice and do not say so (description only)" }
+  ],
+  "scenes": [
+    { "narration": "Shoppers explained why they picked their favorite jam, with the wrong jam in their mouths.", "sfx": [{ "word": "wrong", "sound": "a pop" }] },
+    { "narration": "This was a Swedish supermarket. 180 shoppers compared jams and teas, and picked their favorites." },
+    { "narration": "But each jar had two ends, with a different jam in each. One quiet flip, and the second taste came from the jam they rejected.", "sfx": [{ "word": "flip,", "sound": "a soft whoosh" }] },
+    { "narration": "Shoppers caught only one jam swap in three. Even cinnamon apple, traded for bitter grapefruit, got past them at least half the time." },
+    { "narration": "An earlier test used photos of faces. 120 people caught 13 percent of the swaps on the spot. A repeat in Singapore got 17.", "sfx": [{ "word": "photos", "sound": "a camera shutter" }] },
+    { "narration": "So a good reason is not proof of a real choice. Sometimes we explain one we never made. Subscribe, and each day we'll flip over another belief about yourself.", "sfx": [{ "word": "Subscribe,", "sound": "a soft whoosh" }] }
+  ]
+}
