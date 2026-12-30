@@ -1,0 +1,26 @@
+{
+  "title": "The forgetting curve began with one man",
+  "description": "Around 1880, the German psychologist Hermann Ebbinghaus memorized rows of 13 nonsense syllables, waited, and learned them again. The learning time he saved was his measure of memory: about 58 percent after 20 minutes, 44 after an hour, 34 after a day and 21 after 31 days. Saved time is not the same thing as the share of syllables he could recite. He was his own only subject. In 2015, Murre and Dros published a repeat in which one 22-year-old man spent 70 hours on the test. The result was similar, with the biggest difference at 31 days, when he saved much less. Two people are still very few, and the exact numbers will differ with the person and the material.",
+  "hashtags": ["#forgettingcurve", "#memory", "#psychology", "#shorts"],
+  "tags": ["forgetting curve", "Ebbinghaus", "Hermann Ebbinghaus", "how fast we forget", "memory experiment", "nonsense syllables", "psychology facts", "history of psychology", "savings method", "replication study", "why we forget", "stick figure explainer"],
+  "voice": "af_sarah",
+  "palette": { "bg": "#F7D9CC", "ink": "#2A1F2D", "accent": "#006156", "muted": "#875F52" },
+  "sources": [
+    { "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120644", "supports": "Murre and Dros 2015: Ebbinghaus tested only himself, rows of 13 syllables, the savings measure; the repeat with one man of 22, 70 hours, similar results, greatest deviation at 31 days" },
+    { "url": "https://link.springer.com/article/10.3758/s13423-022-02172-3", "supports": "review of the savings method: relearning time saved; about 58 percent after 20 minutes, 44 after an hour, 34 after a day" },
+    { "url": "https://psychclassics.yorku.ca/Ebbinghaus/memory7.htm", "supports": "Ebbinghaus's own chapter on retention over time, in English translation" },
+    { "url": "https://www.york.ac.uk/depts/maths/histstat/ebbinghaus_biog.htm", "supports": "some 2300 nonsense syllables; lists learned and relearned" },
+    { "url": "https://pioneersofhumanbehaviour.com/lab/forgetting-curve/", "supports": "all seven measured values, including 21.1 percent after 31 days" },
+    { "url": "https://studycardsai.com/blog/ebbinghaus-forgetting-curve-exact-percentages", "supports": "the same seven values" },
+    { "url": "https://studycardsai.com/blog/memory-retention-statistics", "supports": "the 2015 repeat saved far less after 31 days than Ebbinghaus did" }
+  ],
+  "scenes": [
+    { "narration": "The famous forgetting curve comes from one man testing just one person: himself.", "sfx": [{ "word": "himself.", "sound": "a pop" }] },
+    { "narration": "Around 1880, Hermann Ebbinghaus made up over two thousand nonsense syllables, and memorized them in rows of 13." },
+    { "narration": "Then he waited, and learned each row again. The time he saved showed how much had stayed." },
+    { "narration": "After 20 minutes, he saved 58 percent of the work. After an hour, 44. After a day, 34.", "sfx": [{ "word": "58", "sound": "a pop" }] },
+    { "narration": "Then the drop almost stops. A whole month later, he still saved 21 percent." },
+    { "narration": "But that is one memory. So in 2015, another man spent 70 hours repeating the test. The curve had a similar shape, though he kept far less after a month." },
+    { "narration": "Forgetting starts as a sprint, then slows to a stroll. Subscribe, and get one strange fact about your mind each day, before it slips away.", "sfx": [{ "word": "Subscribe,", "sound": "a soft whoosh" }] }
+  ]
+}
