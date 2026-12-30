@@ -1,0 +1,30 @@
+{
+  "title": "This moon rises in the west, twice a day",
+  "description": "Phobos, the larger of the two moons of Mars, goes all the way around the planet in 7 hours and 39 minutes. Mars needs more than 24 hours to turn once, so Phobos outruns the ground below it: seen from Mars, it comes up in the west and goes down in the east, twice every Martian day. It orbits closer to its planet than any other known moon, and it sinks by about six feet a century. In tens of millions of years it will either crash into Mars or break up into a ring; estimates of when differ from study to study. Mars, the orbit of Phobos, Earth and our Moon are drawn to scale where the screen says so. Phobos is enlarged, and the views from the ground and the breakup are illustrations.",
+  "hashtags": ["#phobos", "#mars", "#astronomy", "#space", "#shorts"],
+  "tags": ["phobos", "phobos moon", "moon of mars", "mars moons", "moon that rises in the west", "phobos orbit", "phobos crash into mars", "mars ring", "mars facts", "closest moon to a planet", "solar system", "space facts"],
+  "voice": "af_heart",
+  "palette": { "bg": "#040203", "ink": "#FBEFE6", "accent": "#FF9A6B", "muted": "#B8988B" },
+  "sources": [
+    { "url": "https://sci.esa.int/web/mars-express/-/31031-phobos", "supports": "European Space Agency: orbit of 7 h 39 min, three times faster than Mars turns, rises in the west and sets in the east" },
+    { "url": "https://www.planetary.org/worlds/phobos-and-deimos", "supports": "The Planetary Society: 5,989 km (3,721 miles) above the surface, the closest orbit of any moon in the Solar System" },
+    { "url": "https://solarsystem.nasa.gov/moons/mars-moons/phobos/in-depth.amp", "supports": "NASA: sinks about 1.8 meters (six feet) a century, will crash into Mars or break up into a ring" },
+    { "url": "https://www.space.com/20346-phobos-moon.html", "supports": "size and orbit of Phobos" },
+    { "url": "https://en.wikipedia.org/wiki/Phobos_(moon)", "supports": "mean diameter about 22 km (14 miles), orbital speed 2.14 km a second, just over 11 hours between risings, twice every Martian day" },
+    { "url": "https://astro.if.ufrgs.br/solar/phobos.htm", "supports": "orbital speed 2.14 km a second, orbit radius" },
+    { "url": "https://www.bibalex.org/eclipse2006/MarsEclipses.htm", "supports": "about four and a half hours to cross the sky" },
+    { "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html", "supports": "NASA fact sheet: length of the Martian day, 24.66 hours; radius of Mars and of Earth" },
+    { "url": "https://www.rmg.co.uk/stories/space-astronomy/how-far-away-moon", "supports": "average distance to our Moon, 384,400 km" },
+    { "url": "https://pure.psu.edu/en/publications/the-demise-of-phobos-and-development-of-a-martian-ring-system/", "supports": "Black and Mittal, Nature Geoscience 2015: Phobos can break up into a ring" },
+    { "url": "https://www.sciencenews.org/article/phobos-create-ring-around-red-planet", "supports": "breakup in 20 to 40 million years" }
+  ],
+  "scenes": [
+    { "narration": "This moon races around Mars three times before the day is over.", "sfx": [{ "word": "races", "sound": "a soft whoosh" }] },
+    { "narration": "It is called Phobos. It is only about 14 miles wide, and it covers more than a mile every second." },
+    { "narration": "It circles faster than Mars itself can turn. So from the ground, it rises in the west, and sets in the east." },
+    { "narration": "One crossing takes about four hours. And then it comes back, twice in every Martian day." },
+    { "narration": "It is so quick because it flies so low, about 3,700 miles up. Our own Moon is more than 60 times higher.", "sfx": [{ "word": "60", "sound": "a soft whoosh" }] },
+    { "narration": "And it is sinking. Every century, Mars pulls it about six feet closer." },
+    { "narration": "In tens of millions of years, it will crash down, or be torn into a ring. Subscribe, and find out what else is racing around out there tonight.", "sfx": [{ "word": "torn", "sound": "a deep cinematic impact" }] }
+  ]
+}
