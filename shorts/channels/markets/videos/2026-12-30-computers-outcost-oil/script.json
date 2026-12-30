@@ -1,0 +1,30 @@
+{
+  "title": "US computer imports are now 2.5 times its crude bill",
+  "description": "From January to October 2026, the United States imported about 340 billion dollars of computers and about 135 billion dollars of crude oil, according to US Census Bureau trade data. A year earlier, computers were at 167 billion. On December 28th 2026, the Bureau's early estimate for November put goods imports at 373.6 billion dollars, exports at 210.9 billion and the gap at 162.7 billion.\n\nThe computer figure leaves out accessories and chips, which are counted separately. Capital goods also include machinery and other equipment, and the report does not say how much of it is for AI. The November figures are an early estimate and can be revised. The consumer price figure is for computers, peripherals and smart home assistants, November 2025 to November 2026.\n\nFor information only. Not investment advice.",
+  "hashtags": ["#USimports", "#trade", "#AI", "#economy", "#shorts"],
+  "tags": ["us computer imports 2026", "us goods trade deficit november 2026", "ai data center imports", "computers vs crude oil imports", "ai servers mexico taiwan", "census bureau trade data", "why are laptops more expensive", "memory chip shortage 2026", "pc prices rising", "us trade gap explained", "supply chain", "economy explained"],
+  "voice": "bm_daniel",
+  "palette": { "bg": "#2A2350", "ink": "#F7F2FF", "accent": "#FFC23D", "muted": "#8D83C4" },
+  "sources": [
+    { "url": "https://www.census.gov/econ/indicators/2026/advance_report2611.pdf", "supports": "primary, US Census Bureau, December 28th 2026: November goods deficit 162.7 billion dollars, exports 210.9 billion, imports 373.6 billion, October deficit 149.7 billion" },
+    { "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/28/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge/", "supports": "news agency report, December 28th 2026: imports of 373.6 billion led by a 5.2 percent rise in capital goods" },
+    { "url": "https://fourweekmba.com/us-goods-trade-deficit-record-162-7-billion-november-2026-capital-goods-imports-80-percent/", "supports": "Census table: capital goods imports 181.5 billion in November 2026, 49 percent of goods imports" },
+    { "url": "https://www.bea.gov/sites/default/files/2026-12/trad1026.pdf", "supports": "primary, Census Bureau and Bureau of Economic Analysis: October 2026 trade report, whose Exhibit 8 holds imports by end use" },
+    { "url": "https://fourweekmba.com/us-imports-2026-computers-up-284-billion-medicines-down-100-billion/", "supports": "Exhibit 8, January to October: computers 167 billion in 2025 and 340 billion in 2026; crude oil 118 billion and 135 billion" },
+    { "url": "https://www.forbes.com/sites/kenroberts/2026/12/10/us-trade-deficit-is-largest-ever-tops-100-billion-a-record-sixth-month/", "supports": "computer imports, largely for AI data centers, now worth more than oil or motor vehicle imports" },
+    { "url": "https://mexiconewsdaily.com/business/mexico-moves-past-taiwan-as-top-ai-server-exporter-to-united-states/", "supports": "Mexico and Taiwan are the two largest suppliers of servers to the US" },
+    { "url": "https://www.gartner.com/en/newsroom/press-releases/2026-10-12-gartner-says-worldwide-pc-shipments-declined-22-point-4-percent-in-third-quarter-of-2026-as-component-cost-inflation-raised-asps", "supports": "Gartner: scarce components and memory costs passed on to PC buyers" },
+    { "url": "https://www.gartner.com/en/newsroom/press-releases/2026-02-26-gartner-says-surging-memory-costs-will-reduce-global-pc-and-smartphone-shipments-in-2026", "supports": "Gartner: memory costs raise PC prices in 2026" },
+    { "url": "https://www.bls.gov/news.release/cpi.t07.htm", "supports": "primary, Bureau of Labor Statistics: computers, peripherals and smart home assistants up 10.5 percent in the year to November 2026; all items up 3.7 percent" },
+    { "url": "https://github.com/topojson/world-atlas", "supports": "country outlines on the map, from Natural Earth (public domain)" }
+  ],
+  "scenes": [
+    { "narration": "America now spends over twice as much on imported computers as on imported crude oil.", "sfx": [{ "word": "twice", "sound": "a deep cinematic impact" }] },
+    { "narration": "From January to October, computers came to 340 billion dollars, double the year before. Crude oil came to 135 billion." },
+    { "narration": "Many are servers for AI data centers. Most servers come from Mexico and Taiwan.", "sfx": [{ "word": "Mexico", "sound": "a soft whoosh" }] },
+    { "narration": "On December 28th, the Census Bureau put November's goods imports at 373.6 billion dollars. Nearly half were capital goods, computers included." },
+    { "narration": "Those servers need memory chips. So does your laptop. Supply is short, and Gartner says PC makers pass the cost on." },
+    { "narration": "By November, computers and related gear cost Americans 10.5 percent more than a year before. Prices overall rose 3.7.", "sfx": [{ "word": "10.5", "sound": "a switch click" }] },
+    { "narration": "So part of the AI boom hangs on your next laptop. Subscribe, and see how far your other price tags have travelled.", "sfx": [{ "word": "Subscribe,", "sound": "a page turn" }] }
+  ]
+}
