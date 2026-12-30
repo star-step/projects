@@ -1,0 +1,29 @@
+{
+  "title": "The US won 83 golds. McDonald's had promised burgers",
+  "description": "Before the 1984 Los Angeles Olympics, McDonald's handed out scratch cards. Each one named an event, and if the US won a medal in it, the card was worth food: a Big Mac for gold, fries for silver, a Coca-Cola for bronze. In May 1984 the Soviet Union announced a boycott, and East Germany joined it. Those were the two teams that had finished ahead of the US in 1976.\n\nThe US won 83 golds and 174 medals. The New York Times reported at the time that some restaurants had run short of Big Macs; the company did not confirm it, and it never published what the giveaway cost. The card and the disappearing burgers in the video are illustrations.",
+  "hashtags": ["#1984olympics", "#mcdonalds", "#businesshistory", "#marketing", "#shorts"],
+  "tags": ["mcdonalds 1984 olympics", "when the us wins you win", "1984 olympics boycott", "mcdonalds scratch card", "free big mac promotion", "marketing history", "los angeles 1984", "promotion that backfired", "business history", "business stories", "us medals 1984", "soviet boycott 1984"],
+  "voice": "am_fenrir",
+  "palette": { "bg": "#7A2A1C", "ink": "#FFF3DF", "accent": "#FFC93C", "muted": "#E3B49F" },
+  "sources": [
+    { "url": "https://en.wikipedia.org/wiki/McDonald%27s_1984_Olympics_promotion", "supports": "scratch cards naming Olympic events; Big Mac for gold, fries for silver, Coca-Cola for bronze; the company has been discreet about the cost; cites the New York Times, 10 August 1984, Big Mac's Olympic Giveaway" },
+    { "url": "https://laist.com/news/food/mcdonalds-olympics", "supports": "prizes; quotes the 1984 New York Times that some of McDonald's 6,600 US outlets had reportedly run short of Big Macs" },
+    { "url": "https://ultimateclassicrock.com/mcdonalds-1984-olympics/", "supports": "how the game worked; the shortage was reported but not verified by the company" },
+    { "url": "https://www.thetakeout.com/1763221/mcdonalds-olympics-1984-promotion/", "supports": "cards given with orders; McDonald's never disclosed the cost" },
+    { "url": "https://olympics.com/en/olympic-games/los-angeles-1984/medals", "supports": "US in 1984: 83 gold, 61 silver, 30 bronze, 174 in total" },
+    { "url": "https://www.olympedia.org/editions/21", "supports": "US in 1984: 83 gold, 174 medals" },
+    { "url": "https://olympics.com/en/olympic-games/montreal-1976/medals", "supports": "1976 golds: Soviet Union 49, East Germany 40, US 34" },
+    { "url": "https://en.wikipedia.org/wiki/1976_Summer_Olympics_medal_table", "supports": "1976 golds: Soviet Union 49, East Germany 40, US 34" },
+    { "url": "https://www.history.com/this-day-in-history/may-8/soviets-announce-boycott-of-1984-olympics", "supports": "Soviet boycott announced 8 May 1984, less than three months before the Games" },
+    { "url": "https://www.wikiwand.com/en/articles/1984_Summer_Olympics_boycott", "supports": "East Germany joined the Soviet-led boycott" }
+  ],
+  "scenes": [
+    { "narration": "McDonald's promised free Big Macs for American gold medals. Then America won 83.", "sfx": [{ "word": "83.", "sound": "a cash register" }] },
+    { "narration": "It was the summer of 1984. Customers got scratch cards, and each card named an Olympic event." },
+    { "narration": "If the US won gold in it, you got a Big Mac. Silver, fries. Bronze, a Coke." },
+    { "narration": "In 1976, the US came third in golds, behind the Soviet Union and East Germany." },
+    { "narration": "Then, less than three months before the Games, the Soviets announced a boycott. East Germany joined them.", "sfx": [{ "word": "boycott.", "sound": "a low punchy hit" }] },
+    { "narration": "The US won 83 golds, and 174 medals in all. Some restaurants reportedly ran short of Big Macs." },
+    { "narration": "McDonald's never said what it cost. A promise looks cheap, until your rivals stay home. Subscribe, and see what the real world does to business plans.", "sfx": [{ "word": "Subscribe,", "sound": "a soft whoosh" }] }
+  ]
+}
