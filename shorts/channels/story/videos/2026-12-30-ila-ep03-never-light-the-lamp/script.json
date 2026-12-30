@@ -1,0 +1,17 @@
+{
+  "title": "Ila and the Last Lamp, Ep 3: Never Light the Lamp",
+  "description": "Last time, Ila burned the memory of her mother's song in her lamp, to bring back Maren, an old woman the sea had forgotten.\n\nEpisode 3: a letter hidden in Ila's coat tells her never to light the lamp again. Then a ship begins to vanish with nine sailors aboard, and there is no time to read the second page. An original story told with shadow puppets, about loss, memory and what it costs to save something.",
+  "hashtags": ["#shadowpuppets", "#animatedstory", "#fantasy", "#shorts"],
+  "tags": ["ila and the last lamp", "shadow puppet story", "animated story", "fantasy series", "story about memory", "mystery letter story", "ghost ship story", "sea story", "clockwork heron", "story with a twist", "episode 3", "original animation"],
+  "voice": "bf_emma",
+  "palette": { "bg": "#160D0A", "ink": "#FFF3DC", "accent": "#FFD23F", "muted": "#7A3618" },
+  "sources": [],
+  "scenes": [
+    { "narration": "The letter in Ila's coat had one rule. Never light the lamp.", "sfx": [{ "word": "letter", "sound": "paper rustle" }] },
+    { "narration": "But only her lamp could bring back what the sea forgot. And tonight, the sea was forgetting a ship." },
+    { "narration": "First the sails went. Then the stern. Nine sailors crowded onto the half that was left.", "sfx": [{ "word": "sails", "sound": "a soft whoosh" }] },
+    { "narration": "Read on, begged Maren, the old woman at the oars. There is no time, said Ila. One. Two. Three. She lit it.", "sfx": [{ "word": "lit", "sound": "a match strike" }] },
+    { "narration": "Back came the stern, the sails, and nine cheering voices. There is a second page, said Bosun, her clockwork heron, always truthful, and always late." },
+    { "narration": "What the lamp gives back, it said, the sea takes from somewhere else. Behind them, the harbour was gone. And the letter was signed. Ila. Subscribe, and find out with her what else she has made herself forget.", "sfx": [{ "word": "gone.", "sound": "a deep cinematic impact" }] }
+  ]
+}
