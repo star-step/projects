@@ -1,0 +1,29 @@
+{
+  "title": "The No. 1 album that sold 4,000 copies in a week",
+  "description": "Bing Crosby's Ultimate Christmas is the No. 1 album in the US on the Billboard 200 dated January 2, 2027. It is Crosby's first No. 1 since 1958. The album earned 113,000 units in the week of December 18 to 24, 2026, but only 4,000 were album sales. About 109,000 came from streaming.\n\nThe chart has counted streams since December 2014. For charts since January 2026, one album unit has equaled 1,000 paid streams, down from 1,250, or 2,500 streams with ads, down from 3,750. The number for streams with ads changes again in January 2027.\n\nThe White Christmas most often heard today is the 1947 recording. Drawings are illustrations; the squares and triangles are counted to scale.",
+  "hashtags": ["#BingCrosby", "#Billboard200", "#WhiteChristmas", "#music", "#shorts"],
+  "tags": ["bing crosby number one album", "ultimate christmas bing crosby", "billboard 200 explained", "how do music charts work", "album equivalent units", "streams per album sale", "christmas albums chart", "white christmas 1947 recording", "music streaming charts", "number one album in america", "longest gap between number ones"],
+  "voice": "af_bella",
+  "palette": { "bg": "#1626B8", "ink": "#FFFFFF", "accent": "#FFE14A", "muted": "#6F80F5" },
+  "sources": [
+    { "url": "https://www.billboard.com/lists/bing-crosby-first-number-one-album-since-1958-billboard-200/", "supports": "No. 1 on the chart dated January 2, 2027; first since 1958, nearly 69 years; 113,000 units, 109,000 of them from streaming, December 18 to 24" },
+    { "url": "https://variety.com/2026/music/news/bing-crosby-tops-billboard-album-chart-ultimate-christmas-1236984863/", "supports": "4,000 units were album sales; eight of the top ten were Christmas albums" },
+    { "url": "https://consequence.net/2026/12/bing-crosby-ultimate-christmas-no-1-album/", "supports": "record for the longest gap between No. 1 albums" },
+    { "url": "https://www.irishtimes.com/culture/music/2026/12/28/bing-crosby-breaks-us-chart-record-with-first-no-1-album-in-almost-69-years/", "supports": "record gap of almost 69 years" },
+    { "url": "https://www.npr.org/sections/therecord/2014/11/25/366542943/commerce-vs-consumption-a-revolutionary-rethink-of-billboards-album-chart", "supports": "the chart began counting streams in December 2014" },
+    { "url": "https://www.billboard.com/pro/billboard-charts-add-more-weight-on-demand-streaming-2026/", "supports": "2026 formula: 20 percent fewer paid streams per album unit" },
+    { "url": "https://stereogum.com/2483141/billboard-announces-new-streaming-math-for-album-charts/news", "supports": "1,000 paid or 2,500 ad-supported streams per album, down from 1,250 and 3,750" },
+    { "url": "https://www.legacy.com/news/culture-and-history/christmas-in-october-with-bing-crosby/", "supports": "Crosby died October 14, 1977; White Christmas was recorded again after the master wore out" },
+    { "url": "https://www.udiscovermusic.com/in-depth-features/dreaming-of-a-white-christmas/", "supports": "the 1942 master was worn from use, so the song was recorded again in 1947" },
+    { "url": "https://en.wikipedia.org/wiki/White_Christmas_(song)", "supports": "1947 recording date, and that it is the version most often heard" }
+  ],
+  "scenes": [
+    { "narration": "The number one album in America sold only 4,000 copies all week.", "sfx": [{ "word": "4,000", "sound": "a deep cinematic impact" }] },
+    { "narration": "The singer is Bing Crosby, who died in 1977. His last number one was in 1958. That gap is a record." },
+    { "narration": "So how did he win? The chart counts album units, and he got 113,000. A few were sales. The rest came from streaming." },
+    { "narration": "Since 2014, streams have counted too. This year, the price dropped. 1,000 paid streams now equal one album, down from 1,250.", "sfx": [{ "word": "dropped.", "sound": "a soft whoosh" }] },
+    { "narration": "So in December, old songs flood the chart. This time, eight of the top ten albums were for Christmas." },
+    { "narration": "In 1947, Crosby had to record White Christmas again. The first master had worn out.", "sfx": [{ "word": "worn", "sound": "a vinyl record scratch" }] },
+    { "narration": "A stream never wears out. It just comes back every winter. Subscribe, and see the quiet rule behind what everyone is noticing." }
+  ]
+}
