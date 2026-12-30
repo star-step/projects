@@ -1,0 +1,27 @@
+{
+  "title": "QR codes were made for car parts",
+  "description": "The QR code was announced in Japan in 1994 by Denso, a maker of car parts, because one box could carry several barcodes and each held only about 20 characters. The three squares in its corners let a scanner find it at any angle: a line through the middle of one always crosses black and white in the ratio 1:1:3:1:1. The team chose that ratio after studying magazines, leaflets and boxes, because ordinary print hardly ever makes it. Denso kept the patent but let standard codes be used without a fee. The drawings are illustrations; the ratio is drawn to scale. QR Code is a registered trademark of DENSO WAVE.",
+  "hashtags": ["#qrcode", "#invention", "#japan", "#history", "#shorts"],
+  "tags": ["who invented the qr code", "qr code history", "why qr codes have three squares", "how qr codes work", "qr code 1994", "denso wave qr code", "masahiro hara", "1:1:3:1:1 ratio", "finder pattern", "japanese inventions", "history of the barcode", "qr code car parts"],
+  "voice": "bf_emma",
+  "palette": { "bg": "#F1E8D2", "ink": "#1C1510", "accent": "#2F469C", "muted": "#7A6A55" },
+  "sources": [
+    { "url": "https://www.denso-wave.com/en/technology/vol1.html", "supports": "the developer's own account: barcodes of about 20 characters, several read at once; survey of leaflets, magazines and corrugated cartons; the 1:1:3:1:1 ratio that appears least; patterns at three corners" },
+    { "url": "https://www.qrcode.com/en/history/", "supports": "announced in 1994; least used ratio of black and white on printed matter; direction found at any angle" },
+    { "url": "https://www.aist.go.jp/pdf/aist_e/synthesiology_e/vol12_no1/vol12_01_p19_p28.pdf", "supports": "Hara's 2019 paper: ratio 1:1:3:1:1 through the centre from all directions, and its extremely low chance of occurring in letters and figures" },
+    { "url": "https://spectrum.ieee.org/how-a-board-game-and-skyscrapers-inspired-the-development-of-the-qr-code", "supports": "boxes of car parts carried several barcodes; surrounding text interfered with reading the new code" },
+    { "url": "https://ethw.org/Milestones:QR_(Quick_Response)_Code,_1994", "supports": "IEEE Milestone: QR code, 1994, for tracking components in manufacturing" },
+    { "url": "https://www.jpo.go.jp/e/news/koho/innovation/01_qrcode_e.html", "supports": "Japan Patent Office: patent filed in 1994, granted in 1999; specification open and patent available to everyone" },
+    { "url": "https://raw.githubusercontent.com/zxing/zxing/master/core/src/main/java/com/google/zxing/qrcode/detector/FinderPatternFinder.java", "supports": "a widely used open-source scanner looks for the 1:1:3:1:1 ratio" },
+    { "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9177188", "supports": "a later US patent describes detecting QR codes by the same ratio" }
+  ],
+  "scenes": [
+    { "narration": "QR codes were not made for phones. They were made for car parts.", "sfx": [{ "word": "car", "sound": "a soft whoosh" }] },
+    { "narration": "In Japan, one box of parts could carry several barcodes. Each held only about twenty characters, so workers scanned, and scanned, and scanned.", "sfx": [{ "word": "several", "sound": "a short beep" }] },
+    { "narration": "In 1994, a small team at Denso packed the data into a square. But a scanner had to find that square, fast, among all the other print." },
+    { "narration": "Their answer was three squares in the corners. Draw a line through the middle of one, at any angle. Black, white, black, white, black. One, one, three, one, one." },
+    { "narration": "They had studied magazines, leaflets and cardboard boxes, to find the pattern that ordinary print almost never makes.", "sfx": [{ "word": "magazines,", "sound": "a page turn" }] },
+    { "narration": "Denso kept the patent, but let everyone use the code for free.", "sfx": [{ "word": "everyone", "sound": "a lock click" }] },
+    { "narration": "Scanning software still hunts for that rhythm: one, one, three, one, one. Subscribe, and see what else in your pocket began on a factory floor.", "sfx": [{ "word": "Subscribe,", "sound": "a camera shutter" }] }
+  ]
+}
