@@ -1,0 +1,26 @@
+{
+  "title": "Why a Coke cost 5 cents for about 70 years",
+  "description": "From 1886 until 1959 you could buy a 6.5 ounce Coca-Cola for a nickel. Economists Daniel Levy and Andrew Young traced why: a bottling contract with a fixed syrup price, years of five-cent advertising, and vending machines that took a single coin. In the 1950s the company even asked for a 7.5 cent coin.\n\nThe bottling contract was renegotiated in 1921, but the nickel price outlived it. Some shops were already charging six or seven cents by the late 1940s, so the price faded out rather than ending in one day. The rising shop price in the third scene is an illustration.",
+  "hashtags": ["#cocacola", "#pricing", "#businesshistory", "#economics", "#shorts"],
+  "tags": ["nickel coke", "coca cola history", "why coke cost a nickel", "five cent coke", "7.5 cent coin", "pricing history", "sticky prices", "vending machine history", "coca cola bottling contract", "business stories", "business history", "economics explained"],
+  "voice": "am_fenrir",
+  "palette": { "bg": "#123C33", "ink": "#FFF4DC", "accent": "#FFC247", "muted": "#8FB5A6" },
+  "sources": [
+    { "url": "https://users.nber.org/~confer/2003/si2003/papers/me/levy.pdf", "supports": "Levy and Young, later in the Journal of Money, Credit and Banking (2004): 6.5 oz Coke at 5 cents from 1886 to 1959; 1899 contract gave bottlers syrup at a fixed price in perpetuity; new contract in 1921; single-coin vending machines; Woodruff's petition to Eisenhower for a new coin; the last nickel Cokes gone by 1959" },
+    { "url": "https://www.npr.org/sections/money/2012/11/15/165143816/why-coke-cost-a-nickel-for-70-years", "supports": "1899 bottling contract; Coca-Cola earned nothing extra if the retail price rose; painted five-cent advertisements; nickel-only machines; doubling to a dime was too much; the Treasury was asked for a 7.5 cent coin; last nickel Coke in 1959" },
+    { "url": "https://www.npr.org/transcripts/719213730", "supports": "contract renegotiated in 1921; fixed syrup price" },
+    { "url": "https://www.coca-colacompany.com/about-us/history/the-asa-candler-era", "supports": "1899: rights to bottle Coca-Cola in most of the United States sold for $1" },
+    { "url": "https://www.georgiaencyclopedia.org/articles/business-economy/coca-cola-company", "supports": "1899 bottling rights for the United States, except Mississippi" },
+    { "url": "https://www.emory.edu/EMORY_REPORT/erarchive/2001/July/erJuly.23/7_23_01coke.html", "supports": "by 1950, more than 400,000 vending machines sold bottles of Coca-Cola for a nickel" },
+    { "url": "https://www.coinworld.com/voices/gerald-tebben/the_coke_coin.html", "supports": "460,000 US vending machines, about 85 percent of them Coke's, all taking one nickel; 1953 request for a 7.5 cent coin, which the Treasury did not like; no such coin was ever made" }
+  ],
+  "scenes": [
+    { "narration": "For about 70 years, a Coke cost five cents.", "sfx": [{ "word": "five", "sound": "a coin dropped on a table" }] },
+    { "narration": "In 1899, Coca-Cola sold the bottling rights for most of America, for one dollar." },
+    { "narration": "It promised bottlers syrup at a fixed price, with no end date. If shops charged more, Coca-Cola earned nothing extra." },
+    { "narration": "So it painted the price on walls. Five cents.", "sfx": [{ "word": "painted", "sound": "a soft whoosh" }] },
+    { "narration": "That contract was rewritten in 1921. But by 1950, over 400,000 machines sold Coke for one coin, a nickel." },
+    { "narration": "A dime was double. So Coke asked the US Treasury for a seven and a half cent coin. It was never made.", "sfx": [{ "word": "never", "sound": "a low punchy hit" }] },
+    { "narration": "By 1959, the nickel Coke was gone. A price is easy to change, until you build machines around it. Subscribe, and see how one small number corners a giant." }
+  ]
+}
