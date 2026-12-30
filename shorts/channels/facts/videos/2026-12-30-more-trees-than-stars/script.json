@@ -1,0 +1,26 @@
+{
+  "title": "Earth has more trees than our galaxy has stars",
+  "description": "A 2015 study in the journal Nature put the number of trees on Earth at about 3.04 trillion. The Milky Way is usually estimated to hold 100 to 400 billion stars. Neither has been counted one by one, but even the high star estimate is more than seven times smaller.\n\nThe tree figures come from that one study, which counted plants with woody stems at least 10 cm thick at breast height. It estimated that over 15 billion trees are lost each year, with about 5 billion added by regrowth and planting, and that the total has fallen by about 46 percent since the start of human civilization. The tree and star grid, the yearly loss and the cut log are drawn to scale; the other drawings are illustrations.",
+  "hashtags": ["#trees", "#milkyway", "#nature", "#forest"],
+  "tags": ["how many trees are on earth", "more trees than stars", "trees vs stars", "3 trillion trees", "how many stars in the milky way", "stars in our galaxy", "deforestation numbers", "trees lost each year", "forest facts", "nature facts", "tree count study"],
+  "voice": "am_michael",
+  "palette": {"bg": "#2B1242", "ink": "#FFF1E0", "accent": "#9BE564", "muted": "#8A63B0"},
+  "sources": [
+    {"url": "https://www.nature.com/articles/nature14967", "supports": "about 3.04 trillion trees; over 15 billion lost each year; down about 46 percent since the start of human civilization"},
+    {"url": "https://news.yale.edu/2015/09/02/seeing-forest-and-trees-all-3-trillion-them", "supports": "previous estimate of 400 billion; satellite images combined with more than 400,000 forest plots"},
+    {"url": "https://carbonbrief.org/new-map-reveals-astronomical-scale-of-human-impact-on-forests", "supports": "about 5 billion trees added each year by regrowth and planting; fall since the onset of agriculture"},
+    {"url": "https://www.pbs.org/newshour/science/many-trees-earth", "supports": "429,775 ground observations; how a tree was defined"},
+    {"url": "https://asd.gsfc.nasa.gov/blueshift/?p=7791", "supports": "100 to 400 billion stars in the Milky Way; they cannot be counted one by one"},
+    {"url": "https://www.space.com/25959-how-many-stars-are-in-the-milky-way.html", "supports": "100 to 400 billion stars, from an ESA Gaia scientist"},
+    {"url": "https://www.snopes.com/fact-check/trees-vs-stars/", "supports": "the comparison of trees with stars in the Milky Way holds"}
+  ],
+  "scenes": [
+    {"narration": "Count every star in our galaxy, and Earth still has more trees.", "sfx": [{"word": "Earth", "sound": "a soft whoosh"}]},
+    {"narration": "Nobody can count them one by one. The usual estimate is 100 to 400 billion."},
+    {"narration": "And the trees? About 3 trillion. Even against the highest star count, trees win by more than seven to one.", "sfx": [{"word": "trillion.", "sound": "a deep cinematic impact"}]},
+    {"narration": "The old estimate was 400 billion trees. Then researchers combined satellite images with over 400 thousand counts on the ground."},
+    {"narration": "But every year, we lose around 15 billion trees. Only about 5 billion new ones replace them."},
+    {"narration": "Since farming began, the world has lost nearly half its trees."},
+    {"narration": "Nobody can plant a star. A tree just needs a hole in the ground. Subscribe, and see what else you walk past every day.", "sfx": [{"word": "Subscribe,", "sound": "one clear ringing note"}]}
+  ]
+}
