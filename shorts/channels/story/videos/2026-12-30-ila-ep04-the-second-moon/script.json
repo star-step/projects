@@ -1,0 +1,17 @@
+{
+  "title": "Ila and the Last Lamp, Ep 4: The Second Moon",
+  "description": "Last time, Ila lit her lamp to save a ship with nine sailors aboard, and learned that whatever the lamp gives back, the sea takes from somewhere else: her own harbour was gone.\n\nEpisode 4: the sea can only steal what nobody is watching. So Ila makes a plan to win the harbour back, with three pairs of eyes to guard everything that matters. Almost everything. An original story told with shadow puppets, about loss, memory and the things we forget to look at.",
+  "hashtags": ["#shadowpuppets", "#animatedstory", "#fantasy", "#shorts"],
+  "tags": ["ila and the last lamp", "shadow puppet story", "animated story", "fantasy series", "story about memory", "story about the moon", "two moons story", "sea story", "clockwork heron", "story with a twist", "episode 4", "original animation"],
+  "voice": "bf_emma",
+  "palette": { "bg": "#160D0A", "ink": "#FFF3DC", "accent": "#FFD23F", "muted": "#7A3618" },
+  "sources": [],
+  "scenes": [
+    { "narration": "The sea steals only what nobody is watching. Ila turned her back once, and a whole harbour was gone.", "sfx": [{ "word": "gone.", "sound": "a soft whoosh" }] },
+    { "narration": "Her magic lamp could bring it back. But for everything the lamp gives, the sea takes something else." },
+    { "narration": "Leave it lost, begged old Maren. No, said Ila. This time, we watch everything. So Maren watched the ship. Bosun, the clockwork heron, watched Maren. And Ila watched the empty shore.", "sfx": [{ "word": "clockwork", "sound": "a clock ticking" }] },
+    { "narration": "Up went the lamp. And house by house, the harbour came home. Nobody blinked.", "sfx": [{ "word": "Up", "sound": "a fire whoosh" }, { "word": "home.", "sound": "a bell chime" }] },
+    { "narration": "The ship was safe. The town was safe. Then the tide stopped, and the night went black. Nobody had watched the sky.", "sfx": [{ "word": "black.", "sound": "a deep cinematic impact" }] },
+    { "narration": "The sea took the moon, whispered Ila. Again, said Bosun, who only tells the truth. There used to be two. Somebody must keep watch, so subscribe, and see what the sea takes every day." }
+  ]
+}
