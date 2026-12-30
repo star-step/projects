@@ -1,0 +1,28 @@
+{
+  "title": "Saturn's rings are only about 30 feet thick",
+  "description": "Saturn's main rings are about 170,000 miles (273,500 km) across, wide enough for 21 Earths side by side. Yet NASA gives their typical thickness as about 30 feet (10 meters); some places are thicker. At that ratio, a model cut from ordinary paper, a tenth of a millimeter thick, would have to be about 1.7 miles wide. The rings are made of countless pieces of water ice, and when Earth crosses their plane, as it did on March 23, 2025, they all but vanish from view. Saturn, its main rings and the row of Earths are drawn to scale; the ice field, the city and the edge-on view are illustrations, and the line of the rings seen from the side is drawn thicker than it would be.",
+  "hashtags": ["#saturn", "#saturnrings", "#astronomy", "#space", "#shorts"],
+  "tags": ["saturn", "saturn rings", "how thick are saturn's rings", "saturn rings thickness", "how wide are saturn's rings", "saturn rings edge on", "saturn rings disappear 2025", "what are saturn's rings made of", "saturn to scale", "solar system scale", "cassini saturn", "space facts"],
+  "voice": "af_heart",
+  "palette": { "bg": "#04050A", "ink": "#F6F1E4", "accent": "#8FD6FF", "muted": "#98A3B5" },
+  "sources": [
+    { "url": "https://science.nasa.gov/saturn/facts/", "supports": "NASA: vertical height typically about 30 feet (10 meters) in the main rings" },
+    { "url": "https://science.nasa.gov/mission/cassini/science/rings/", "supports": "NASA Cassini: about 30 feet thick in most places, pieces of water ice from smaller than sand to as large as mountains" },
+    { "url": "https://www.mn.uio.no/astro/english/services/public/the-planetfield/saturn.html", "supports": "University of Oslo: average thickness about 10 meters" },
+    { "url": "https://caps.gsfc.nasa.gov/simpson/kingswood/rings/", "supports": "NASA Goddard: outer diameter of the A ring, 273,496 km" },
+    { "url": "https://pds-rings.seti.org/saturn/saturn_rings_table.html", "supports": "Planetary Data System: radii of the C, B and A rings and the Cassini Division" },
+    { "url": "https://www.syfy.com/syfy-wire/just-how-thin-are-saturns-rings", "supports": "astronomer Phil Plait: a paper model to scale would be about 1.7 miles across" },
+    { "url": "https://arxiv.org/pdf/1805.08963", "supports": "review: main ring pieces run from about 1 centimeter to about 10 meters" },
+    { "url": "https://skyandtelescope.org/observing/see-saturns-rings/", "supports": "the rings seen edge-on in March 2025" },
+    { "url": "https://science.nasa.gov/missions/hubble/hubble-views-saturn-ring-plane-crossing", "supports": "NASA Hubble: the rings almost disappear when Earth crosses their plane" }
+  ],
+  "scenes": [
+    { "narration": "Saturn's rings are 170,000 miles wide, and about 30 feet thick.", "sfx": [{ "word": "thick.", "sound": "a deep cinematic impact" }] },
+    { "narration": "Side by side, 21 Earths would fit across them." },
+    { "narration": "But stand next to the edge, and in most places it would be about as tall as a three-story house." },
+    { "narration": "Now cut a model out of paper. To be as thin as the real thing, it would have to be more than a mile and a half wide.", "sfx": [{ "word": "wide.", "sound": "a soft whoosh" }] },
+    { "narration": "And none of it is solid. It is countless pieces of water ice, mostly pebbles to boulders, each one circling Saturn on its own." },
+    { "narration": "In March 2025, Earth crossed the plane of the rings. Seen exactly from the side, they all but vanish.", "sfx": [{ "word": "vanish.", "sound": "a soft whoosh" }] },
+    { "narration": "The grandest thing in the solar system is almost not there. Subscribe, and see the rest of the sky at its real size, piece by piece." }
+  ]
+}
