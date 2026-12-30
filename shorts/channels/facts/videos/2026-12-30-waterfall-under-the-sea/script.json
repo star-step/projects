@@ -1,0 +1,27 @@
+{
+  "title": "The largest waterfall on Earth is underwater",
+  "description": "Between Greenland and Iceland, cold water from the Nordic Seas spills over an undersea ridge and sinks beneath the warmer Atlantic. It is called the Denmark Strait cataract, and it moves around 3 million cubic meters of water every second.\n\nHow tall is it? The sea floor there drops about 3,500 meters, and that is the figure often quoted. The falling water itself drops about 2,000 meters before it meets deep water that is just as cold and dense, so this video uses the smaller number. Measurements of the flow range from about 3.0 to 3.5 million cubic meters per second. The drawings are illustrations; the heights and the flow comparison are drawn to scale.",
+  "hashtags": ["#DenmarkStrait", "#ocean", "#geography", "#waterfall"],
+  "tags": ["denmark strait cataract", "largest waterfall on earth", "underwater waterfall", "biggest waterfall in the world", "denmark strait overflow", "angel falls height", "amazon river flow", "ocean currents explained", "atlantic overturning circulation", "ocean facts", "geography facts"],
+  "voice": "am_michael",
+  "palette": { "bg": "#06363B", "ink": "#FFF3DA", "accent": "#7DF2C4", "muted": "#3F8C8C" },
+  "sources": [
+    { "url": "https://oceanservice.noaa.gov/facts/largest-waterfall.html", "supports": "largest waterfall is in the Denmark Strait; cold dense Nordic water meets warmer Irminger Sea water; undetected without instruments" },
+    { "url": "https://www.livescience.com/planet-earth/rivers-oceans/denmark-strait-cataract-the-worlds-largest-waterfall-hidden-underwater-and-unlike-any-other-on-land", "supports": "falling water about 2,000 m, double Angel Falls; slope 500 to 600 km long; not visible above the waves" },
+    { "url": "https://apl.uw.edu/research/downloads/publications/tr_0103.pdf", "supports": "overflow descends from a sill at about 600 m to about 2,500 m near Cape Farewell" },
+    { "url": "https://ui.adsabs.harvard.edu/abs/2012JGRC..11712003J", "supports": "mean flow 3.4 million cubic meters per second, 1996 to 2011" },
+    { "url": "https://par.nsf.gov/servlets/purl/10285409", "supports": "flow of 3.2 to 3.5 million cubic meters per second in earlier studies; feeds the deep Atlantic circulation" },
+    { "url": "https://www.guinnessworldrecords.com/world-records/highest-waterfall", "supports": "Angel Falls, Venezuela, total drop 979 m" },
+    { "url": "https://www.mdpi.com/2306-5338/12/6/147", "supports": "Amazon River average flow about 209,000 cubic meters per second" },
+    { "url": "https://www.whoi.edu/?p=22569", "supports": "the sinking overflow is part of the circulation that carries heat north in the Atlantic" }
+  ],
+  "scenes": [
+    { "narration": "Ships sail over the largest waterfall on Earth and never see it.", "sfx": [{ "word": "waterfall", "sound": "a heavy deep whoosh" }] },
+    { "narration": "It lies between Greenland and Iceland, and it is called the Denmark Strait cataract." },
+    { "narration": "Cold water is heavier than warm water. So when northern water meets the warmer Atlantic, it sinks underneath.", "sfx": [{ "word": "sinks", "sound": "a soft whoosh" }] },
+    { "narration": "Then it falls about 2 kilometers. That is twice the height of Angel Falls." },
+    { "narration": "It carries around 3 million cubic meters every second. That is about 15 Amazon Rivers." },
+    { "narration": "Do not picture a cliff. It is a slope hundreds of kilometers long, and it helps feed the deep currents that move heat around the Atlantic." },
+    { "narration": "No spray. No rainbow. No view. Just the biggest waterfall on Earth, working unseen. Subscribe, and see what else this planet keeps out of sight.", "sfx": [{ "word": "Subscribe,", "sound": "one clear ringing note" }] }
+  ]
+}
