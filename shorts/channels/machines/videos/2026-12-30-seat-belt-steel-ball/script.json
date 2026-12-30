@@ -1,0 +1,26 @@
+{
+  "title": "The loose steel ball that locks a seat belt",
+  "description": "Many seat belt reels are locked by a loose metal ball in a small cup. When the car slows hard, the ball rolls up the side of the cup, lifts a lever, and a catch jams the reel. A second sensor on the reel reacts to a sudden pull on the belt, which is why it can lock in a parked car. The drawing is simplified: layouts differ between makers, some use other inertia sensors than a ball, and the movement is slowed down. The 25 millimeter limit is from the US federal standard for seat belts, FMVSS 209.",
+  "hashtags": ["#seatbelt", "#howitworks", "#engineering", "#shorts"],
+  "tags": ["how a seat belt works", "seat belt lock", "why seat belts lock", "seat belt retractor", "inertia reel", "emergency locking retractor", "steel ball sensor", "car safety engineering", "how things work", "clever engineering", "mechanism explained"],
+  "voice": "bm_george",
+  "palette": { "bg": "#E8EFF8", "ink": "#152033", "accent": "#CF4A0A", "muted": "#5D6B82" },
+  "sources": [
+    { "url": "https://patents.google.com/patent/US5622327", "supports": "the vehicle sensor is generally a metal ball confined in an enclosed space; a webbing sensor separately senses rapid extension of the belt and locks the retractor" },
+    { "url": "https://patents.google.com/patent/EP0761513A2/en", "supports": "the ball sits in a cup-shaped housing; its inertia makes it roll up the seat surface, lifting a lever so that a pawl enters the path of the ratchet teeth and blocks the spool" },
+    { "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5390874", "supports": "the deceleration-sensing inertia member may be a steel ball seated in a cavity" },
+    { "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11135999", "supports": "an inertia pawl on the reel lags when the belt is pulled out ever faster, and its tip engages locking teeth" },
+    { "url": "https://www.federalregister.gov/documents/2005/08/22/05-16524/federal-motor-vehicle-safety-standards-seat-belt-assemblies", "supports": "US standard FMVSS 209: emergency-locking retractors must lock before the webbing extends 25 mm at 0.7 g" },
+    { "url": "https://www.nhtsa.gov/node/75406", "supports": "NHTSA: must lock before the webbing extends 1 inch at 0.7 g" },
+    { "url": "https://auto.howstuffworks.com/car-driving-safety/safety-regulatory-devices/seatbelt3.htm", "supports": "the locking mechanism stops the spool from rotating; one kind of lock is triggered by the car's movement, another by the belt's" }
+  ],
+  "scenes": [
+    { "narration": "Many seat belts hide a loose steel ball, waiting for a crash.", "sfx": [{ "word": "ball,", "sound": "a soft whoosh" }] },
+    { "narration": "It sits in a small cup, by the reel that winds your belt. Normally, the reel turns freely." },
+    { "narration": "When the car brakes hard, the cup slows too. But the ball keeps going, and rolls up the side." },
+    { "narration": "As it climbs, it lifts a lever, jamming a catch into a toothed wheel on the reel. Locked.", "sfx": [{ "word": "Locked.", "sound": "a switch click" }] },
+    { "narration": "In the US safety test, the belt has to lock before 25 millimeters slip out. About an inch." },
+    { "narration": "Yank it in a parked car, and it often locks too. That is a second sensor, on the reel, feeling the sudden pull.", "sfx": [{ "word": "locks", "sound": "a switch click" }, { "word": "sudden", "sound": "a switch click" }] },
+    { "narration": "The ball has one job: to keep going when the car does not. Subscribe, and meet more small parts looking after you." }
+  ]
+}
