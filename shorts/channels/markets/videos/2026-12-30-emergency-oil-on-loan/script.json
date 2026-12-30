@@ -1,0 +1,30 @@
+{
+  "title": "America's emergency oil is at a record low",
+  "description": "The US Strategic Petroleum Reserve fell to 255.7 million barrels in the week to December 25th 2026, the lowest in weekly records that go back to 1982, according to US Department of Energy data. Most of the fall comes from a 172 million barrel release agreed in March 2026. The oil was exchanged, not sold: the department says it will get more than 216 million barrels back, starting in early 2027.\n\nThe release is not finished, so part of the 172 million barrels has still to leave. The cavern size is the department's figure for a typical one. The amount owed is the department's own count.\n\nFor information only. Not investment advice.",
+  "hashtags": ["#StrategicPetroleumReserve", "#oil", "#energy", "#economy", "#shorts"],
+  "tags": ["strategic petroleum reserve", "us oil reserve record low", "emergency oil reserve", "spr level december 2026", "oil reserve salt caverns", "spr exchange explained", "us department of energy", "oil supply 2026", "gasoline price explained", "crude oil", "energy security", "economy explained"],
+  "voice": "bm_daniel",
+  "palette": { "bg": "#F0D8C6", "ink": "#1C1613", "accent": "#A82E12", "muted": "#A07C68" },
+  "sources": [
+    { "url": "https://www.rte.ie/news/business/2026/1229/1604213-world-oil-prices/", "supports": "news agency report, December 29th 2026: 255.7 million barrels last week, lowest in records dating back to 1982, according to US Department of Energy data" },
+    { "url": "https://www.newsmax.com/us/oil-reserve-record-low-stockpile/2026/12/28/id/1280902/", "supports": "record low reported on December 28th 2026" },
+    { "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=W&n=PET&s=WCSSTUS1", "supports": "primary, Energy Information Administration weekly series: 259.4 million barrels on December 18th 2026, falling every week of December" },
+    { "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=MCSSTUS1&f=M", "supports": "primary, monthly series: 283.4 million barrels at the end of September 2026" },
+    { "url": "https://globaloilshock.com/en/strategic-oil-reserves/us-spr-level/", "supports": "415.4 million barrels at the end of February 2026, before the release" },
+    { "url": "https://www.energy.gov/articles/united-states-release-172-million-barrels-oil-strategic-petroleum-reserve", "supports": "primary, Department of Energy, March 11th 2026: release of 172 million barrels, part of a coordinated 400 million barrel action" },
+    { "url": "https://www.energy.gov/hgeo/opr/articles/energy-department-awards-contracts-strategic-petroleum-reserve-part-president", "supports": "primary, Department of Energy: more than 216 million barrels to be returned from early next year, including 44 million premium barrels" },
+    { "url": "https://www.energy.gov/hgeo/articles/unleashing-american-energy-dominance-hgeos-2026-year-review", "supports": "primary: 25.4 percent average premium; about 148 million barrels supplied by the end of November; release ends in early 2027" },
+    { "url": "https://www.energy.gov/hgeo/opr/spr-storage-sites", "supports": "primary: salt caverns at four sites in Texas and Louisiana; a typical cavern is 200 feet wide and 2,550 feet tall" },
+    { "url": "https://www.eia.gov/outlooks/steo/archives/Apr26.pdf", "supports": "primary: crude oil is typically around half of the retail price of gasoline" },
+    { "url": "https://energynow.com/2026/12/record-low-u-s-emergency-oil-reserves-hit-record-low-as-global-supply-concerns-persist/", "supports": "weekly fall of about 3.7 million barrels; owed more than 216 million; Iran war drawdown" },
+    { "url": "https://github.com/topojson/us-atlas", "supports": "state outlines on the map, from US Census Bureau boundaries (public domain)" }
+  ],
+  "scenes": [
+    { "narration": "America's emergency oil has never been this low in 44 years of weekly records.", "sfx": [{ "word": "low", "sound": "a deep cinematic impact" }] },
+    { "narration": "Energy Department data, out on December 28th, shows 255.7 million barrels. It sits under Texas and Louisiana, in salt caverns about half a mile tall." },
+    { "narration": "In February, the reserve held 415 million. Then the Iran war disrupted oil supplies, and in March, the US agreed to release 172 million.", "sfx": [{ "word": "172", "sound": "a soft whoosh" }] },
+    { "narration": "But that oil was not sold. It was lent to companies, who must bring back extra. The department says it is owed 216 million.", "sfx": [{ "word": "216", "sound": "a switch click" }] },
+    { "narration": "Returns start early next year. Until then, there is less oil to cushion a new shortage. And crude is about half the price of American gasoline." },
+    { "narration": "So the safety net is part oil, and part promise. Subscribe, and follow the next world event to your wallet.", "sfx": [{ "word": "Subscribe,", "sound": "a page turn" }] }
+  ]
+}
