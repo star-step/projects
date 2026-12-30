@@ -1,0 +1,116 @@
+{
+  "title": "The Times Square ball tells time backwards",
+  "description": "The New Year's Eve ball in Times Square copies the time ball, a signal ships once used to set their clocks. Greenwich began dropping one daily at one o'clock in 1833, and the time was read at the instant the ball began to fall. Times Square does the reverse: the new year begins when the ball finishes its descent.\n\nThe first Times Square drop, on December 31, 1907, replaced fireworks that the city had banned. Today's ball is 12.5 feet wide, weighs 12,350 pounds and starts its 60-second descent at 11:59 pm. New crystals were unveiled on December 27, 2026. Drawings are illustrations; the two balls shown side by side are to scale by width.",
+  "hashtags": [
+    "#TimesSquareBall",
+    "#NewYearsEve",
+    "#BallDrop",
+    "#history",
+    "#shorts"
+  ],
+  "tags": [
+    "times square ball drop",
+    "why does the ball drop on new year's eve",
+    "times square ball history",
+    "time ball",
+    "greenwich time ball",
+    "new year's eve 2027",
+    "first times square ball 1907",
+    "new york fireworks ban 1907",
+    "how ships set their clocks",
+    "constellation ball",
+    "new year's eve traditions explained"
+  ],
+  "voice": "af_bella",
+  "palette": {
+    "bg": "#2B0A3D",
+    "ink": "#FDF3FF",
+    "accent": "#C6FF3D",
+    "muted": "#8A5AA6"
+  },
+  "sources": [
+    {
+      "url": "https://www.history.com/articles/how-times-square-became-the-home-of-new-years-eve",
+      "supports": "older time balls gave the time as the ball began to move, Times Square when it completes its descent; fireworks barred; 1908 lit up as the ball landed"
+    },
+    {
+      "url": "https://hackaday.com/2025/02/04/telling-time-used-to-be-a-ball",
+      "supports": "midnight is when the Times Square ball reaches the bottom, not when it starts to drop"
+    },
+    {
+      "url": "https://www.rmg.co.uk/stories/space-astronomy/history-royal-observatory",
+      "supports": "Greenwich time ball, 1833, for ships to check their clocks"
+    },
+    {
+      "url": "https://www.royalobservatorygreenwich.org/articles.php?article=1084",
+      "supports": "the Greenwich Time Service and its daily one o'clock ball"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Time_ball",
+      "supports": "time was recorded when the ball began descending, not when it reached the bottom"
+    },
+    {
+      "url": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball",
+      "supports": "New York Times fireworks, the city's ban, the 700-pound iron and wood ball with 100 bulbs, 5 feet wide; descent begins at 11:59 pm"
+    },
+    {
+      "url": "https://www.smithsonianmag.com/smart-news/the-first-ever-times-square-ball-drop-was-held-atop-the-new-york-times-headquarters-on-this-day-in-1907-starting-a-cherished-tradition-180985753/",
+      "supports": "first drop on December 31, 1907, from the New York Times building"
+    },
+    {
+      "url": "https://secretnyc.co/times-square-ball-drop-new-years-eve-guide-2027/",
+      "supports": "today's ball weighs 12,350 pounds; this year's drop"
+    },
+    {
+      "url": "https://www.6sqft.com/times-squares-2027-new-years-eve-ball-celebrates-the-endless-possibilities-ahead/",
+      "supports": "12.5 feet wide; new crystals for 2027"
+    }
+  ],
+  "scenes": [
+    {
+      "narration": "The Times Square ball tells the time backwards. It has since its first drop, in 1907.",
+      "sfx": [
+        {
+          "word": "backwards.",
+          "sound": "a deep cinematic impact"
+        }
+      ]
+    },
+    {
+      "narration": "It copies a clock for ships. In 1833, Greenwich began dropping a ball daily at one o'clock."
+    },
+    {
+      "narration": "Sailors set their clocks by the instant it began to fall. The landing meant nothing.",
+      "sfx": [
+        {
+          "word": "instant",
+          "sound": "a camera shutter"
+        }
+      ]
+    },
+    {
+      "narration": "The New York Times welcomed the new year with fireworks. Then the city banned them.",
+      "sfx": [
+        {
+          "word": "banned",
+          "sound": "a deep cinematic impact"
+        }
+      ]
+    },
+    {
+      "narration": "So it lowered a 700 pound ball with 100 bulbs. This time, the landing counted. At the bottom, 1908 lit up."
+    },
+    {
+      "narration": "Today's ball weighs over 12,000 pounds and falls for 60 seconds. By the sailors' rule, the year would start a minute early.",
+      "sfx": [
+        {
+          "word": "falls",
+          "sound": "a soft whoosh"
+        }
+      ]
+    },
+    {
+      "narration": "If you cheer when it moves, you're not wrong. You're a sailor. Subscribe, and we'll trace the next craze back to where it began."
+    }
+  ]
+}
