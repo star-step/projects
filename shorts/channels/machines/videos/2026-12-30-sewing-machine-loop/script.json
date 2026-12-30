@@ -1,0 +1,27 @@
+{
+  "title": "Why sewing machine thread goes around the whole spool",
+  "description": "A typical sewing machine makes a lockstitch: a spinning hook takes a loop of the needle's thread and carries it all the way around the bobbin, so the two threads end up locked together inside the cloth. The bobbin's case is held still by a finger with a gap just wide enough for the thread to slip through. The drawing is a simplified cutaway of a rotary hook, slowed down and with the loop drawn larger than life at first; other machines use hooks that swing back and forth, or make different stitches.",
+  "hashtags": ["#sewingmachine", "#howitworks", "#engineering", "#shorts"],
+  "tags": ["how a sewing machine works", "sewing machine", "lockstitch", "rotary hook", "bobbin", "bobbin case", "sewing machine mechanism", "how stitches are made", "how things work", "clever engineering", "mechanism explained"],
+  "voice": "bm_george",
+  "palette": { "bg": "#FBF3DC", "ink": "#2B1A24", "accent": "#BE1558", "muted": "#7C6A62" },
+  "sources": [
+    { "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4669401", "supports": "lockstitch machine with a rotary hook: the hook carries the needle thread loop around a bobbin case that does not turn" },
+    { "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8590467", "supports": "the loop forms behind the needle just after it starts to rise from its lowest point, and the hook's point catches it" },
+    { "url": "https://patents.google.com/patent/US135000", "supports": "the hook catches the needle thread as the needle starts to rise, draws it into a large loop and carries it around the bobbin holder" },
+    { "url": "https://en.wikipedia.org/wiki/Lockstitch", "supports": "the hook carries the upper thread around the bobbin case, and the take-up arm pulls the excess back up to form the lockstitch" },
+    { "url": "https://www.supsew.com/download/Singer/Singer%20281-1,%20281-3,%20281-21%20Service%20Manual.pdf", "supports": "Singer service manual: the gap between the position finger and the bobbin case holder is the minimum that lets the thread pass" },
+    { "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6047653", "supports": "a positioning finger seated in a notch keeps the bobbin case holder still while the hook rotates" },
+    { "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/3949690", "supports": "a conventional rotary hook turns twice for each needle stroke" },
+    { "url": "https://www.archives.gov/exhibits/designs_for_democracy/symbols_and_substance/articles/sewing_machine_1.html", "supports": "each stitch is made of two interlocking threads" }
+  ],
+  "scenes": [
+    { "narration": "On every stitch, a sewing machine's thread goes around an entire spool.", "sfx": [{ "word": "around", "sound": "a soft whoosh" }] },
+    { "narration": "A typical machine sews with two threads. One comes down with the needle. The other waits below, on a small spool called the bobbin." },
+    { "narration": "The needle dips, then starts to rise. That leaves a little loop of slack. And a spinning hook grabs it.", "sfx": [{ "word": "grabs", "sound": "a switch click" }] },
+    { "narration": "The hook drags the loop wide. One side passes in front of the bobbin, the other side behind it.", "sfx": [{ "word": "wide.", "sound": "a soft whoosh" }] },
+    { "narration": "But then, what holds the bobbin's case? Just a finger in a notch, with a gap barely wide enough for thread to slip through." },
+    { "narration": "Now the slack is pulled back up, and the two threads lock together inside the cloth.", "sfx": [{ "word": "lock", "sound": "a switch click" }] },
+    { "narration": "So the end of the thread never goes through the loop. The whole spool does. Subscribe, and watch another everyday machine give up its secret." }
+  ]
+}
