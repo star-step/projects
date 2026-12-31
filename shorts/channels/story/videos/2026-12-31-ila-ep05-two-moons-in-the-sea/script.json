@@ -1,0 +1,17 @@
+{
+  "title": "Ila and the Last Lamp, Ep 5: Two Moons in the Sea",
+  "description": "Last time, Ila won her harbour back from the forgetful sea, but nobody was watching the sky, and the sea took the moon.\n\nEpisode 5: with no moon to pull it, the sea lies as still as glass, and everything it has ever stolen shows through. Two moons. A lost island. And a woman with no coat. Ila's lamp can save only one of them. An original story told with shadow puppets, about loss, memory and who is really missing.",
+  "hashtags": ["#shadowpuppets", "#animatedstory", "#fantasy", "#shorts"],
+  "tags": ["ila and the last lamp", "shadow puppet story", "animated story", "fantasy series", "story about memory", "story about loss", "mirror world story", "two moons story", "upside down world", "sea story", "clockwork heron", "story with a twist", "episode 5", "original animation"],
+  "voice": "bf_emma",
+  "palette": { "bg": "#160D0A", "ink": "#FFF3DC", "accent": "#FFD23F", "muted": "#7A3618" },
+  "sources": [],
+  "scenes": [
+    { "narration": "There was no moon in the sky. But there were two in the sea.", "sfx": [{ "word": "two", "sound": "a magic shimmer" }] },
+    { "narration": "The sea steals things, and the world forgets them. But tonight it lay as still as glass, and everything it had ever stolen showed through.", "sfx": [{ "word": "steals", "sound": "a soft whoosh" }] },
+    { "narration": "Down there was a woman, shivering, with no coat. Ila pulled her own coat tighter. It had always been too big for her." },
+    { "narration": "The lamp can save one thing, said Bosun, her clockwork heron, who cannot lie. Save the moon, begged old Maren, or no ship will ever sail home.", "sfx": [{ "word": "clockwork", "sound": "a clock ticking" }] },
+    { "narration": "One. Two. Three. Ila turned her back on the sky, and lowered the lamp to the water.", "sfx": [{ "word": "water.", "sound": "a bell chime" }] },
+    { "narration": "The woman looked up. Then she lifted a lamp of her own. She is searching, said Bosun, for a girl the sea stole. Subscribe, and come back each day to learn which side of the water is real.", "sfx": [{ "word": "girl", "sound": "a deep cinematic impact" }] }
+  ]
+}
