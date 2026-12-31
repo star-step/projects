@@ -1,0 +1,122 @@
+{
+  "title": "Why women had to wait for lights at the Four Hills",
+  "description": "The Four Hills Tournament is ski jumping's big New Year tour, held on two hills in Germany and two in Austria. Men have jumped it since 1953. The first women's edition opened in Oberstdorf on December 28, 2026.\n\nOne practical obstacle was Innsbruck, the last of the four hills without floodlights. The women compete on the same day that the men qualify, and winter daylight there was too short for both. Seven masts with 120 lamps now light the hill, ready for the women's event planned for January 2, 2027.\n\nStart times are the published schedule and can change with the weather. Drawings are illustrations; the day bar is to scale, with sunset at about 4:35 pm.",
+  "hashtags": [
+    "#FourHills",
+    "#SkiJumping",
+    "#Vierschanzentournee",
+    "#WinterSports",
+    "#shorts"
+  ],
+  "tags": [
+    "four hills tournament women",
+    "women's four hills tournament 2026",
+    "ski jumping women",
+    "vierschanzentournee frauen",
+    "bergisel floodlights",
+    "innsbruck ski jump",
+    "oberstdorf ski jumping",
+    "four hills tournament 2027",
+    "why no women's four hills",
+    "two nights tour ski jumping",
+    "ski jumping explained"
+  ],
+  "voice": "af_bella",
+  "palette": {
+    "bg": "#101010",
+    "ink": "#FFFFFF",
+    "accent": "#FF6A1F",
+    "muted": "#666666"
+  },
+  "sources": [
+    {
+      "url": "https://www.tirol.gv.at/presse/meldungen/meldung/flutlicht-am-bergisel-ebnet-weg-fuer-frauen-vierschanzentournee",
+      "supports": "State of Tyrol: floodlights at Innsbruck open the way for the women's tournament; funding agreed"
+    },
+    {
+      "url": "https://www.fis-ski.com/ski-jumping/news/2025-26/first-womens-four-hills-tournament-confirmed-at-fis-spring-meetings",
+      "supports": "International Ski Federation: first women's edition confirmed after the agreement on floodlights in Innsbruck"
+    },
+    {
+      "url": "https://www.fis-ski.com/ski-jumping/news/2026-27/perfect-start-for-kvandal-with-oberstdorf-victory-in-historic-women-s-four-hills-tournament",
+      "supports": "the first women's event, won with a jump of 134 meters"
+    },
+    {
+      "url": "https://www.japantimes.co.jp/sports/2026/12/29/more-sports/kvandal-prevc-maruyama-four-hills/",
+      "supports": "result of the first women's event in Oberstdorf"
+    },
+    {
+      "url": "https://en.sportnews.bz/artikel/wintersport/skispringen/vierschanzentournee-endlich-duerfen-auch-die-frauen-ran",
+      "supports": "Innsbruck was the only hill without floodlights, and early darkness left no room for the women"
+    },
+    {
+      "url": "https://www.bluewin.ch/en/sport/for-the-first-time-women-will-also-compete-in-the-four-hills-tournament-li.3730088",
+      "supports": "women previously jumped only the two German hills; missing lights in Innsbruck were the reason; 120 floodlights"
+    },
+    {
+      "url": "https://tirol.orf.at/stories/3372112/",
+      "supports": "seven masts, 120 floodlights, about 4.2 million euros, first use at the women's event"
+    },
+    {
+      "url": "https://www.bergisel.info/at/550-der-bergisel-erstrahlt-in-einem-neuen-licht",
+      "supports": "the hill's own site: the lights were accepted on December 20 and are first used in early January"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1953_Four_Hills_Tournament",
+      "supports": "the first tournament, in 1953"
+    },
+    {
+      "url": "https://www.snow-online.com/skimag/ski-jumping-four-hills-tournament-dates-venues.htm",
+      "supports": "January 2 schedule: women at 3:30 pm, men's qualification at 5:45 pm"
+    },
+    {
+      "url": "https://www.ruhrnachrichten.de/service/vierschanzentournee-2026-2027-oberstdorf-bischofshofen-garmisch-partenkirchen-innsbruck-w1284274-2002332976/",
+      "supports": "the same January 2 start times"
+    },
+    {
+      "url": "https://www.gaisma.com/en/location/innsbruck.html",
+      "supports": "Innsbruck sunset at about 4:35 pm in early January"
+    }
+  ],
+  "scenes": [
+    {
+      "narration": "One dark hill was keeping women out of ski jumping's Four Hills.",
+      "sfx": [
+        {
+          "word": "dark",
+          "sound": "a deep cinematic impact"
+        }
+      ]
+    },
+    {
+      "narration": "Men have jumped this tournament since 1953. Women got their first one this week, and the winner flew 134 meters.",
+      "sfx": [
+        {
+          "word": "flew",
+          "sound": "a soft whoosh"
+        }
+      ]
+    },
+    {
+      "narration": "Women had already jumped two of the hills, in Germany. But the tour ends in Austria, and there was a problem."
+    },
+    {
+      "narration": "Women compete on the day men qualify. But in January, Innsbruck's sun sets around half past four."
+    },
+    {
+      "narration": "Of the four hills, only Innsbruck had no floodlights. There wasn't daylight for both."
+    },
+    {
+      "narration": "So up went seven masts and 120 lamps, for over 4 million euros. On January 2, women are due first, with the men after dark."
+    },
+    {
+      "narration": "The women were ready. The hill needed a light switch. Subscribe, and see what had to change before everyone started watching.",
+      "sfx": [
+        {
+          "word": "switch.",
+          "sound": "a camera shutter"
+        }
+      ]
+    }
+  ]
+}
