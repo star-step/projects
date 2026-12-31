@@ -1,0 +1,26 @@
+{
+  "title": "$100 million of salad oil. Only $6 million was there",
+  "description": "In November 1963 Allied Crude Vegetable Oil, of New Jersey, filed for bankruptcy. A warehousing subsidiary of American Express had issued receipts for about $100 million of its vegetable oil. A US appeals court later wrote that the subsidiary found only $6 million worth, \"as well as a small ocean of salt water\". Allied's president pleaded guilty to federal offenses and went to prison.\n\nThe $100 million and $6 million figures are the court's; other accounts of the scandal give different totals, because they count different receipts and loans. How the inspectors were fooled comes from later histories, not from that ruling. The tanks, the receipt and the inspector in the video are illustrations.",
+  "hashtags": ["#saladoilscandal", "#businesshistory", "#americanexpress", "#fraud", "#shorts"],
+  "tags": ["salad oil scandal", "great salad oil swindle", "american express history", "allied crude vegetable oil", "business history", "warehouse receipts", "1963 scandal", "famous frauds", "soybean oil", "oil floats on water", "business story", "corporate history"],
+  "voice": "am_fenrir",
+  "palette": { "bg": "#F2D24B", "ink": "#14213A", "accent": "#0B4F6C", "muted": "#6B5A1E" },
+  "sources": [
+    { "url": "https://www.courtlistener.com/opinion/331303/in-the-matter-of-american-express-warehousing-ltd-debtor/", "supports": "US Court of Appeals, 525 F.2d 1012 (1975): bankruptcy petition of November 19 1963; six million dollars of vegetable oil, a small ocean of salt water, one hundred million dollars in receipts; subsidiary of American Express; guilty plea" },
+    { "url": "https://www.courtlistener.com/opinion/276588/american-express-warehousing-ltd-v-transamerica-insurance-company/", "supports": "US Court of Appeals, 380 F.2d 277 (1967): Allied's insolvency and the frauds around it" },
+    { "url": "https://en.wikipedia.org/wiki/Salad_oil_scandal", "supports": "loans against the oil; $6 million of oil found; American Express offered $60 million to claimants" },
+    { "url": "https://tontinecoffeehouse.com/2021/11/15/salad-oil-and-american-express/", "supports": "history of the tanks, the inspections and the settlement" },
+    { "url": "https://www.markethistories.com/en/the-salad-oil-swindle-how-fake-warehouse-receipts-broke-two-wall-street-brokers-1963", "supports": "oil floating on sea water passed a check from the top hatch" },
+    { "url": "https://www.pbs.org/newshour/spc/multimedia/finance/index8.html", "supports": "water with a few feet of salad oil on top" },
+    { "url": "https://www.leadershiplyceum.com/illusions-of-control-the-great-salad-oil-swindle-and-the-cognitive-collapse-of-compliance-2/", "supports": "receipts accepted as equivalent to cash; the same oil pumped into the next tank for the inspectors" }
+  ],
+  "scenes": [
+    { "narration": "The receipts said 100 million dollars of salad oil. The tanks held six.", "sfx": [{ "word": "six.", "sound": "a low punchy hit" }] },
+    { "narration": "A New Jersey company, Allied, kept vegetable oil in giant tanks, and borrowed against it." },
+    { "narration": "An American Express subsidiary vouched for the oil. Lenders took its receipts almost like cash.", "sfx": [{ "word": "vouched", "sound": "a soft thud" }] },
+    { "narration": "But oil floats. So salt water, with a little oil on top, could pass a check from above." },
+    { "narration": "And reportedly, the same oil was pumped from tank to tank, ahead of the inspectors, and counted again.", "sfx": [{ "word": "pumped", "sound": "a soft whoosh" }] },
+    { "narration": "In 1963, Allied went bankrupt. A court described 6 million dollars of oil, and a small ocean of salt water.", "sfx": [{ "word": "ocean", "sound": "a water splash" }] },
+    { "narration": "American Express offered 60 million dollars to settle. A receipt is only as good as the look inside. Subscribe, and see what was really inside history's strangest deals." }
+  ]
+}
