@@ -1,0 +1,27 @@
+{
+  "title": "New people like you more than you think",
+  "description": "After a first chat, people tend to underestimate how much the other person liked them. Psychologists named this the liking gap in 2018, after five studies of strangers, workshop guests and college suite mates. In 2025, a descriptive replication compiled data from more than 1,800 young adults and found the same pattern: the most common error was guessing too low. The gap is modest, it is an average, and some people guess too high. In the study of 241 children, the gap means that a child liked a partner more than they thought the partner liked them. The hearts in the drawings are illustrations, not measurements.",
+  "hashtags": ["#likinggap", "#psychology", "#firstimpressions", "#shorts"],
+  "tags": ["liking gap", "do people like me", "first impressions", "talking to strangers", "small talk psychology", "psychology facts", "psychology experiment", "social psychology", "Boothby Cooney Sandstrom Clark", "conversation study", "human behavior", "stick figure explainer"],
+  "voice": "af_sarah",
+  "palette": { "bg": "#BFDDF2", "ink": "#14213A", "accent": "#B81433", "muted": "#4A6C8C" },
+  "sources": [
+    { "url": "https://pubmed.ncbi.nlm.nih.gov/30183512/", "supports": "Boothby et al. 2018, Psychological Science: people systematically underestimated how much conversation partners liked them; the name liking gap; strangers, dorm mates, workshop guests" },
+    { "url": "https://clarkrelationshiplab.yale.edu/sites/default/files/files/BoothbyCooneySandstromClark2018.pdf", "supports": "the full paper: coders watching the videotapes predicted how much people actually liked each other; the shyer the person, the larger the gap" },
+    { "url": "https://www.sciencedaily.com/releases/2018/09/180910160629.htm", "supports": "strangers paired for a five-minute conversation, then the two questions; partners' signals of liking were not taken into account" },
+    { "url": "https://www.bps.org.uk/research-digest/liking-gap", "supports": "British Psychological Society report on the five studies, and on shyness" },
+    { "url": "https://www.tandfonline.com/doi/full/10.1080/00224545.2025.2576765", "supports": "Sprecher 2025, Journal of Social Psychology: more than 1,800 young adults, the modal response was a negative bias" },
+    { "url": "https://ir.library.illinoisstate.edu/fpsa/15/", "supports": "Illinois State University record of the same paper: robust across the individual studies" },
+    { "url": "https://research-portal.uu.nl/en/publications/the-development-of-the-liking-gap-children-older-than-5-years-thi/", "supports": "Wolf, Nafe and Tomasello 2021, Psychological Science: 241 children aged 4 to 11, gap from age 5" },
+    { "url": "https://kids.frontiersin.org/articles/10.3389/frym.2024.1335324", "supports": "four-year-olds showed no liking gap, five-year-olds and older did; the gap as a difference score" }
+  ],
+  "scenes": [
+    { "narration": "People you just met probably like you more than you think.", "sfx": [{ "word": "more", "sound": "a pop" }] },
+    { "narration": "Psychologists gave pairs of strangers five minutes of small talk, then asked two questions. How much do I like them? How much do they like me?" },
+    { "narration": "On average, people guessed too low. That is the liking gap. The shyer the person, the wider the gap." },
+    { "narration": "The clues were there. Trained viewers watched the videos, and could see the liking. The people talking missed it." },
+    { "narration": "In 2025, a researcher pooled over 1,800 young adults. The most common mistake was the same: guessing too low." },
+    { "narration": "It starts early. 241 children worked in pairs. Four-year-olds showed no gap. Five-year-olds did.", "sfx": [{ "word": "Five-year-olds", "sound": "a pop" }] },
+    { "narration": "So after a chat, your harshest reviewer is often you. Subscribe, and meet the wrong guesses your mind makes about you.", "sfx": [{ "word": "Subscribe,", "sound": "a soft whoosh" }] }
+  ]
+}
