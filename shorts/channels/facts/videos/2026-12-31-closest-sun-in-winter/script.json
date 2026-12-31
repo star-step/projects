@@ -1,0 +1,29 @@
+{
+  "title": "Earth is closest to the Sun in northern winter",
+  "description": "Every year in early January, Earth reaches perihelion, its closest point to the Sun. In 2027 that happens on January 3 in Universal Time, which is still January 2 in the Americas, at about 147.1 million kilometers. In early July, Earth is about 152.1 million kilometers away.\n\nThe seasons come from the tilt of Earth's axis, not from this distance. Season lengths are for the northern hemisphere, measured from solstice to equinox and equinox to solstice: about 89.0 days for winter and 93.6 for summer. The first orbit, the Moon distances, the sunlight grid and the season bars are drawn to scale, with the Sun, Earth and Moon enlarged. The tilted globe has the real tilt of 23.4 degrees. The other drawings are illustrations.",
+  "hashtags": ["#perihelion", "#seasons", "#winter", "#earth"],
+  "tags": ["perihelion 2027", "when is earth closest to the sun", "why is it cold in january", "what causes the seasons", "earth's tilt", "earth's orbit", "distance to the sun", "perihelion and aphelion", "shortest season", "why winter is shorter than summer", "earth science facts"],
+  "voice": "am_michael",
+  "palette": { "bg": "#DDECF6", "ink": "#14263F", "accent": "#C2340A", "muted": "#86AECB" },
+  "sources": [
+    { "url": "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/", "supports": "closest point on January 3, 2027 UTC; 147,104,592 km" },
+    { "url": "https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html", "supports": "farthest point on July 5, 2027; 94,510,857 miles, about 152.1 million km" },
+    { "url": "https://www.astronomy.ohio-state.edu/thompson.1847/161/seasons.html", "supports": "difference of about 5 million km; about 7 percent difference in sunlight; tilt matters more" },
+    { "url": "https://www.nationalgeographic.com/science/article/what-is-perihelion-earth-orbit", "supports": "sunlight about seven percent more intense at perihelion than at aphelion" },
+    { "url": "https://spaceplace.nasa.gov/moon-distance/en/", "supports": "average distance to the Moon, 384,400 km; 5 million divided by this is 13" },
+    { "url": "https://spaceplace.nasa.gov/seasons/en/", "supports": "Earth's tilt is the reason for the seasons" },
+    { "url": "https://www.esa.int/ESA_Multimedia/Images/2026/05/The_23.4_tilt", "supports": "axial tilt of 23.4 degrees" },
+    { "url": "https://apod.nasa.gov/apod/ap200109.html", "supports": "January is winter in the north and summer in the south; tilt governs the seasons" },
+    { "url": "https://farside.ph.utexas.edu/teaching/celestial/Celestial/node35.html", "supports": "northern summer 93.6 days, winter 89.0 days, the shortest season" },
+    { "url": "https://pwg.gsfc.nasa.gov/stargaze/Skepl2A.htm", "supports": "Earth moves a little faster in its orbit in northern winter" }
+  ],
+  "scenes": [
+    { "narration": "Earth is closest to the Sun in the dead of northern winter.", "sfx": [{ "word": "closest", "sound": "a soft whoosh" }] },
+    { "narration": "In early January, the Sun is 147 million kilometers away. By July, it is 5 million farther." },
+    { "narration": "That gap is 13 times the distance to the Moon." },
+    { "narration": "And the sunlight reaching Earth in January is about 7 percent stronger than in July." },
+    { "narration": "So why the cold? Because Earth is tilted. In January, the north leans away. Low Sun, short days. The south leans in, and gets summer.", "sfx": [{ "word": "tilted.", "sound": "a soft whoosh" }] },
+    { "narration": "Being closer also makes Earth move faster, so northern winter lasts about 89 days. Summer gets almost 94." },
+    { "narration": "So when winter feels endless, remember: it is the north's shortest season. Subscribe, and find out what else feels true but is not.", "sfx": [{ "word": "Subscribe,", "sound": "one clear ringing note" }] }
+  ]
+}
