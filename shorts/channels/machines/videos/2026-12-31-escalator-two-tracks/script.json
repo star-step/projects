@@ -1,0 +1,27 @@
+{
+  "title": "How an escalator turns stairs into a flat floor",
+  "description": "An escalator is one endless loop of steps, and the ones you cannot see travel back beneath you with their treads facing down. Each step runs on two sets of wheels, on two separate tracks, and the tracks are placed so that the step you stand on stays level. On the slope, level steps make a staircase; where the tracks level off, the same steps make a floor. The drawing is a simplified cutaway illustration: the gap between the tracks is exaggerated, the loop is much shorter than a real one, and the single-track step shows what would happen, not a real machine.",
+  "hashtags": ["#escalator", "#howitworks", "#engineering", "#shorts"],
+  "tags": ["how an escalator works", "escalator", "escalator steps", "inside an escalator", "escalator mechanism", "escalator tracks", "under an escalator", "why escalator steps go flat", "how things work", "clever engineering", "mechanism explained"],
+  "voice": "bm_george",
+  "palette": { "bg": "#E9F3F1", "ink": "#14282B", "accent": "#C2410C", "muted": "#54696B" },
+  "sources": [
+    { "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11572257", "supports": "escalator patent: on the return side the steps hang with the tread facing downwards, from two pairs of rollers on their own guide rails" },
+    { "url": "https://patents.google.com/patent/EP2452912A1/en", "supports": "returning steps travel upside down" },
+    { "url": "https://patents.justia.com/patent/7537102", "supports": "the return area lies below the transport area, with the tread surfaces facing down" },
+    { "url": "https://science.howstuffworks.com/transport/engines-equipment/escalator.htm", "supports": "each step has two sets of wheels on two separate tracks; one set is pulled by the chain; the track spacing keeps each step level; the tracks level off at the top and bottom, which flattens the stairway" },
+    { "url": "https://www.encyclopedia.com/education/culture-magazines/escalator", "supports": "the two tracks, one for each set of wheels, and the endless loop that carries the steps back along the underside" },
+    { "url": "https://patents.google.com/patent/US4470497A/en", "supports": "steps driven in a loop with an upper load-bearing run and a lower return run; trailing wheels on their own guide tracks set each step's position on the incline and at the landings" },
+    { "url": "https://patents.google.com/patent/US897856", "supports": "front and rear wheels on different tracks hold the tread surfaces horizontal on the incline" },
+    { "url": "https://uspto.report/patent/app/20170174477", "supports": "an escalator step can be die-cast in one solid piece" }
+  ],
+  "scenes": [
+    { "narration": "While you ride an escalator, there are more steps beneath you, hanging upside down.", "sfx": [{ "word": "upside", "sound": "a soft whoosh" }] },
+    { "narration": "It is one long loop. A chain pulls the steps up, around the top, and back underneath." },
+    { "narration": "But at each end, the staircase becomes a flat floor. It looks as if the steps fold away. They don't." },
+    { "narration": "The trick is on the side. Every step has two sets of wheels, and each set runs on its own track.", "sfx": [{ "word": "track.", "sound": "a switch click" }] },
+    { "narration": "With only one track, a step would tip with the slope. The second track holds it level.", "sfx": [{ "word": "level.", "sound": "a switch click" }] },
+    { "narration": "So on the slope, level steps make stairs. And where the tracks flatten out, the same level steps make a floor." },
+    { "narration": "The steps never change shape. Only their path does. Subscribe, and look underneath the machines that carry you through the day." }
+  ]
+}
