@@ -1,0 +1,26 @@
+{
+  "title": "The unfinished deal that cost Texaco $3 billion",
+  "description": "In January 1984 Getty Oil and Pennzoil announced an agreement in principle. Two days later Texaco announced that it was buying Getty instead, a purchase that came to about $10.1 billion. Pennzoil sued, and in November 1985 a Texas jury found that the Getty side had meant to be bound to Pennzoil and that Texaco had knowingly interfered. It awarded $7.53 billion in actual damages and $3 billion in punitive damages.\n\nIn 1987 an appeals court cut the punitive part by $2 billion, Texaco filed for bankruptcy protection, and the companies agreed to settle for $3 billion, paid in 1988. Interest had pushed the judgment above $11 billion; the bars in the video leave interest out. Texaco always argued that no binding contract existed. The scales, the oil derrick and the contract page are illustrations.",
+  "hashtags": ["#texaco", "#pennzoil", "#businesshistory", "#gettyoil", "#shorts"],
+  "tags": ["texaco v pennzoil", "pennzoil texaco case", "getty oil takeover", "texaco bankruptcy 1987", "largest jury verdict", "business history", "agreement in principle", "1980s takeovers", "oil company history", "famous business deals", "corporate history", "business story"],
+  "voice": "am_fenrir",
+  "palette": { "bg": "#2B1B4D", "ink": "#FBF3E4", "accent": "#FFA24A", "muted": "#A894CF" },
+  "sources": [
+    { "url": "https://www.courtlistener.com/opinion/2443517/texaco-inc-v-pennzoil-co/", "supports": "Texas Court of Appeals, 729 S.W.2d 768 (1987): press release of January 4 1984, agreement in principle; jury question on intent to be bound without a definitive agreement; punitive damages cut by two billion dollars" },
+    { "url": "https://supreme.justia.com/cases/federal/us/481/1/", "supports": "US Supreme Court, 481 U.S. 1 (1987): 7.53 billion actual and 3 billion punitive damages; judgment above 11 billion with interest" },
+    { "url": "https://law.justia.com/cases/federal/district-courts/BR/92/38/1954377/", "supports": "bankruptcy court record: the 3 billion dollar settlement in the reorganization plan" },
+    { "url": "https://www.washingtonpost.com/archive/business/1984/01/24/getty-offer-sweetened-by-texaco/8d84fce8-9c02-427d-ad45-860fa2ab56bf/", "supports": "Texaco's price for Getty, 10.1 billion dollars, raised from 9.9 billion" },
+    { "url": "https://www.washingtonpost.com/archive/business/1988/04/07/chapter-11-ends-today-for-texaco/680a1226-8b16-4bee-be2e-357759ff83a9/", "supports": "Texaco leaves bankruptcy in April 1988" },
+    { "url": "https://www.upi.com/Archives/1985/07/05/Pennzoil-Texaco-square-off-in-court-over-Getty-acquisition/8160489384000/", "supports": "10.1 billion dollar purchase; Pennzoil's claim and Texaco's answer" },
+    { "url": "https://www.dallasnews.com/business/energy/2025/11/21/40-years-later-pennzoil-v-texaco-the-civil-jury-trial-of-the-century/", "supports": "10.53 billion dollar verdict of November 1985, and the timeline" }
+  ],
+  "scenes": [
+    { "narration": "A deal without a final contract cost Texaco 3 billion dollars.", "sfx": [{ "word": "3", "sound": "a cash register" }] },
+    { "narration": "In January 1984, Getty Oil announced a deal with Pennzoil, agreed in principle. The full contract was still to come." },
+    { "narration": "Two days later, Texaco announced it was buying Getty instead, for about 10 billion dollars. It had offered more.", "sfx": [{ "word": "instead,", "sound": "a soft whoosh" }] },
+    { "narration": "Pennzoil sued Texaco for interfering. The jury had to decide: did Getty already mean to be bound?" },
+    { "narration": "It said yes, and awarded 10 and a half billion dollars. That was more than Getty's whole price.", "sfx": [{ "word": "yes,", "sound": "a soft thud" }] },
+    { "narration": "An appeals court trimmed 2 billion. Texaco still filed for bankruptcy, then settled for 3 billion in cash.", "sfx": [{ "word": "bankruptcy,", "sound": "a low punchy hit" }] },
+    { "narration": "The paperwork was unfinished. The deal was not. Subscribe, and find out what other famous deals really cost." }
+  ]
+}
