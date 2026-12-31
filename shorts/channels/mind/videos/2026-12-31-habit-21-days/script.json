@@ -1,0 +1,28 @@
+{
+  "title": "The 21-day habit rule began with surgery",
+  "description": "The idea that a habit takes 21 days is usually traced to Maxwell Maltz, a plastic surgeon who wrote in 1960 about patients getting used to a new face. When researchers in London followed 96 volunteers, the median time for a daily habit to become automatic was 66 days, counted in the 39 people whose results fitted a clear curve. Estimates ran from 18 to 254 days. The study itself lasted 84 days, so the longest times are projections. A later trial of 192 adults found a median of 59 days among those who formed the habit. A 2023 study of gym visits and hospital hand washing found no single magic number.",
+  "hashtags": ["#habits", "#21days", "#psychology", "#mind", "#shorts"],
+  "tags": ["21 day habit myth", "how long to form a habit", "66 days habit", "habit formation", "Maxwell Maltz", "Psycho-Cybernetics", "Phillippa Lally study", "psychology facts", "psychology experiment", "new year habits", "human behavior", "stick figure explainer"],
+  "voice": "af_sarah",
+  "palette": { "bg": "#E2DBF4", "ink": "#211C33", "accent": "#A82A08", "muted": "#6A5E8E" },
+  "sources": [
+    { "url": "https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/", "supports": "University College London: the 21-day claim traced to Maltz, a plastic surgeon, and patients getting used to a new face; unfounded for habits" },
+    { "url": "https://www.penguinrandomhouse.ca/books/318795/psycho-cybernetics-by-maxwell-maltz-md-fics/9780399176135/excerpt", "supports": "Maltz's own text: a minimum of about 21 days to change a mental image" },
+    { "url": "https://openresearch.surrey.ac.uk/esploro/outputs/99783513802346", "supports": "Lally et al. 2010, European Journal of Social Psychology: 96 volunteers, a daily eating, drinking or activity behaviour, 18 to 254 days" },
+    { "url": "https://www.surrey.ac.uk/news/does-it-really-take-66-days-form-habit-we-asked-expert-dr-pippa-lally", "supports": "the study's author on 66 days and the range of 18 to 254 days" },
+    { "url": "https://howtostopprocrastinating.org/research/lally-2010-habit-formation/", "supports": "84 days of tracking, a clear curve for 39 people, longest times projected" },
+    { "url": "https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/bjhp.12504", "supports": "Keller et al. 2021: trial of 192 adults, median 59 days for those who formed the habit" },
+    { "url": "https://pubmed.ncbi.nlm.nih.gov/39685110/", "supports": "2024 meta-analysis of 20 studies: medians of 59 to 66 days, wide differences between people" },
+    { "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10151500", "supports": "Buyalskaya et al. 2023, PNAS: months for gym visits, weeks for hospital hand washing" },
+    { "url": "https://neuroscience.caltech.edu/news/no-magic-number-for-time-it-takes-to-form-habits", "supports": "Caltech on the same study: no magic number, and no science behind 21 days" }
+  ],
+  "scenes": [
+    { "narration": "The 21 day habit rule started with plastic surgery, not with habits.", "sfx": [{ "word": "surgery,", "sound": "a pop" }] },
+    { "narration": "In 1960, surgeon Maxwell Maltz wrote that patients took about 21 days to get used to a new face. Retelling turned faces into habits." },
+    { "narration": "Decades later, researchers in London tested real habits. 96 people each picked one, and scored how automatic it felt." },
+    { "narration": "For those with a clear result, the middle time was 66 days. The quickest took 18. The slowest was on course for 254." },
+    { "narration": "A later trial of 192 people came close: 59 days, for those who succeeded." },
+    { "narration": "And the habit matters. Hospital hand washing took weeks. Going to the gym took months.", "sfx": [{ "word": "washing", "sound": "a water drop" }] },
+    { "narration": "So on day 22, you are not late. You are early. Subscribe, and see what else your mind does without asking you.", "sfx": [{ "word": "Subscribe,", "sound": "a soft whoosh" }] }
+  ]
+}
