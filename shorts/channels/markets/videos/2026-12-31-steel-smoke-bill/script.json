@@ -1,0 +1,29 @@
+{
+  "title": "Britain puts a price on other countries' smoke",
+  "description": "From January 1st 2027, the UK's carbon border adjustment mechanism (CBAM) puts a charge on the greenhouse gases released to make imported iron, steel, aluminium, cement, fertiliser and hydrogen. HMRC's rate for iron and steel is 10.33 pounds per tonne of carbon dioxide equivalent for January to March 2027, and it is reviewed every quarter.\n\nThe 28 pound example is one product, patterned hot-rolled coil (code 7208 10 00), at the government's default value of 2.722 tonnes per tonne of steel. Other products have other values, and importers can use verified figures from the producer instead. Small importers, below 50,000 pounds of these goods in 12 months, are not charged, and a carbon price already paid abroad can be deducted.\n\nThe 70 percent import share is for 2024, from UK Steel. India's 893.4 million dollars covers iron, steel and their products in 2025-26.\n\nFor information only. Not investment advice.",
+  "hashtags": ["#CBAM", "#steel", "#UK", "#trade", "#shorts"],
+  "tags": ["uk cbam 2027", "uk carbon border tax", "carbon border adjustment mechanism", "steel imports uk", "uk steel industry", "india steel exports uk", "carbon price steel", "cbam explained", "carbon leakage", "world trade explained", "economy explained"],
+  "voice": "bm_daniel",
+  "palette": { "bg": "#BFD9E6", "ink": "#14232E", "accent": "#A3230F", "muted": "#6E8C9C" },
+  "sources": [
+    { "url": "https://www.gov.uk/guidance/rates-for-the-carbon-border-adjustment-mechanism-cbam", "supports": "primary, HMRC: iron and steel 10.33 pounds per tonne of CO2 equivalent, January 1st to March 31st 2027" },
+    { "url": "https://www.gov.uk/government/publications/check-the-default-values-for-the-carbon-border-adjustment-mechanism-cbam/iron-and-steel-default-values", "supports": "primary: default value 2.722 for hot-rolled coil, code 72081000; 2.722 x 10.33 = 28.12 pounds" },
+    { "url": "https://www.gov.uk/government/publications/factsheet-carbon-border-adjustment-mechanism-cbam/factsheet-carbon-border-adjustment-mechanism", "supports": "primary: start date, five sectors, importer liable, carbon leakage as the reason" },
+    { "url": "https://www.legislation.gov.uk/uksi/2026/830/made", "supports": "primary: first period is the whole of 2027, payment due May 31st 2028" },
+    { "url": "https://www.gov.uk/government/publications/introduction-of-carbon-border-adjustment-mechanism/carbon-border-adjustment-mechanism", "supports": "primary: negligible impact on household prices expected" },
+    { "url": "https://eurometal.net/uk-announces-initial-cbam-rates/", "supports": "trade press: first rates, start date" },
+    { "url": "https://cbamdefaults.com/updates/uk-cbam-default-values-published", "supports": "default value 2.722 for code 7208 10 00" },
+    { "url": "https://gmk.center/en/news/the-british-steel-industry-still-relies-on-imports-uk-steel/", "supports": "UK Steel: imports met 70 percent of UK demand in 2024" },
+    { "url": "https://www.steelonthenet.com/resources/countries/united-kingdom.html", "supports": "import share about 70 percent in 2024" },
+    { "url": "https://theprint.in/economy/britains-steel-safeguard-carbon-tax-sticking-points-in-implementation-of-india-uk-trade-pact-sources/2947569/", "supports": "PTI news agency: India's exports of iron, steel and their products to the UK, 893.4 million dollars in 2025-26" }
+  ],
+  "scenes": [
+    { "narration": "Steel bound for Britain is getting a bill for its smoke.", "sfx": [{ "word": "bill", "sound": "a deep cinematic impact" }] },
+    { "narration": "The charge starts on January 1st. It covers imported steel, aluminium, cement, fertiliser and hydrogen. The importer pays." },
+    { "narration": "It counts carbon released abroad to make them. For steel, the rate is 10 pounds 33 per tonne of carbon.", "sfx": [{ "word": "33", "sound": "a switch click" }] },
+    { "narration": "Take one tonne of hot rolled steel. The official default for one type is 2.7 tonnes of carbon. That makes 28 pounds.", "sfx": [{ "word": "28", "sound": "a switch click" }] },
+    { "narration": "British mills already face a carbon price. Without a border charge, officials say factories could move abroad.", "sfx": [{ "word": "move", "sound": "a soft whoosh" }] },
+    { "narration": "About 70 percent of Britain's steel is imported. India sells it 893 million dollars' worth a year. Officials expect almost no effect on household prices." },
+    { "narration": "The carbon counts from day one. The first bill is due 17 months later. Subscribe, and see who pays when a border moves.", "sfx": [{ "word": "Subscribe,", "sound": "a page turn" }] }
+  ]
+}
