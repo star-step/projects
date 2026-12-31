@@ -1,0 +1,28 @@
+{
+  "title": "Every date on Earth lasts 50 hours, not 24",
+  "description": "In any one place a date lasts 24 hours. Across the whole planet it lasts 50, because clocks run from 14 hours ahead of Universal Time in Kiribati's Line Islands to 12 hours behind it at Baker and Howland Islands. That is a spread of 26 hours, plus the 24 hours the date still has to run in the last zone.\n\nThree dates overlap between 10:00 and 12:00 Universal Time. In the second of those hours, the oldest date survives only at the 12-hours-behind end, where nobody lives. Baker Island has no official local time; it lies in the nautical zone 12 hours behind. City times are for January. Bars, stairs and the time zone chart are to scale. The date line on the map is simplified, and the other drawings are illustrations.",
+  "hashtags": ["#timezones", "#dateline", "#newyear", "#geography"],
+  "tags": ["how long does a date last", "time zones explained", "international date line", "three dates at the same time", "where does the new year start first", "last place to reach new year", "line islands kiribati", "baker island", "utc+14", "utc-12", "why the date line bends", "geography facts"],
+  "voice": "am_michael",
+  "palette": { "bg": "#DCCFF7", "ink": "#1F1147", "accent": "#B80F4A", "muted": "#A48FDC" },
+  "sources": [
+    { "url": "https://www.timeanddate.com/time/dateline.html", "supports": "three dates at the same time; Kiribati's date line shift" },
+    { "url": "https://www.worldatlas.com/time-zones/what-is-the-biggest-time-difference-between-two-places-on-earth.html", "supports": "26 hours between Howland Island (UTC-12) and the Line Islands (UTC+14)" },
+    { "url": "https://www.nationalgeographic.com/culture/article/new-year-map-first-last-countries-international-date-line", "supports": "first and last places to reach the New Year" },
+    { "url": "https://cur.at/bDXvAKu?m=web", "supports": "one calendar date lasts 50 hours across all time zones (also 26 plus 24)" },
+    { "url": "https://aa.usno.navy.mil/faq/international_date", "supports": "Kiribati moved the date line east so that the whole nation is on one side" },
+    { "url": "https://webspace.science.uu.nl/~gent0113/idl/idl_recent.htm", "supports": "the 1995 change in Kiribati and its reason" },
+    { "url": "https://www.fws.gov/refuge/baker-island/about-us", "supports": "Baker Island has no residents" },
+    { "url": "https://en.wikipedia.org/wiki/UTC%E2%88%9212:00", "supports": "Baker Island lies in the zone 12 hours behind; the last to enter a new date" },
+    { "url": "https://www.iana.org/time-zones", "supports": "clock offsets of the Line Islands, Hawaii, London and the other cities" }
+  ],
+  "scenes": [
+    { "narration": "Every date on Earth lasts 50 hours, not 24.", "sfx": [{ "word": "50", "sound": "a soft whoosh" }] },
+    { "narration": "January 1st begins in the Line Islands, in the Pacific. In London, it is still ten in the morning, on December 31st." },
+    { "narration": "Then midnight rolls west. It takes 26 hours to reach the last one." },
+    { "narration": "That is Baker Island, where nobody lives. There, January 1st still has 24 hours to run." },
+    { "narration": "So dates overlap. For two hours every day, three exist on Earth at once.", "sfx": [{ "word": "three", "sound": "one clear ringing note" }] },
+    { "narration": "In 1995, one Pacific nation moved its eastern islands across the date line, so the country could share one date. Now they match Hawaii's clocks, one day ahead.", "sfx": [{ "word": "moved", "sound": "a soft whoosh" }] },
+    { "narration": "So when your day ends, it is not over. Somewhere, it is still going. Subscribe, and see what else is longer than it looks.", "sfx": [{ "word": "Subscribe,", "sound": "one clear ringing note" }] }
+  ]
+}
