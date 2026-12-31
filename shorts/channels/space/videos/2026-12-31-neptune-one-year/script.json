@@ -1,0 +1,29 @@
+{
+  "title": "Neptune has finished one year since we found it",
+  "description": "Neptune was discovered in September 1846 and only completed its first full trip around the Sun since then in July 2011. One Neptune year is about 165 Earth years, and each season lasts more than 40. This video shows that orbit to scale, next to ours.\n\nThe 2176 date is our own arithmetic: July 2011 plus one orbit of about 164.8 years. So is the quarter of a year: the 37 years since Voyager 2 passed in August 1989, divided by one orbit. The animations are illustrations, and the Sun and planets are drawn far larger than their orbits.",
+  "hashtags": ["#neptune", "#solarsystem", "#space", "#astronomy", "#shorts"],
+  "tags": ["neptune", "neptune year", "how long is a year on neptune", "neptune orbit", "discovery of neptune", "neptune seasons", "voyager 2 neptune", "solar system scale", "planets", "astronomy", "space facts"],
+  "voice": "af_heart",
+  "palette": { "bg": "#01040B", "ink": "#EEF6FF", "accent": "#FFD84D", "muted": "#8FA3C2" },
+  "sources": [
+    { "url": "https://science.nasa.gov/missions/hubble/neptune-completes-its-first-circuit-around-the-sun-since-its-discovery", "supports": "found in 1846, first full orbit since discovery completed in July 2011" },
+    { "url": "https://physicstoday.aip.org/news/neptune-completes-its-first-orbit-since-discovery", "supports": "first orbit since discovery completed in 2011" },
+    { "url": "https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet", "supports": "discovery on September 23, 1846" },
+    { "url": "https://science.nasa.gov/neptune/facts", "supports": "165-year orbit, seasons of over 40 years, 30 astronomical units from the Sun, sunlight takes 4 hours" },
+    { "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html", "supports": "orbital period and mean orbital velocity of about 5.4 km (3.4 miles) a second" },
+    { "url": "https://sci.esa.int/web/solar-system/-/35654-neptune", "supports": "mean orbital velocity of 5.43 km a second" },
+    { "url": "https://aps.org/apsnews/2024/06/humanity-glimpses-neptune", "supports": "Voyager 2 is the first and only spacecraft to fly by Neptune, August 25, 1989" },
+    { "url": "https://planetary.org/worlds/neptune", "supports": "Voyager 2 is the only spacecraft to have visited" },
+    { "url": "https://scied.ucar.edu/learning-zone/sun-space-weather/sun", "supports": "sunlight reaches Earth in about eight minutes" },
+    { "url": "https://skyatnightmagazine.com/space-science/how-take-light-from-sun-reach-earth", "supports": "sunlight reaches Earth in about eight minutes" }
+  ],
+  "scenes": [
+    { "narration": "Since we discovered Neptune, it has finished just one of its years.", "sfx": [{ "word": "one", "sound": "a deep cinematic impact" }] },
+    { "narration": "Found in 1846, it only got back to that spot in 2011." },
+    { "narration": "One lap takes about 165 Earth years. A baby born on the first day of spring would be past 40 by summer." },
+    { "narration": "And it is not slow. It covers over 3 miles every second. Its path is 30 times wider than ours.", "sfx": [{ "word": "path", "sound": "a soft whoosh" }] },
+    { "narration": "Sunlight reaches Earth in about eight minutes. To reach Neptune, it needs four hours." },
+    { "narration": "Only one spacecraft has visited, Voyager 2, in 1989. In Neptune time, that is under a quarter of a year ago.", "sfx": [{ "word": "Voyager", "sound": "a soft whoosh" }] },
+    { "narration": "Its second year ends around 2176. Everyone you have ever met was born in year one, or year two. Subscribe, and feel how big time gets once you leave Earth." }
+  ]
+}
