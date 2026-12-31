@@ -1,0 +1,27 @@
+{
+  "title": "300 million stars in a single picture",
+  "description": "In December 2026, NASA released the first images from its Nancy Grace Roman Space Telescope. One of them looks toward the crowded center of the Milky Way and holds about 300 million stars in more than 10 billion pixels, joined from 28 fields of view and gathered in under a day. Counting one star a second would take about 9.5 years. A 4K television shows about 8.3 million pixels, so seeing every pixel at once would take more than 1,200 of them. Estimates for the whole galaxy run from about 100 billion to 400 billion stars, so the picture holds at most about one in 300. The star fields, telescope and galaxy here are illustrations, not the NASA image; the television wall and the person beside it are to scale.",
+  "hashtags": ["#romanspacetelescope", "#milkyway", "#nasa", "#space", "#shorts"],
+  "tags": ["roman space telescope", "nancy grace roman telescope", "roman first images", "300 million stars", "milky way center", "galactic center image", "how many stars in the milky way", "10 gigapixel image", "nasa new telescope", "how many stars can you see", "space facts"],
+  "voice": "af_heart",
+  "palette": { "bg": "#05030C", "ink": "#FBF3F8", "accent": "#FF8AB8", "muted": "#A79BB8" },
+  "sources": [
+    { "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/", "supports": "NASA: over 300 million stars, 10-gigapixel image, under a day, 28 fields of view, the region will be watched again" },
+    { "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/", "supports": "NASA: 28 fields of view, 300 million stars; the coming survey watches hundreds of millions of stars for flickers that signal planets" },
+    { "url": "https://www.astronomy.com/science/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/", "supports": "10 billion pixels, 300 million stars, center of the Milky Way" },
+    { "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos", "supports": "first images released December 7, 2026" },
+    { "url": "https://science.nasa.gov/mission/roman-space-telescope/galactic-bulge-time-domain-survey-technical/", "supports": "NASA: the survey looks for planets through changes in starlight" },
+    { "url": "https://skyandtelescope.org/astronomy-blogs/how-many-stars-night-sky-09172014/", "supports": "9,096 stars visible to the eye over the whole sky, about 4,500 at one time" },
+    { "url": "https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html", "supports": "NASA Goddard: about 100 billion stars in the Milky Way" },
+    { "url": "https://www.space.com/25959-how-many-stars-are-in-the-milky-way.html", "supports": "ESA Gaia scientist: 100 to 400 billion stars" }
+  ],
+  "scenes": [
+    { "narration": "One new picture from space holds 300 million stars.", "sfx": [{ "word": "300", "sound": "a deep cinematic impact" }] },
+    { "narration": "Count one every second, without ever stopping, and you would need nine and a half years." },
+    { "narration": "NASA's Roman space telescope gathered it all in less than a day, joining 28 views into one.", "sfx": [{ "word": "28", "sound": "a camera shutter" }] },
+    { "narration": "It has more than 10 billion pixels. To see every one at once, you would need a wall of over 1,200 4K televisions." },
+    { "narration": "Your own eyes, under a very dark sky, can find about 4,500 stars. You would need more than 60,000 skies like that.", "sfx": [{ "word": "60,000", "sound": "a soft whoosh" }] },
+    { "narration": "And it is still only a sample. Our galaxy has at least 100 billion stars. This is one in every 300, at most." },
+    { "narration": "Next, Roman will watch this region for flickers that give away hidden planets. Subscribe, and feel how much fits inside one small patch of night." }
+  ]
+}
