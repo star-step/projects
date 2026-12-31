@@ -1,0 +1,26 @@
+{
+  "title": "The pins in your door lock are cut in two",
+  "description": "Inside a common pin tumbler lock, a row of spring-loaded pins blocks the cylinder. Each pin is really two pieces, and the right key lifts every split to the same line, so the cylinder can turn. This is the kind of lock found in most house doors. The drawings show five pins and are simplified. The 0.38 millimeter step is 0.015 inch, the depth step Schlage uses for its key cuts.",
+  "hashtags": ["#locks", "#howitworks", "#engineering", "#shorts"],
+  "tags": ["how a lock works", "pin tumbler lock", "door lock mechanism", "how keys work", "shear line", "driver pins", "key cuts", "cylinder lock", "how it works", "everyday engineering", "inside a lock"],
+  "voice": "bm_george",
+  "palette": { "bg": "#FBEDE6", "ink": "#2A1B1F", "accent": "#0B7278", "muted": "#806A6B" },
+  "sources": [
+    { "url": "https://patents.google.com/patent/US48475", "supports": "Linus Yale Jr.'s 1865 patent: pins in two parts, which must be in line for the key to work" },
+    { "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8087276", "supports": "springs push the pins into the plug; key pins and driver pins; the right key brings every split to the shear line and the plug turns" },
+    { "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8646299", "supports": "without the right key the driver pins cross the shear line and stop the plug" },
+    { "url": "https://www.scienceabc.com/innovation/pick-door-locks-pin-tumbler-sherlock-doors-open", "supports": "how the lock works, for a general reader" },
+    { "url": "https://www.lowratelocksmith.com/blog/how-does-a-lock-work/", "supports": "a wrong key leaves a pin across the line; common in house doors" },
+    { "url": "https://kc.allegion.com/kb/article/what-is-schlage-combinating-rule-15", "supports": "Schlage's maker: one step in the depth of a cut is 0.015 inch" },
+    { "url": "https://www.lockpicking101.com/viewtopic.php?p=280605", "supports": "table of Schlage depths in steps of 0.015 inch" }
+  ],
+  "scenes": [
+    { "narration": "The pins inside a typical door lock are already cut in two.", "sfx": [{ "word": "cut", "sound": "a metal click" }] },
+    { "narration": "This lock has five. Springs push them down into a metal cylinder, where your key goes." },
+    { "narration": "With no key, the upper halves sit across the cylinder's edge. Half in, half out. So it cannot turn." },
+    { "narration": "Slide in the right key, and its valleys lift each pin until every split lands on the edge.", "sfx": [{ "word": "Slide", "sound": "a soft whoosh" }] },
+    { "narration": "Nothing is in the way. The cylinder turns, taking the lower halves with it.", "sfx": [{ "word": "turns,", "sound": "a metal click" }] },
+    { "narration": "A wrong key leaves a pin too high, or too low, and that blocks it. One US brand cuts its keys in steps of just 0.38 millimeters." },
+    { "narration": "So a key is really a list of heights, written in metal. Subscribe, and see inside one more ordinary object every day." }
+  ]
+}
