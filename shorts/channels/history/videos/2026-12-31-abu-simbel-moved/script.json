@@ -1,0 +1,30 @@
+{
+  "title": "This ancient temple is not where it was carved",
+  "description": "The great temple of Abu Simbel was cut into a cliff beside the Nile for Ramses the Second, more than 3,000 years ago. In the 1950s Egypt decided to build the Aswan High Dam, and the lake behind it would have covered the temple. UNESCO launched an international appeal on March 8th, 1960. The great temple and its smaller neighbor were sawn into more than a thousand blocks and rebuilt inside an artificial hill, 64 meters higher by UNESCO's figure and 65 by others. The new site was inaugurated on September 22nd, 1968. UNESCO counts the campaign among the roots of its World Heritage Convention of 1972. The drawings are illustrations; the height of the temple front and the height of the move are drawn to the same scale. Coastlines are from Natural Earth.",
+  "hashtags": ["#abusimbel", "#ancientegypt", "#worldheritage", "#history", "#shorts"],
+  "tags": ["abu simbel", "abu simbel relocation", "how abu simbel was moved", "ramses ii temple", "aswan high dam", "lake nasser", "nubian monuments", "unesco nubia campaign", "world heritage list origin", "ancient egypt history", "abu simbel dome", "engineering history"],
+  "voice": "bf_emma",
+  "palette": { "bg": "#F1E8D2", "ink": "#1C1510", "accent": "#1E7350", "muted": "#7A6A55" },
+  "sources": [
+    { "url": "https://whc.unesco.org/en/story-abu-simbel/", "supports": "UNESCO: dam decided in 1954; Egypt and Sudan asked for help; inaugurated in its new location on 22 September 1968; the start of the World Heritage Convention's story" },
+    { "url": "https://unesdoc.unesco.org/ark:/48223/pf0000366695", "supports": "UNESCO: Abu Simbel, the story of an extraordinary rescue" },
+    { "url": "https://whc.unesco.org/fr/histoires-abu-simbel/", "supports": "UNESCO: 64 m above the former site and 180 m inland" },
+    { "url": "https://whc.unesco.org/document/6878", "supports": "UNESCO timeline of the campaign: appeal in 1960, end of work at Abu Simbel on 22 September 1968" },
+    { "url": "https://www.icomos.org/public/monumentum/vol17/vol17_2.pdf", "supports": "ICOMOS salvage report: concrete dome over the Great Temple with a free span of about 60 m, carrying the artificial hill" },
+    { "url": "https://www.nationalgeographic.com/history/world-history-magazine/article/egyptian-temples-excavation-abu-simbel", "supports": "the dam, the lake and the rescue" },
+    { "url": "https://www.atlascopco.com/en-eg/history-in-egypt/landmark-projects-abu-simbel", "supports": "walls, roofs and facades sawn into blocks" },
+    { "url": "https://en.wikipedia.org/wiki/Abu_Simbel", "supports": "carved in the 13th century BC; blocks of up to 30 tons, 20 on average; 65 m higher; seated figures 20 m tall" },
+    { "url": "https://www.worldhistory.org/image/15448/abu-simbel-facade-of-the-temple-of-ramesses-ii/", "supports": "temple front 33 m high and 38 m wide" },
+    { "url": "https://en.wikipedia.org/wiki/International_Campaign_to_Save_the_Monuments_of_Nubia", "supports": "a coalition of 50 countries; appeal of 8 March 1960; led to the World Heritage Convention" },
+    { "url": "https://atlaswise.org/how-many-unesco-world-heritage-sites/", "supports": "1,273 World Heritage Sites after July 2026, 1,248 the year before" }
+  ],
+  "scenes": [
+    { "narration": "This three thousand year old temple is not where it was carved. And the hill around it is hollow.", "sfx": [{ "word": "hollow.", "sound": "a deep stone thud" }] },
+    { "narration": "Ramses the Second had it cut into a cliff beside the Nile. In the 1950s, Egypt planned a giant dam. Its lake would drown the temple.", "sfx": [{ "word": "drown", "sound": "a water splash" }] },
+    { "narration": "On March 8th, 1960, UNESCO asked the whole world for help. Dozens of countries answered." },
+    { "narration": "Workers sawed this temple, and its smaller neighbor, into more than a thousand blocks. Some weighed 30 tons.", "sfx": [{ "word": "sawed", "sound": "a hand saw cutting" }] },
+    { "narration": "Then they put it all back together, more than 200 feet higher. By September 1968, it was finished." },
+    { "narration": "Over the temple they built a huge concrete dome, and buried it in rock, to look like the old cliff.", "sfx": [{ "word": "buried", "sound": "rocks falling" }] },
+    { "narration": "That rescue helped create the World Heritage list, now more than 1,200 places. Subscribe, and find out how more of the world you know got where it is." }
+  ]
+}
