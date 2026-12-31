@@ -1,0 +1,17 @@
+{
+  "title": "Ila and the Last Lamp, Ep 6: The Girl With No Shadow",
+  "description": "Last time, Ila lowered her lamp into the still sea and saw a woman down there with a lamp of her own, searching for a girl the sea stole.\n\nEpisode 6: by lamplight, everyone on the jetty has a shadow except Ila. Then a rope rises out of the water. If she takes it, the people she loves will forget her. If she stays, she will never know who is pulling. An original story told with shadow puppets, about loss, memory and what gets left behind.",
+  "hashtags": ["#shadowpuppets", "#animatedstory", "#fantasy", "#shorts"],
+  "tags": ["ila and the last lamp", "shadow puppet story", "animated story", "fantasy series", "girl with no shadow", "story about memory", "story about loss", "lost shadow story", "sea story", "clockwork heron", "story with a twist", "episode 6", "original animation"],
+  "voice": "bf_emma",
+  "palette": { "bg": "#160D0A", "ink": "#FFF3DC", "accent": "#FFD23F", "muted": "#7A3618" },
+  "sources": [],
+  "scenes": [
+    { "narration": "Everyone on the jetty had a shadow. Everyone except Ila. And she was the one holding the lamp.", "sfx": [{ "word": "except", "sound": "a soft whoosh" }] },
+    { "narration": "That is how you can tell, said Bosun, her clockwork heron, who cannot lie. The sea steals people. Their shadows stay behind.", "sfx": [{ "word": "steals", "sound": "ocean wave crash" }] },
+    { "narration": "Then a rope rose out of the water. Far below, a woman was pulling, searching for her stolen girl." },
+    { "narration": "Take it, and the sea will make us forget you, said old Maren. Ila looked at the rope. One. Two. Three. She tied it on.", "sfx": [{ "word": "tied", "sound": "a rope creak" }] },
+    { "narration": "Down she went. And on the jetty, Maren lowered her hand. Who was I waving to? Nobody you remember, said Bosun.", "sfx": [{ "word": "Down", "sound": "a water splash" }] },
+    { "narration": "Below were two moons, a sleeping town, and the woman. And beside her stood Ila's shadow. It had grown up in her place. So which of them is Ila? Subscribe, and come back each day to see which one the sea believes.", "sfx": [{ "word": "shadow.", "sound": "a deep cinematic impact" }] }
+  ]
+}
