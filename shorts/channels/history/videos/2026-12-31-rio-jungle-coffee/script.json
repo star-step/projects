@@ -1,0 +1,29 @@
+{
+  "title": "Rio's jungle grew back over coffee farms",
+  "description": "The forest above Rio de Janeiro looks untouched, but much of it was cut and burned for coffee in the early 1800s. Rio's water came from those hills, so a government order of December 11th, 1861 set out to plant them again. Enslaved people did much of the planting; a plaque unveiled in Tijuca National Park in 2025 carries the names of 11 of them. The replanting is famous, but it was small: a 2018 study puts it at 5.2 percent of today's park, and an earlier estimate at about 170 hectares. Natural regrowth, helped by those plantings and by protection, did much of the rest, and some old forest was never cleared. The drawings are illustrations. The squares comparing regrowth potential (215 million hectares) with Mexico (196 million) are drawn to scale.",
+  "hashtags": ["#riodejaneiro", "#tijuca", "#brazil", "#history", "#shorts"],
+  "tags": ["tijuca forest", "tijuca national park", "rio de janeiro history", "rio rainforest replanted", "brazil coffee history", "atlantic forest", "reforestation history", "manuel gomes archer", "natural regeneration", "brazil history", "urban rainforest", "forest regrowth"],
+  "voice": "bf_emma",
+  "palette": { "bg": "#F1EAD0", "ink": "#1C1510", "accent": "#5F7A14", "muted": "#7A6A55" },
+  "sources": [
+    { "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11472787/", "supports": "journal article: ordinance of 11 December 1861 on planting and preserving the forests; Archer's planting; natural regeneration from the planted areas" },
+    { "url": "https://periodicos.unievangelica.edu.br/index.php/fronteiras/article/download/2783/2474/11486", "supports": "Sales and Guedes-Bruni 2018: 5.2 percent of today's park was reforested; earlier estimate by Oliveira of about 170 hectares; natural regeneration was fundamental" },
+    { "url": "https://www.gov.br/mma/pt-br/composicao/secex/g20/ecswg-concept-note-technical-visit-tijuca-national-park-in-rio-de-janeiro.pdf", "supports": "Brazil's environment ministry: coffee on the slopes, clearing in the early 1800s, today's forest combines replanting and natural regeneration" },
+    { "url": "https://www.environmentandsociety.org/node/9882", "supports": "vegetation cut and burned for coffee; land bought because it was critical to Rio's water; replanting from 1861" },
+    { "url": "https://www.scirp.org/journal/paperinformation?paperid=149239", "supports": "journal article: the replanting project, its labor and its scale" },
+    { "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2025-05/placa-homenageia-11-escravizados-que-reflorestaram-floresta-da-tijuca", "supports": "plaque of 2025 with the names of 11 enslaved people; more than 100,000 trees" },
+    { "url": "https://en.wikipedia.org/wiki/Tijuca_National_Park", "supports": "park area of 3,958 hectares; more than 100,000 trees planted by enslaved workers" },
+    { "url": "https://ideas.repec.org/a/nat/nature/v636y2024i8041d10.1038_s41586-024-08106-4.html", "supports": "Nature 2024: natural regeneration possible over 215 million hectares of deforested tropics" },
+    { "url": "https://www.qut.edu.au/news/realfocus/215-million-hectares-of-forest-an-area-bigger-than-mexico-could-grow-back-by-itself-if-we-can-just-leave-it-alone", "supports": "the area is bigger than Mexico and could grow back by itself" },
+    { "url": "https://www.cia.gov/the-world-factbook/about/archives/2023/countries/mexico", "supports": "area of Mexico: 1,964,375 square kilometers" }
+  ],
+  "scenes": [
+    { "narration": "Rio's jungle is not ancient. Much of it grew back over old coffee farms.", "sfx": [{ "word": "coffee", "sound": "leaves rustling" }] },
+    { "narration": "In the early 1800s, planters cut and burned these slopes for coffee. But the city's water came from those hills, and it was running short.", "sfx": [{ "word": "short.", "sound": "a water drip" }] },
+    { "narration": "So in December 1861, the government gave an order. Put the trees back.", "sfx": [{ "word": "order.", "sound": "a page turn" }] },
+    { "narration": "Enslaved people did much of the work, tens of thousands of seedlings, by hand. A plaque in the park now carries 11 of their names." },
+    { "narration": "But the legend leaves something out. The planters covered less than a tenth of today's park. Nature regrew much of the rest." },
+    { "narration": "It could happen again. One study found that lost tropical forest could grow back, largely by itself, across an area bigger than Mexico." },
+    { "narration": "So next time you see Rio in a photo, look at the green. That is a second chance. Subscribe, and learn the hidden past of places you thought you knew.", "sfx": [{ "word": "photo,", "sound": "a camera shutter" }] }
+  ]
+}
