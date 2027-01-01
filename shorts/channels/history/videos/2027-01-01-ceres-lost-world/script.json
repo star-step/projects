@@ -1,0 +1,116 @@
+{
+  "title": "Astronomers found a world, then lost it",
+  "description": "On New Year's Day 1801, Giuseppe Piazzi was working on a star catalogue in Palermo when he noticed a faint point that moved from night to night. He followed it for 41 days, then fell ill as it slipped toward the Sun's glare. It was lost. Carl Friedrich Gauss, aged 24, calculated where it would be, and in December 1801 astronomers found Ceres very close to his prediction. Two years after the discovery, a new metal was named after it. Cerium is now part of the coating that makes most white LEDs look white.\n\nSources differ on whether Ceres was first seen again on December 7 or December 31, 1801. The drawings are illustrations.",
+  "hashtags": [
+    "#ceres",
+    "#astronomy",
+    "#history",
+    "#onthisday",
+    "#shorts"
+  ],
+  "tags": [
+    "ceres",
+    "dwarf planet ceres",
+    "giuseppe piazzi",
+    "carl friedrich gauss",
+    "gauss ceres orbit",
+    "january 1 1801",
+    "on this day",
+    "history of astronomy",
+    "first asteroid",
+    "cerium",
+    "why are leds white",
+    "palermo observatory",
+    "history shorts"
+  ],
+  "voice": "bf_emma",
+  "palette": {
+    "bg": "#F1E8D2",
+    "ink": "#1C1510",
+    "accent": "#762A72",
+    "muted": "#7A6A55"
+  },
+  "sources": [
+    {
+      "url": "https://www.jpl.nasa.gov/news/ceres-keeping-well-guarded-secrets-for-215-years/",
+      "supports": "January 1, 1801, star catalogue, the moving point, Gauss aged 24, predictions unlike the others, seen again in December 1801, planet, asteroid, dwarf planet"
+    },
+    {
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Missing_Planet/",
+      "supports": "failed searches, doubts that it existed, Gauss's different prediction, found almost exactly there"
+    },
+    {
+      "url": "https://ow3.math.rutgers.edu/~cherlin/History/Papers1999/weiss.html",
+      "supports": "41 days of observations, 9 degrees of the orbit, found very close to Gauss's positions in December"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/science-and-technology/astronomy-biographies/giuseppe-piazzi",
+      "supports": "41 days of observations"
+    },
+    {
+      "url": "https://mathshistory.st-andrews.ac.uk/SH/piazzi_sh.pdf",
+      "supports": "Palermo, illness, lost near the Sun"
+    },
+    {
+      "url": "https://science.nasa.gov/dwarf-planets/ceres/",
+      "supports": "planet, then asteroid, then dwarf planet in 2006"
+    },
+    {
+      "url": "https://periodic-table.rsc.org/element/58/cerium",
+      "supports": "cerium, element 58, named after Ceres"
+    },
+    {
+      "url": "https://www.livescience.com/37606-cerium.html",
+      "supports": "cerium discovered in 1803 and named after Ceres"
+    },
+    {
+      "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/ssl/2012_led_lca-pt2.pdf",
+      "supports": "most white LEDs pair a blue chip with a cerium phosphor"
+    },
+    {
+      "url": "https://www.soci.org/blog/2021/9/2021-09-09-140-ce-white-light-clean-air",
+      "supports": "cerium with blue LEDs makes white light in most commercial white LEDs"
+    }
+  ],
+  "scenes": [
+    {
+      "narration": "In 1801, astronomers lost an entire world. They had only just found it.",
+      "sfx": [
+        {
+          "word": "lost",
+          "sound": "a soft whoosh"
+        }
+      ]
+    },
+    {
+      "narration": "On New Year's Day, in Palermo, an astronomer saw a faint dot. Night after night, it moved."
+    },
+    {
+      "narration": "He followed it for 41 days. Then he fell ill, and it slipped into the glare of the Sun."
+    },
+    {
+      "narration": "Searches failed. Then Carl Friedrich Gauss, aged 24, calculated its path. He pointed to a different patch of sky."
+    },
+    {
+      "narration": "That December, there it was, almost exactly where he said. Ceres.",
+      "sfx": [
+        {
+          "word": "exactly",
+          "sound": "a small bell"
+        }
+      ]
+    },
+    {
+      "narration": "It was called a planet, then an asteroid. Now, a dwarf planet."
+    },
+    {
+      "narration": "A new metal was named after it: cerium. Most white LED lights use it. So a lost world may be lighting your room tonight. Subscribe, and trace more everyday things back to the night they began.",
+      "sfx": [
+        {
+          "word": "lighting",
+          "sound": "a light switch click"
+        }
+      ]
+    }
+  ]
+}
