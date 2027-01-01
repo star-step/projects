@@ -1,0 +1,27 @@
+{
+  "title": "Your screen can't show you pure cyan",
+  "description": "Every color on an ordinary screen is a mix of red, green and blue light, and no such mix can match a pure spectral cyan. Color scientists ran into this in the 1920s, when they had to add red to the original light to get a match. Now LG and Hisense are adding cyan LEDs to the backlights of new TVs, ahead of the CES show in Las Vegas. Even four lights cannot reach a fully pure cyan, and most movies are still finished in a smaller range of colors. The outline of visible colors and the three-light triangle are drawn from CIE 1931 and P3 coordinates. The position of the fourth light and the matching experiment are illustrations.",
+  "hashtags": ["#cyan", "#colorscience", "#ces2027", "#shorts"],
+  "tags": ["colors your screen can't show", "pure cyan", "why tvs are adding cyan", "rgbc tv", "cyan led tv", "ces 2027 tv", "color gamut explained", "cie 1931", "how screens make color", "rgb explained", "color matching experiment", "shorts"],
+  "voice": "af_bella",
+  "palette": { "bg": "#00F0F0", "ink": "#0A0F1F", "accent": "#BE0029", "muted": "#0A9AA6" },
+  "sources": [
+    { "url": "https://aty.sdsu.edu/explain/optics/rendering.html", "supports": "San Diego State University: colors outside the triangle of a screen's three lights, including all pure spectral colors, cannot be shown" },
+    { "url": "https://www.ncbi.nlm.nih.gov/books/NBK11538/", "supports": "color matching with three lights; red added to the original light, which counts as a negative amount" },
+    { "url": "https://en.wikipedia.org/wiki/CIE_1931_color_space", "supports": "the 1920s experiments, and that cyan near 500 nanometers could not be matched without adding red to the other side" },
+    { "url": "https://www.cepro.com/type-products/lg-adds-cyan-to-quad-color-micro-rgb-ai-tv-for-ces-2027/630296/", "supports": "LG adds cyan to its colored LED backlight for CES 2027" },
+    { "url": "https://www.prnewswire.com/il/news-releases/hisense-to-unveil-worlds-first-multi-primary-rgb-miniled-tv-at-ces-2027-302970529.html", "supports": "Hisense adds cyan to red, green and blue, shown in Las Vegas in January 2027" },
+    { "url": "https://www.forbes.com/sites/johnarcher/2026/12/16/lg-unveils-world-first-ultra-density-quad-color-micro-rgb-tv/", "supports": "cyan tones are a weak point of three-color TVs" },
+    { "url": "https://www.soundandvision.com/content/nits-and-bits-hdr-and-color", "supports": "movies are mostly finished in the smaller P3 range" },
+    { "url": "https://www.whathifi.com/advice/what-is-dci-p3", "supports": "what the P3 range is and how it is used for movies" }
+  ],
+  "scenes": [
+    { "narration": "Your screen can't show you pure cyan. Not even right now.", "sfx": [{ "word": "cyan.", "sound": "a deep cinematic impact" }] },
+    { "narration": "Every color on it mixes three tiny lights: red, green and blue." },
+    { "narration": "In the 1920s, scientists asked people to copy pure colors with three lights. Pure cyan beat them. The mix looked too pale." },
+    { "narration": "To match it, they added red to the original. So the copy needed less than zero red. No lamp can do that.", "sfx": [{ "word": "zero", "sound": "a soft whoosh" }] },
+    { "narration": "New TVs are lit by tiny colored LEDs. So LG and Hisense are adding a fourth: cyan. Both go on show next week.", "sfx": [{ "word": "cyan.", "sound": "a camera shutter" }] },
+    { "narration": "It gets closer, not all the way. And most movies still use a smaller range of colors." },
+    { "narration": "Some colors you can't mix. You have to bring the light. Subscribe, and see the missing piece behind what everyone talks about next." }
+  ]
+}
