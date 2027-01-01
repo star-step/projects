@@ -1,0 +1,28 @@
+{
+  "title": "Why your worse second guess still helps",
+  "description": "Ask someone the same question twice, and the second answer tends to be worse. Yet on average, the middle of the two answers beats both. Psychologists Edward Vul and Harold Pashler reported this in 2008, and a pre-registered study with 611 people found the effect again in 2014. It is the wisdom of crowds, on a small scale, inside one head. The gain is modest, and asking a second person helps more. The rail, the tug of war and the podium are illustrations; the two ox bars and the error bar are drawn to scale.",
+  "hashtags": ["#wisdomofcrowds", "#psychology", "#decisionmaking", "#shorts"],
+  "tags": ["wisdom of crowds", "crowd within", "second guess", "psychology experiment", "galton ox", "how to guess better", "averaging guesses", "vul and pashler", "estimation", "judgment", "how the mind works", "psychology facts"],
+  "voice": "af_sarah",
+  "palette": { "bg": "#DCE8B0", "ink": "#1E2A1B", "accent": "#7A1FA2", "muted": "#5F6E40" },
+  "sources": [
+    { "url": "https://perception.jhu.edu/chaz/teaching/courses/tp/files/readings/9/Vul_Pashler_2008_Psychological_Science_Measuring_the_Crowd_Within_Probabilistic_Representations_Within_Individuals.pdf", "supports": "2008 study: second guesses less accurate than first, the average better than either, surprise second round" },
+    { "url": "https://mindhacks.com/2008/06/29/average-guesses-to-hit-the-mark/", "supports": "6.5 percent gain when asked again right away" },
+    { "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2014.00786/full", "supports": "pre-registered replication of the effect" },
+    { "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2015.00238", "supports": "replication samples of 471 and 140 people, 611 in total" },
+    { "url": "https://galton.org/cgi-bin/searchImages/search/essays/pages/galton-1907-vox-populi_2.htm", "supports": "787 guesses, middle guess 1,207 pounds, ox 1,198 pounds dressed" },
+    { "url": "https://arxiv.org/pdf/1410.3989", "supports": "re-examination of the ox competition and its figures" },
+    { "url": "https://www.nature.com/articles/s41562-017-0247-6.pdf", "supports": "many guesses from one person barely better than two people's; pearl contest" },
+    { "url": "https://www.eurekalert.org/news-releases/802726", "supports": "contest to guess the pearls in a giant glass" },
+    { "url": "https://www.npr.org/sections/13.7/2018/03/12/592868569/no-man-is-an-island-the-wisdom-of-deliberating-crowds", "supports": "errors in opposite directions cancel when people guess independently" }
+  ],
+  "scenes": [
+    { "narration": "Your second guess is usually worse than your first. But mix the two, and you tend to beat them both.", "sfx": [{ "word": "mix", "sound": "a pop" }] },
+    { "narration": "Crowds do this too. In 1906, 787 people guessed the meat on one ox. The middle guess was under 1 percent off." },
+    { "narration": "Some aim too high, others too low, and part of the error cancels out." },
+    { "narration": "In 2008, two psychologists tried it inside one head. People answered a quiz, then got a surprise: do it all again.", "sfx": [{ "word": "surprise:", "sound": "a soft whoosh" }] },
+    { "narration": "For those asked right away, averaging both answers cut the error by about 6 percent. A repeat with 611 people found it again." },
+    { "narration": "But in a contest to guess the pearls in a glass, a whole pile from one person, averaged, barely beat two people." },
+    { "narration": "So your head holds a small crowd, not one answer. Subscribe, and hear what the rest of that crowd gets up to.", "sfx": [{ "word": "Subscribe,", "sound": "a soft whoosh" }] }
+  ]
+}
