@@ -1,0 +1,29 @@
+{
+  "title": "British homes now pay last autumn's gas prices",
+  "description": "From January 1st 2027, Ofgem's energy price cap for England, Scotland and Wales rises 26 percent. For a typical home using gas and electricity and paying by direct debit, that is 2,166 pounds a year, up from 1,723. The cap limits the price of each unit and the daily standing charge, not the total bill. It covers about 20 million households on variable tariffs; about 10 million on fixed deals are not affected until their deals end.\n\nThe cap follows wholesale prices seen over roughly three months, here August 19th to November 17th 2026, and other costs are added on top. Ofgem's allowance for buying gas rose 59 percent from the previous quarter, and the one for electricity 39 percent. Unit rates are averages for direct debit, with tax where it applies. The cap figure does not include the 100 pounds of government help many households get from January.\n\nFor information only. Not investment advice.",
+  "hashtags": ["#pricecap", "#Ofgem", "#energybills", "#naturalgas", "#shorts"],
+  "tags": ["energy price cap january 2027", "ofgem price cap", "uk energy bills", "why are energy bills rising", "gas prices uk", "electricity price uk", "how the price cap works", "wholesale gas price", "why gas sets electricity price", "economy explained", "energy markets explained"],
+  "voice": "bm_daniel",
+  "palette": { "bg": "#E6BC80", "ink": "#2B1A10", "accent": "#123C9C", "muted": "#8A6238" },
+  "sources": [
+    { "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027", "supports": "primary: 26 percent rise, 1,723 to 2,166 pounds, 20 million households, Middle East conflict pushing up international gas prices" },
+    { "url": "https://www.ofgem.gov.uk/sites/default/files/2026-11/summary-of-changes-to-energy-price-cap-1-January-to-31-March-2027.pdf", "supports": "primary: gas wholesale allowance up 59 percent, electricity up 39 percent, gas still sets power prices" },
+    { "url": "https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-january-and-31-march-2027", "supports": "primary: unit rates from January, 10.96p for gas and 32.69p for electricity" },
+    { "url": "https://finance.yahoo.com/energy/articles/british-households-energy-bills-rise-090649658.html", "supports": "Reuters news agency: 26 percent rise, 2,166 pounds, 20 million households, surging gas prices" },
+    { "url": "https://www.rte.ie/news/business/2026/1125/1600574-millions-set-for-soaring-uk-energy-bills/", "supports": "the cap rise and the households affected" },
+    { "url": "https://octopus.energy/blog/january-2027-energy-price-cap/", "supports": "supplier: prices averaged from August 19th to November 17th 2026" },
+    { "url": "https://www.ofgem.gov.uk/sites/default/files/2022-08/Price%20cap%20-%20Decision%20on%20changes%20to%20the%20wholesale%20methodology.pdf", "supports": "primary: three-month observation window, then a lag of about six weeks" },
+    { "url": "https://www.edfenergy.com/energywise/energy-price-cap-october-2026", "supports": "October to December unit rates, 7.97p for gas and 26.32p for electricity" },
+    { "url": "https://ofgem.gov.uk/press-release/energy-price-cap-will-rise-4-october-2026", "supports": "primary: 1,663 pounds for July to September, 1,723 for October to December" },
+    { "url": "https://www.ucl.ac.uk/news/2026/dec/gas-sets-uk-electricity-prices-far-less-often-previously-thought", "supports": "gas sets the wholesale power price around half the time" }
+  ],
+  "scenes": [
+    { "narration": "20 million British homes just started paying last autumn's gas prices.", "sfx": [{ "word": "autumn's", "sound": "a paper page turn" }] },
+    { "narration": "Britain caps the price of each unit of energy. On January 1st, the typical yearly bill rose 26 percent, to 2,166 pounds." },
+    { "narration": "To set the cap, the regulator, Ofgem, tracks market prices for about three months. This time, it stopped looking on November 17th.", "sfx": [{ "word": "stopped", "sound": "a switch click" }] },
+    { "narration": "According to Ofgem, conflict in the Middle East pushed up international gas prices. Its allowance for buying gas jumped 59 percent.", "sfx": [{ "word": "jumped", "sound": "a gas stove igniting" }] },
+    { "narration": "Then gas reaches the plug socket. Gas power stations often set the price of electricity. That allowance rose 39 percent." },
+    { "narration": "So a unit of gas goes from 8 pence to 11. A unit of electricity goes from 26 to 33." },
+    { "narration": "And the delay works both ways. If gas gets cheaper, homes wait for that too. Subscribe, and learn what your bills were quietly waiting for.", "sfx": [{ "word": "Subscribe,", "sound": "a soft whoosh" }] }
+  ]
+}
