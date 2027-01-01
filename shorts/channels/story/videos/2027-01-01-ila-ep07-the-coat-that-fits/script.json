@@ -1,0 +1,18 @@
+{
+  "title": "Ila and the Last Lamp, Ep 7: The Coat That Fits",
+  "description": "Last time, Ila let herself be forgotten, climbed down a rope to the bottom of the sea, and found a woman searching for her stolen girl, with Ila's own shadow already standing beside her, grown up.\n\nEpisode 7: a mother has found her lost daughter twice, and the coat that was always too big for Ila fits her shadow perfectly. One bright light would end the shadow for good. Ila has the light in her hand. An original story told with shadow puppets, about loss, memory and who gets to be remembered.",
+  "hashtags": ["#shadowpuppets", "#animatedstory", "#fantasy", "#shorts"],
+  "tags": ["ila and the last lamp", "shadow puppet story", "animated story", "fantasy series", "story about memory", "story about loss", "lost daughter story", "living shadow story", "under the sea story", "magic lamp story", "story with a twist", "episode 7", "original animation"],
+  "voice": "bf_emma",
+  "palette": { "bg": "#160D0A", "ink": "#FFF3DC", "accent": "#FFD23F", "muted": "#7A3618" },
+  "sources": [],
+  "scenes": [
+    { "narration": "A mother found her lost daughter. Twice. One of them was only a shadow.", "sfx": [{ "word": "Twice.", "sound": "a soft whoosh" }] },
+    { "narration": "Years ago, the sea stole Ila. Her shadow stayed behind, and grew up." },
+    { "narration": "My girl had a coat, said the woman. Ila's was far too big for her. It fitted the shadow perfectly.", "sfx": [{ "word": "fitted", "sound": "a magic shimmer" }] },
+    { "narration": "But Ila had a magic lamp, and bright light ends a shadow. One. Two.", "sfx": [{ "word": "bright", "sound": "a fire whoosh" }] },
+    { "narration": "Then she saw how tightly they held hands. And Ila blew out the lamp.", "sfx": [{ "word": "blew", "sound": "blowing out a candle" }] },
+    { "narration": "In the dark, they looked the same. And the shadow whispered. I wrote the letter in your coat. Never light that lamp." },
+    { "narration": "The first thing it ever brought back was you. So what did the sea take in exchange? Subscribe, and haul up another of its secrets with us every day.", "sfx": [{ "word": "exchange?", "sound": "a deep cinematic impact" }] }
+  ]
+}
