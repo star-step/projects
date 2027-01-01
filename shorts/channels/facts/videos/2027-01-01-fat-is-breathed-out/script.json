@@ -1,0 +1,24 @@
+{
+  "title": "Most of the fat a body loses is breathed out",
+  "description": "When the body uses up fat, the atoms in it do not vanish and do not turn into energy. They combine with oxygen and leave as carbon dioxide and water. For 10 kilograms of fat, about 8.4 kilograms leave through the lungs and about 1.6 kilograms become water. The split comes from a calculation published in the BMJ in 2014 by Ruben Meerman and Andrew Brown, and it follows the fat's own atoms, including the oxygen already in them. The extra oxygen breathed in makes the total gas and water much heavier. This is an explanation of chemistry, not health advice.",
+  "hashtags": ["#humanbody", "#chemistry", "#science", "#shorts"],
+  "tags": ["where does fat go", "body fat", "human body facts", "carbon dioxide", "breathing", "lungs", "chemistry of the body", "metabolism", "conservation of mass", "science facts", "facts", "shorts"],
+  "voice": "am_michael",
+  "palette": { "bg": "#FFD8CF", "ink": "#3A0F1E", "accent": "#00655A", "muted": "#E39C8F" },
+  "sources": [
+    { "url": "https://pubmed.ncbi.nlm.nih.gov/25516540/", "supports": "BMJ 2014, primary: fat leaves as carbon dioxide and water, 8.4 kg and 1.6 kg of every 10 kg; survey of 150 professionals" },
+    { "url": "https://www.unsw.edu.au/newsroom/news/2014/12/when-we-lose-weight--where-does-the-fat-go--", "supports": "8.4 of 10 kg exhaled; more than half of 150 doctors, dietitians and trainers answered energy or heat" },
+    { "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=111261", "supports": "Harvard BioNumbers entry on carbon dioxide exhaled for 10 kg of fat" },
+    { "url": "https://health.clevelandclinic.org/where-does-body-fat-go-when-you-lose-weight", "supports": "body fat leaves as carbon dioxide and water" },
+    { "url": "https://theconversation.com/when-we-lose-weight-where-does-the-fat-go-91594", "supports": "breathing harder does not speed it up" },
+    { "url": "https://earthobservatory.nasa.gov/features/CarbonCycle/page3.php", "supports": "plants take carbon dioxide from the air and build sugars, leaves and wood" }
+  ],
+  "scenes": [
+    { "narration": "When body fat disappears, most of it is breathed out.", "sfx": [{ "word": "breathed", "sound": "a person exhaling" }] },
+    { "narration": "In one survey, more than half of 150 doctors, dietitians and trainers said it turns into energy or heat. But atoms do not vanish." , "sfx": [{ "word": "vanish.", "sound": "a soft thud" }] },
+    { "narration": "Fat is carbon, hydrogen and oxygen. Your cells combine it with oxygen you breathe in. Out come carbon dioxide and water." },
+    { "narration": "Of every 10 kilos of fat, about 8.4 leave through the lungs. The other 1.6 become water.", "sfx": [{ "word": "8.4", "sound": "a soft whoosh" }] },
+    { "narration": "Breathing harder does not speed it up. The gas only forms when cells use the fat." },
+    { "narration": "Plants build leaves from that same gas. So lost fat is not gone. It is in the air, maybe in a tree. Subscribe, and every day, something ordinary turns strange.", "sfx": [{ "word": "Subscribe,", "sound": "a bubble pop" }] }
+  ]
+}
