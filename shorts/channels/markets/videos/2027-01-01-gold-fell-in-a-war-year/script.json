@@ -1,0 +1,28 @@
+{
+  "title": "A war year, and gold's worst fall since 2013",
+  "description": "Gold is often called a safe haven, yet in 2026, a year with a war in the Middle East, it had its biggest yearly fall since 2013. New York gold futures closed on December 31st at 3,596.70 dollars an ounce, down about 17 percent. This video follows the chain from oil, to inflation, to interest rates, to gold.\n\nYear-end prices are New York (Comex) futures. The January record of 5,594.82 dollars is a spot price, so the two are close but not the same measure. Oil is Brent crude futures, 60.85 to 90.33 dollars a barrel. Inflation is the US consumer price index for the 12 months to November 2026. The war is one cause among several: the Federal Reserve's own minutes also point to tariffs and demand from the AI buildout as reasons for higher inflation.\n\nFor information only. Not investment advice.",
+  "hashtags": ["#gold", "#interestrates", "#inflation", "#oil", "#shorts"],
+  "tags": ["gold price 2026", "why did gold fall", "gold worst year since 2013", "gold and interest rates", "federal reserve rate hike 2026", "safe haven gold", "brent crude 2026", "inflation explained", "gold and war", "gold price explained", "economy explained"],
+  "voice": "bm_daniel",
+  "palette": { "bg": "#4A1024", "ink": "#FFF1DC", "accent": "#FFC84A", "muted": "#B98391" },
+  "sources": [
+    { "url": "https://www.cnbc.com/2026/12/31/gold-heads-for-worst-year-since-2013-as-rate-hikes-dim-its-shine.html", "supports": "Reuters: worst year since 2013, rate rises to fight inflation from the Middle East war, gold pays no yield, stronger dollar" },
+    { "url": "https://www.el-fondo.com/en/news/gold-closes-at-359670-but-ends-2026-down-1714", "supports": "December 31st close of 3,596.70 dollars, down 17.14 percent in 2026" },
+    { "url": "https://edgeconsultancykw.com/annual-commodities-summary-2026/", "supports": "gold down 17.15 percent, Brent crude from 60.85 to 90.33 dollars, up 48.45 percent" },
+    { "url": "https://stonexbullion.com/en/blog/what-was-the-highest-price-for-gold/", "supports": "spot record of 5,594.82 dollars on January 29th 2026, as reported by Reuters" },
+    { "url": "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/", "supports": "Brent settled at 90.33 dollars on December 31st, biggest yearly gain in five years, Iran war" },
+    { "url": "https://www.bls.gov/news.release/cpi.nr0.htm", "supports": "primary, US Bureau of Labor Statistics: energy up 13.9 percent and all items up 3.7 percent in the 12 months to November 2026" },
+    { "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm", "supports": "primary: September 16th rate rise to 3.75 to 4 percent" },
+    { "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf", "supports": "primary: December 9th rate rise to 4 to 4.25 percent" },
+    { "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260916.htm", "supports": "primary: higher inflation attributed to tariffs, energy costs from geopolitical developments, and AI-related demand" }
+  ],
+  "scenes": [
+    { "narration": "In a year with a war, gold had its worst fall since 2013.", "sfx": [{ "word": "fall", "sound": "a heavy thud" }] },
+    { "narration": "On December 31st, it closed in New York at 3,597 dollars an ounce, down 17 percent." },
+    { "narration": "People often buy gold when they are scared. But the Iran war also disrupted oil. Brent crude ended the year up 48 percent.", "sfx": [{ "word": "oil.", "sound": "a ship horn" }] },
+    { "narration": "That helped push up prices. By November, American energy cost 13.9 percent more than a year before. Overall inflation was 3.7." },
+    { "narration": "To fight inflation, the Federal Reserve raised interest rates in September, then again in December, to between 4 and 4.25 percent.", "sfx": [{ "word": "September,", "sound": "a switch click" }, { "word": "December,", "sound": "a switch click" }] },
+    { "narration": "But a gold bar pays no interest. When bonds pay more, gold looks less attractive." },
+    { "narration": "The war that could have lifted gold helped raise the rates that sank it. Subscribe, and we'll test what everyone knows about prices against real numbers.", "sfx": [{ "word": "Subscribe,", "sound": "one clear ringing note" }] }
+  ]
+}
