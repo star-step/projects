@@ -1,0 +1,29 @@
+{
+  "title": "A tiny moon sprays water 6,000 miles into space",
+  "description": "Saturn's moon Enceladus is only 313 miles (504 km) across, yet the James Webb Space Telescope mapped a plume of water vapor from it more than 6,000 miles (9,600 km) long. That is about 19 times the moon's own width, and about three quarters of the width of Earth. The water escapes from a salty ocean under the ice at about 79 gallons (300 liters) a second. An Olympic pool of 2.5 million liters would take about 2 hours and 19 minutes to fill at that rate; that figure, the 19 moons and the comparison with Earth are our own arithmetic. The lengths of the plume, the moon and Earth are drawn to scale where the screen says so; the shape of the spray, the cutaway, the vapor ring and the Cassini flyby are illustrations.",
+  "hashtags": ["#enceladus", "#saturn", "#jameswebb", "#space", "#shorts"],
+  "tags": ["enceladus", "enceladus plume", "enceladus ocean", "saturn moon water", "james webb enceladus", "ocean worlds", "cassini enceladus", "moon that sprays water", "how big is enceladus", "enceladus water vapor", "saturn moons", "space facts"],
+  "voice": "af_heart",
+  "palette": { "bg": "#02080B", "ink": "#F1FBF8", "accent": "#5CF2D0", "muted": "#93AFAB" },
+  "sources": [
+    { "url": "https://www.nasa.gov/solar-system/webb-maps-surprisingly-large-plume-jetting-from-saturns-moon-enceladus", "supports": "NASA: plume more than 6,000 miles long, 79 gallons a second, an Olympic pool in a couple of hours, a 33-hour orbit that leaves a ring of water vapor" },
+    { "url": "https://esa.int/Science_Exploration/Space_Science/Webb/Webb_maps_surprisingly_large_plume_jetting_from_Saturn_s_moon_Enceladus", "supports": "ESA: more than 9,600 km, 300 liters a second, the ring of vapor" },
+    { "url": "https://www.nature.com/articles/s41550-023-02009-6", "supports": "the study in Nature Astronomy" },
+    { "url": "https://www.planetary.org/worlds/enceladus", "supports": "diameter 504 km (313 miles), hidden ocean" },
+    { "url": "https://www.jpl.nasa.gov/news/cassini-finds-global-ocean-in-saturns-moon-enceladus/", "supports": "a global ocean under the ice, vented near the south pole" },
+    { "url": "https://www.esa.int/Science_Exploration/Space_Science/Cassini_samples_the_icy_spray_of_Enceladus_water_plumes", "supports": "Cassini flew through the plume and found salty grains" },
+    { "url": "https://lasp.colorado.edu/2011/06/23/study-finds-strong-evidence-for-salt-water-ocean-on-saturn-moon/", "supports": "University of Colorado: evidence for a salt-water ocean" },
+    { "url": "https://esa.int/Science_Exploration/Space_Science/Herschel/Enceladus_rains_water_onto_Saturn", "supports": "the Herschel telescope found the ring of water vapor around Saturn in 2011" },
+    { "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturniansatfact.html", "supports": "size and orbit of Enceladus" },
+    { "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html", "supports": "diameter of Earth" }
+  ],
+  "scenes": [
+    { "narration": "A moon 300 miles wide is spraying water 6,000 miles into space.", "sfx": [{ "word": "6,000", "sound": "a soft whoosh" }] },
+    { "narration": "Line up 19 copies of that moon, and the spray still reaches past them." },
+    { "narration": "Set it against Earth, and it would stretch three quarters of the way across.", "sfx": [{ "word": "three", "sound": "a deep cinematic impact" }] },
+    { "narration": "This is Enceladus, a moon of Saturn. A salty ocean hides under its ice, and leaks out through cracks near the south pole." },
+    { "narration": "About 79 gallons escape every second. That would fill an Olympic pool in a couple of hours.", "sfx": [{ "word": "fill", "sound": "a water splash" }] },
+    { "narration": "It laps Saturn every 33 hours, so the water trails behind it, and builds a giant ring of vapor." },
+    { "narration": "The Cassini spacecraft flew right through the spray. Nobody had to dig for that ocean. It came out to meet us. Subscribe, and meet more small worlds that do enormous things.", "sfx": [{ "word": "through", "sound": "a soft whoosh" }] }
+  ]
+}
