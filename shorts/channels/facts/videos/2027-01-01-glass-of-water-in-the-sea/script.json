@@ -1,0 +1,27 @@
+{
+  "title": "One glass of water could reach the whole ocean",
+  "description": "Mix one glass of water evenly into all the oceans, and every glassful you scoop out should hold about 1,500 of its molecules. This is a thought experiment that Erwin Schrödinger credited to Lord Kelvin, whose own figure was about a hundred.\n\nOur sum: a 250 milliliter glass holds about 8.4 trillion trillion molecules. The oceans, at 1.335 billion cubic kilometers, would fill about 5.3 billion trillion such glasses. Divide one by the other and you get about 1,565. A bigger or smaller glass changes the answer. Real seas do not mix this evenly.",
+  "hashtags": ["#molecules", "#ocean", "#physics", "#water"],
+  "tags": ["molecules in a glass of water", "lord kelvin", "how small is a molecule", "avogadro number", "schrodinger what is life", "how much water is in the ocean", "thought experiment", "physics facts", "ocean facts", "big numbers"],
+  "voice": "am_michael",
+  "palette": { "bg": "#1238B4", "ink": "#FFF6E5", "accent": "#FF9CCB", "muted": "#6D8DF0" },
+  "sources": [
+    { "url": "https://dlab.clemson.edu/Papers/11._Erwin_Schrodinger_-_What_is_Life__1944_.pdf", "supports": "the thought experiment, credited to Lord Kelvin, with his figure of about a hundred" },
+    { "url": "https://oceanservice.noaa.gov/facts/oceanwater.html", "supports": "ocean volume, 1.335 billion cubic km" },
+    { "url": "https://www.whoi.edu/press-room/news-release/whoi-study-calculates-volume-and-depth-of-the-worlds-oceans/", "supports": "ocean volume, 1.332 billion cubic km in a separate study" },
+    { "url": "https://www.nist.gov/si-redefinition/meet-constants", "supports": "Avogadro constant, used to count the molecules" },
+    { "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7732185", "supports": "molar mass of water" },
+    { "url": "https://agilescientific.com/blog/2011/3/14/smaller-than-they-look.html", "supports": "the same sum, about 1,600 per 250 ml glass" },
+    { "url": "https://www.jpl.nasa.gov/news/planck-mission-brings-universe-into-sharp-focus/", "supports": "age of the universe, 13.8 billion years" },
+    { "url": "https://www.esa.int/Science_Exploration/Space_Science/Planck/Science_objectives", "supports": "age of the universe, 13.8 billion years" }
+  ],
+  "scenes": [
+    { "narration": "Mix one glass of water into the oceans, and every glassful will hold some of it.", "sfx": [{ "word": "oceans,", "sound": "a water splash" }] },
+    { "narration": "Lord Kelvin imagined it. Mark every molecule in the glass, pour it in the sea, and stir it evenly." },
+    { "narration": "Dip your glass in the Atlantic, or the Pacific. You scoop up about 1,500 of them.", "sfx": [{ "word": "1,500", "sound": "a bubble pop" }] },
+    { "narration": "The oceans would fill about 5 billion trillion glasses. But one glass holds 8 trillion trillion molecules.", "sfx": [{ "word": "8", "sound": "a soft whoosh" }] },
+    { "narration": "At a million a second, counting them takes about 265 billion years. The universe is not yet 14 billion." },
+    { "narration": "No real sea mixes that well. But it shows how small a molecule is." },
+    { "narration": "Pour a glass. You are holding a crowd nobody could count. Subscribe, and see what else sounds impossible and adds up.", "sfx": [{ "word": "Subscribe,", "sound": "one clear ringing note" }] }
+  ]
+}
