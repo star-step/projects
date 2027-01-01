@@ -1,0 +1,26 @@
+{
+  "title": "Why some darts players feel a breeze indoors",
+  "description": "The World Darts Championship outgrew its old hall at Alexandra Palace in London and moved into a much bigger one in the same building. Then several players said they could feel a draft on stage. Others felt nothing, and the organizers say feedback has been overwhelmingly positive and that every available precaution is taken. Hall sizes are drawn to scale from the venue's own figures. Drawings of moving air and of tilted darts are illustrations.",
+  "hashtags": ["#darts", "#worlddartschampionship", "#allypally", "#shorts"],
+  "tags": ["world darts championship", "ally pally draught", "darts draught", "alexandra palace great hall", "pdc darts", "darts 2027", "why darts players complain", "treble 20 size", "darts explained", "west hall great hall", "shorts"],
+  "voice": "af_bella",
+  "palette": { "bg": "#FFB8D2", "ink": "#06352B", "accent": "#B00F3A", "muted": "#E58BAE" },
+  "sources": [
+    { "url": "https://www.espn.com/darts/story/_/id/50816366/world-darts-championship-draught-luke-humphries", "supports": "players' complaints of a draft, the organizers' statement, a player who felt none" },
+    { "url": "https://ca.sports.yahoo.com/news/why-players-complaining-ally-pally-140417722.html", "supports": "BBC Sport: why a larger hall makes air harder to keep still" },
+    { "url": "https://dartsnews.com/pdc/the-conditions-are-not-up-to-standard-william-oconnor-hits-out-at-pdc-over-world-darts-championship-draught-undermining-a-years-preparation", "supports": "darts landing sideways, the curtain reported by SPORT1" },
+    { "url": "https://www.newsminimalist.com/articles/pdc-installs-curtain-at-darts-world-championship-after-players-complain-of-wind-in-new-alexandra-palace-hall-da41e1fb", "supports": "the curtain" },
+    { "url": "https://accessaa.co.uk/world-darts-championship-to-stay-at-alexandra-palace-until-at-least-2031/", "supports": "demand for tickets, the move, about 3,000 fans a session before and over 5,000 now" },
+    { "url": "https://www.alexandrapalace.com/venue-hire/spaces/", "supports": "floor area, length, width and height of both halls" },
+    { "url": "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts", "supports": "the 8 millimeter triple ring and the board's dimensions" }
+  ],
+  "scenes": [
+    { "narration": "Some of the world's best darts players say there's a breeze. Indoors.", "sfx": [{ "word": "breeze.", "sound": "a soft whoosh" }] },
+    { "narration": "Their World Championship used to fill a London hall of about 3,000 people. Far more wanted in." },
+    { "narration": "So this winter, it moved to a bigger hall in the same building. 5,000 fans a session, and over twice the floor." },
+    { "narration": "At its peak, it is also over twice as tall. And in a bigger space, air is harder to keep still." },
+    { "narration": "The target is tiny. The triple 20 is a strip just 8 millimeters deep. One player said his darts were landing sideways." },
+    { "narration": "Not everyone agrees. Some felt nothing, and organizers say most feedback is good. They reportedly hung a curtain anyway.", "sfx": [{ "word": "curtain", "sound": "a soft whoosh" }] },
+    { "narration": "Darts asked for a bigger room. It came with its own weather. Subscribe, and see what else changes when a small thing goes huge." }
+  ]
+}
