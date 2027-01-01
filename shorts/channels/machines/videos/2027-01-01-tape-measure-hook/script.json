@@ -1,0 +1,26 @@
+{
+  "title": "Your tape measure's hook is loose on purpose",
+  "description": "The metal hook on the end of a tape measure wobbles because it is made to slide, by the thickness of its own metal. Hooked over an edge, it slides out and the measurement starts at its inside face. Pushed against a surface, it slides in and the measurement starts at its outside face. The drawings are simplified: the hook is drawn thicker than in reality, the blade is drawn flat, and the number and position of rivets vary between tapes. A bent hook or badly worn holes can still make a tape read wrong.",
+  "hashtags": ["#tapemeasure", "#tools", "#howitworks", "#shorts"],
+  "tags": ["why is tape measure hook loose", "tape measure hook", "tape measure true zero", "how a tape measure works", "tape measure secrets", "loose tape measure end", "measuring tape", "woodworking tools", "everyday engineering", "how it works", "inside measurement", "outside measurement"],
+  "voice": "bm_george",
+  "palette": { "bg": "#E4F1EC", "ink": "#14282C", "accent": "#B93A0B", "muted": "#56706F" },
+  "sources": [
+    { "url": "https://patents.justia.com/patent/7627958", "supports": "patent: the hook slides along the blade by a limited travel equal to its thickness, which gives a true zero both when pushed against a surface and when hooked on an edge" },
+    { "url": "https://patents.google.com/patent/US8438745", "supports": "patent: rivets pass through elongated holes and hold the hook loosely, so it can travel by about its thickness and both push and pull measurements are precise" },
+    { "url": "https://patents.google.com/patent/US5699623", "supports": "patent: the riveted hook floats along the tape by at most its own thickness, so interior and exterior measurements are accurate" },
+    { "url": "https://patents.google.com/patent/US7900370", "supports": "patent: each rivet hole is elongated by the thickness of the bent end of the tab" },
+    { "url": "https://www.artofmanliness.com/skills/craftsmanship/tape-measure-guide/", "supports": "the hook's range of movement is the same as its thickness; it pulls out for outside measurements; the marks on the tape start short by that thickness" },
+    { "url": "https://www.protoolreviews.com/why-does-a-tape-measure-hook-move-ask-ptr/", "supports": "the hook moves on purpose, so that either side of it gives an accurate measurement; a bent hook makes a tape inaccurate" },
+    { "url": "https://archive.seattletimes.com/archive/20050109/homehay09/loose-tape-measure-rivets-improve-accuracy", "supports": "the loose rivets on the hook improve accuracy" }
+  ],
+  "scenes": [
+    { "narration": "The wobbly hook on your tape measure is loose on purpose. Fix it, and some measurements would be wrong.", "sfx": [{ "word": "loose", "sound": "a switch click" }] },
+    { "narration": "Look at the rivets. They are fixed to the tape, but pass through stretched holes. So the hook can slide." },
+    { "narration": "It is made to slide by one particular distance: the thickness of its own metal." },
+    { "narration": "Hook it over a board, and pull. The hook slides out, and the tape counts from its inside face.", "sfx": [{ "word": "out,", "sound": "a switch click" }] },
+    { "narration": "Now push it against a wall. The hook slides in, and the tape counts from its outside face.", "sfx": [{ "word": "in,", "sound": "a switch click" }] },
+    { "narration": "Those two faces are one thickness apart. The slide cancels that out, so zero is right both ways." },
+    { "narration": "It looks like a fault. It is a correction. Subscribe, and see which other flaws are there for a reason.", "sfx": [{ "word": "Subscribe,", "sound": "a soft whoosh" }] }
+  ]
+}
