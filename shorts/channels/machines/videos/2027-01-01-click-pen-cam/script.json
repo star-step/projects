@@ -1,0 +1,26 @@
+{
+  "title": "Each click turns a hidden part in your pen",
+  "description": "A click pen has to remember whether its tip is in or out. In the common design, a small cam does it by turning 45 degrees with every click, which moves its fins from a slot in the barrel to a notch and then on to the next slot. The drawings are simplified and not to scale, and they show a cam with four ribs and four slots. Some click pens use other mechanisms, or a cam that turns by a different step.",
+  "hashtags": ["#pens", "#howitworks", "#engineering", "#shorts"],
+  "tags": ["how a click pen works", "retractable pen mechanism", "ballpoint pen inside", "pen click mechanism", "rotating cam", "cam mechanism", "how pens work", "everyday engineering", "how it works", "pen spring", "inside a pen"],
+  "voice": "bm_george",
+  "palette": { "bg": "#FBE9EE", "ink": "#2B1622", "accent": "#1F4FD8", "muted": "#7D6270" },
+  "sources": [
+    { "url": "https://www.educational-animation.org/en/how-does-a-retractable-pen-work/", "supports": "the cam turns 45 degrees a click, partly on the press and partly on release; four ribs, four slots, a notch in each rib; slot, notch, slot, notch" },
+    { "url": "https://eureka.patsnap.com/patent/JP2025072924A", "supports": "patent application: the rotor turns 45 degrees with each knock and switches the pen between writing and retracted" },
+    { "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6340261", "supports": "patent: a click bar drives a rotator that turns in steps against sloped cam faces in the barrel; pushing again and again switches the tip between out and in" },
+    { "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5918993", "supports": "patent: on release the rotor moves back while turning along a slanted surface in the barrel" },
+    { "url": "https://patents.google.com/patent/US3205863A/en", "supports": "Parker Pen's patent: each full press of the button moves the point between writing and hidden positions" },
+    { "url": "https://makezine.com/article/craft/retractable-pen-work/", "supports": "the three parts: cam body, plunger and stop members, worked by springs" },
+    { "url": "https://www.lionpaper-istyle.com/post/retractable-pen-click-mechanism-engineering-guide", "supports": "the cam is pushed past the barrel ribs, where angled ramps turn it, typically by 45 or 60 degrees" }
+  ],
+  "scenes": [
+    { "narration": "Every time you click a typical pen, a part hidden inside it takes an eighth of a turn.", "sfx": [{ "word": "click", "sound": "a switch click" }] },
+    { "narration": "That part is a cam. Above it sits the button. Below it, the ink, and a spring pushing back up." },
+    { "narration": "Around it, the barrel has ribs and slots. While the cam's fins sit up in the slots, the tip stays hidden." },
+    { "narration": "Press, and the cam drops until its fins clear the ribs. Now slanted teeth nudge it round.", "sfx": [{ "word": "nudge", "sound": "a switch click" }] },
+    { "narration": "Let go, and the spring slides the fins up a slope, into a notch. So the tip stays out.", "sfx": [{ "word": "notch.", "sound": "a switch click" }] },
+    { "narration": "Click again, and the fins twist on to the next slot. Up they go, and the tip slips back in.", "sfx": [{ "word": "Up", "sound": "a switch click" }] },
+    { "narration": "Slot, notch, slot, notch. Eight clicks make a full circle. Subscribe, and find out what else your fingers set in motion." }
+  ]
+}
