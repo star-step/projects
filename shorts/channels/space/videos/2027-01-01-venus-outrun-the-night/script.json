@@ -1,0 +1,31 @@
+{
+  "title": "On Venus, a bicycle could outrun the night",
+  "description": "Venus turns so slowly that the line between day and night creeps along its equator at about 8.4 miles (13.6 km) an hour. That figure is our own arithmetic: a planet with a radius of 6,051.8 km and 116.75 Earth days from one sunrise to the next. On Earth the same line covers about 1,037 miles an hour. Daylight on Venus lasts half of 116.75 days, so a Sun that rose on January 1 would set on February 28. Venera 13 holds the record for a lander on Venus: it sent data from the surface for 127 minutes in 1982. Nobody could really make this ride in that heat, and thick clouds hide the Sun. The drawings leave the clouds out, and the bicycle, jet and lander are illustrations, not to scale with the planets.",
+  "hashtags": ["#venus", "#planets", "#solarsystem", "#space", "#shorts"],
+  "tags": ["venus", "venus day longer than year", "how long is a day on venus", "venus rotation speed", "outrun the sunset", "day and night on venus", "venus surface temperature", "venera 13", "speed of earth rotation", "slowest spinning planet", "planet facts", "space facts"],
+  "voice": "af_heart",
+  "palette": { "bg": "#080403", "ink": "#FFF5E6", "accent": "#FFB23E", "muted": "#C2AB93" },
+  "sources": [
+    { "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html", "supports": "NASA: radius 6,051.8 km, spin of 5,832.6 hours (243 days), backward" },
+    { "url": "https://www.nasa.gov/sites/default/files/files/Venus_Lithograph.pdf", "supports": "NASA: 116.75 Earth days between sunrises, surface temperature" },
+    { "url": "https://spaceplace.nasa.gov/all-about-venus/", "supports": "NASA: one spin takes 243 Earth days, one year 225, the Sun rises every 117 Earth days" },
+    { "url": "https://www.esa.int/Our_Activities/Space_Science/A_day_in_the_life_of_Venus_Express", "supports": "ESA: one spin takes 243 Earth days" },
+    { "url": "https://www.universetoday.com/articles/rotation-of-venus", "supports": "length of the day and year on Venus" },
+    { "url": "https://www.worldatlas.com/space/how-fast-is-the-earth-moving.html", "supports": "Earth's equator turns under the Sun at about 1,037 miles an hour" },
+    { "url": "https://en.wikipedia.org/wiki/Terminator_(solar)", "supports": "Earth's line between day and night moves at about 463 meters a second at the equator" },
+    { "url": "https://www.flightradar24.com/blog/aircraft-stories/need-for-speed-the-concorde-story/", "supports": "Concorde, a supersonic jet, flew faster than that" },
+    { "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4400672", "supports": "ordinary city cycling at about 10 miles (15.8 km) an hour" },
+    { "url": "https://wifi.nhm.ac.uk/discover/planet-venus.html", "supports": "Natural History Museum: an average of 462 C, hot enough to melt lead" },
+    { "url": "https://guinnessworldrecords.com/world-records/78367-longest-time-survived-on-venus-by-a-spacecraft", "supports": "the record for a lander on Venus: 127 minutes, Venera 13" },
+    { "url": "https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/v13_yg06847.html", "supports": "NASA: the Venera 13 lander" }
+  ],
+  "scenes": [
+    { "narration": "On Venus, you could outrun the night on a bicycle.", "sfx": [{ "word": "bicycle.", "sound": "a bicycle bell" }] },
+    { "narration": "On Earth, night sweeps along the equator at over 1,000 miles an hour. To keep ahead, you need a supersonic jet.", "sfx": [{ "word": "sweeps", "sound": "a soft whoosh" }] },
+    { "narration": "On Venus, it creeps at about 8. Ride at 10, and the dark never catches you." },
+    { "narration": "Venus barely turns. One spin takes 243 Earth days. It gets around the Sun faster than that, in 225." },
+    { "narration": "So daylight drags on. A Sun that rose on New Year's Day would set at the end of February." },
+    { "narration": "The catch? The ground is hot enough to melt lead, and no lander has lasted much past two hours.", "sfx": [{ "word": "lead,", "sound": "a deep cinematic impact" }] },
+    { "narration": "Night on Venus is easy to outrun. It is everything else that gets you. Subscribe, and find a new way to measure the worlds next door.", "sfx": [{ "word": "Subscribe,", "sound": "a soft whoosh" }] }
+  ]
+}
