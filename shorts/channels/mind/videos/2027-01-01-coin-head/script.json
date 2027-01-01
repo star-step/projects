@@ -1,0 +1,26 @@
+{
+  "title": "The Queen's head most people remember backwards",
+  "description": "Queen Elizabeth II faced right on British coins. When a psychologist asked people to draw those coins in 1990, only a minority of the heads faced the correct way, and later studies found recall worse than a coin flip.\n\nThe 71 percent figure comes from a 1993 study of 125 people and Canadian coins, which showed the same Queen facing right. Not every test agrees: a smaller experiment in 1992, in which Canadians drew their coin, did not find the error. Left-handers did better than right-handers in the 1993 study, and a 1997 study also found a difference between the two. Researchers still debate the cause.\n\nDrawings are illustrations, not copies of real coins or stamps.",
+  "hashtags": ["#coinheadillusion", "#memory", "#psychology", "#coins", "#shorts"],
+  "tags": ["coin head illusion", "queen's head on coins", "which way does the queen face on coins", "false memory", "memory illusion", "everyday memory", "psychology experiment", "british coins", "king charles coin faces left", "left handed memory", "psychology facts"],
+  "voice": "af_sarah",
+  "palette": { "bg": "#12352F", "ink": "#FFF6E0", "accent": "#FFC83D", "muted": "#86AC9E" },
+  "sources": [
+    { "url": "https://pubmed.ncbi.nlm.nih.gov/2319959/", "supports": "Jones 1990: the Queen faces right on British coins, people who drew the coins systematically made her face left" },
+    { "url": "https://oro.open.ac.uk/49806", "supports": "Richardson 1992: repeated the finding with drawings, left-facing heads more often than chance" },
+    { "url": "https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/j.2044-8295.1997.tb02660.x", "supports": "Jones and Martin 1997: recall significantly worse than chance for right-handers, not for left-handers" },
+    { "url": "https://bpspsychub.onlinelibrary.wiley.com/doi/abs/10.1111/j.2044-8295.1993.tb02487.x", "supports": "McKelvie and Aikins 1993: Canadian coins, 71 percent of 125 people wrong, 59 percent of left-handers correct, 62 percent of right-handers wrong" },
+    { "url": "https://pubmed.ncbi.nlm.nih.gov/1565018/", "supports": "Jones and Martin 1992: the error is not a drawing habit; Canadians drawing their coin did not show it" },
+    { "url": "https://pubmed.ncbi.nlm.nih.gov/8556537/", "supports": "Martin and Jones 1995: Danish coin recalled worse than chance although Danish stamps show the queen full-face" },
+    { "url": "https://en.wikipedia.org/wiki/Machin_series", "supports": "the Queen's portrait on standard British stamps, facing left" },
+    { "url": "https://www.royalmint.com/stories/collect/his-majesty-the-kings-official-coinage-portrait/", "supports": "King Charles III faces left on coins, the opposite way to Queen Elizabeth II" }
+  ],
+  "scenes": [
+    { "narration": "Most people remember the Queen facing the wrong way on British coins. A coin flip would do better.", "sfx": [{ "word": "flip", "sound": "a coin" }] },
+    { "narration": "She faced to the right. But in 1990, a psychologist asked people to draw the coins, and most of the heads faced left." },
+    { "narration": "A study in Canada asked 125 people about their coins, with the same Queen. 71 percent said left.", "sfx": [{ "word": "71", "sound": "a soft whoosh" }] },
+    { "narration": "Maybe they were picturing stamps, where she faces left. But Denmark's stamps showed its queen from the front, and people got that coin wrong too." },
+    { "narration": "Oddly, left-handed people did better. In the Canadian study, 59 percent were correct. Most right-handers were not." },
+    { "narration": "Now King Charles is on the new coins, and he faces left. The wrong answer finally came true. Subscribe, and see what else your memory has quietly turned around.", "sfx": [{ "word": "true.", "sound": "a pop" }] }
+  ]
+}
