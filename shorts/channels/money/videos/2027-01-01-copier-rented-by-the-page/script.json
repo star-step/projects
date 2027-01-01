@@ -1,0 +1,24 @@
+{
+  "title": "IBM turned down the copier that built Xerox",
+  "description": "In 1958, consultants told IBM that a new office copier, the 914, had no future in the office. IBM passed. So a small company called Haloid, soon renamed Xerox, rented the machine out instead: 95 dollars a month with 2,000 copies included, then a few cents for each extra copy. Offices made far more copies than anyone expected, and company sales rose from 33 million dollars in 1959 to over half a billion in 1966. Accounts put the extra copies at four or five cents each; the monthly bill of 415 dollars in the video is our own sum, using 10,000 copies at four cents.",
+  "hashtags": ["#xerox", "#pricing", "#businesshistory", "#shorts"],
+  "tags": ["xerox 914", "xerox history", "ibm turned down xerox", "haloid", "first office copier", "photocopier history", "pricing strategy", "business model", "pay per use", "business history", "company stories", "rent instead of sell"],
+  "voice": "am_fenrir",
+  "palette": { "bg": "#12303F", "ink": "#F6F3EA", "accent": "#FF9A62", "muted": "#8FB0BD" },
+  "sources": [
+    { "url": "https://www.hbs.edu/ris/Publication%20Files/01-002_07351ae8-58be-44e5-a6d8-205cbf5b4424.pdf", "supports": "Arthur D. Little study of 1958: no future, far too costly; IBM declined; lease at $95 a month, 2,000 copies included, 4 cents after" },
+    { "url": "https://www.smithsonianmag.com/history/duplication-nation-3D-printing-rise-180954332/", "supports": "2,000 copies a month expected, users easily made 10,000; lease at $95 a month, 5 cents for extra copies" },
+    { "url": "https://www.gatesnotes.com/media/features/books/Bill_Gates_John_Brooks_Business_Adventures_Xerox_Free_Chapter_eReader.pdf", "supports": "John Brooks: sales of $33 million in 1959, $66 million in 1961, $176 million in 1963, over half a billion in 1966; the 914 was about 62 percent of 1965 revenue; 4 cents a copy" },
+    { "url": "https://money.cnn.com/2010/01/21/technology/xerox_copiers.fortune/index.htm", "supports": "the consultants' study and IBM's decision" },
+    { "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/xerox-corporation-2", "supports": "Haloid renamed Xerox; sales growth through the 914" }
+  ],
+  "scenes": [
+    { "narration": "Experts said this copier had no future. It helped make its company 15 times bigger.", "sfx": [{ "word": "15", "sound": "a deep cinematic impact" }] },
+    { "narration": "In 1958, IBM could have sold it, for a small firm called Haloid. Consultants told IBM it was far too costly. So IBM passed.", "sfx": [{ "word": "passed.", "sound": "a soft thud" }] },
+    { "narration": "So Haloid rented it out. 95 dollars a month, with 2,000 copies included." },
+    { "narration": "After that, every extra copy cost a few cents.", "sfx": [{ "word": "extra", "sound": "a pop" }] },
+    { "narration": "But offices easily made 10,000 a month. That turns a 95 dollar rent into more than 400." },
+    { "narration": "Haloid became Xerox. In seven years, sales went from 33 million dollars to over 500 million.", "sfx": [{ "word": "500", "sound": "a cash register" }] },
+    { "narration": "Nobody had to buy the machine. Just one more copy. Subscribe, because every ordinary bill has a clever story behind it.", "sfx": [{ "word": "Subscribe,", "sound": "a soft whoosh" }] }
+  ]
+}
