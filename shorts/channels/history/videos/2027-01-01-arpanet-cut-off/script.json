@@ -1,0 +1,127 @@
+{
+  "title": "Engineers cut off their own network as a warning",
+  "description": "The ARPANET, an ancestor of the internet, had to change its basic rules, from NCP to TCP/IP, by January 1, 1983. To show that the deadline was real, the people running the change blocked the old protocol for one day in the middle of 1982, and for two days that autumn. On January 1, 1983 it was turned off for good, although a few sites were late and some kept using NCP into that year. The Internet Protocol, the IP in TCP/IP, still carries internet traffic today.\n\nThe length of the two 1982 tests comes from Vint Cerf's own account. Who made the \"I survived\" badges is not known. Historians differ on whether this day was the birth of the internet, so the video does not say so. The drawings are illustrations.",
+  "hashtags": [
+    "#arpanet",
+    "#internethistory",
+    "#history",
+    "#onthisday",
+    "#shorts"
+  ],
+  "tags": [
+    "arpanet",
+    "arpanet 1983",
+    "tcp ip history",
+    "january 1 1983",
+    "internet history",
+    "ncp to tcp ip",
+    "flag day internet",
+    "what is an ip address",
+    "internet protocol",
+    "vint cerf",
+    "jon postel",
+    "on this day",
+    "history of computers",
+    "history shorts"
+  ],
+  "voice": "bf_emma",
+  "palette": {
+    "bg": "#F1E8D2",
+    "ink": "#1C1510",
+    "accent": "#A81C4F",
+    "muted": "#7A6A55"
+  },
+  "sources": [
+    {
+      "url": "https://www.packetizer.com/net/cerf_ih.html",
+      "supports": "Vint Cerf's account: the old protocol turned off for one day in the middle of 1982, not completely convincing, two days in the autumn, permanently on January 1, 1983"
+    },
+    {
+      "url": "https://elists.isoc.org/pipermail/internet-history/2009-April/000793.html",
+      "supports": "Cerf: the old protocol was turned off twice during 1982 to show it could be done"
+    },
+    {
+      "url": "https://livinginternet.com/i/ii_tcpip.htm",
+      "supports": "a full day without the old protocol in mid 1982, a few sites down for months after the deadline"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc801.html",
+      "supports": "the 1981 plan: complete switch by January 1, 1983; the old protocol was inadequate for joining networks"
+    },
+    {
+      "url": "https://www.theregister.com/2013/01/03/operational_internet_anniversary",
+      "supports": "400 hosts, the deadline, hosts still on the old protocol to be cut off"
+    },
+    {
+      "url": "https://www.modernghana.com/news/29583/internet-quietly-marks-20th-anniversary.html",
+      "supports": "the 400 or so computers on the ARPANET had to switch"
+    },
+    {
+      "url": "https://blog.google/inside-google/googlers/marking-birth-of-modern-day-internet/",
+      "supports": "Cerf on the deadline and the I survived pins"
+    },
+    {
+      "url": "https://elists.isoc.org/pipermail/internet-history/2009-November/000960.html",
+      "supports": "a red I survived button, and the uncertainty about who made it"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Network_Control_Protocol_(ARPANET)",
+      "supports": "tests late in 1982, some sites still using the old protocol into mid 1983"
+    },
+    {
+      "url": "https://www.cloudflare.com/learning/network-layer/internet-protocol/",
+      "supports": "the Internet Protocol addresses and routes data today; what an IP address is"
+    },
+    {
+      "url": "https://www.techtarget.com/whatis/definition/IP-address-Internet-Protocol-Address",
+      "supports": "IP address means Internet Protocol address"
+    }
+  ],
+  "scenes": [
+    {
+      "narration": "Engineers once cut people off their own network, on purpose. It was a warning.",
+      "sfx": [
+        {
+          "word": "cut",
+          "sound": "a light switch click"
+        }
+      ]
+    },
+    {
+      "narration": "It was the ARPANET, an ancestor of the internet. It had about 400 computers, and rules never built to join many networks."
+    },
+    {
+      "narration": "New rules were. Everyone had to switch by New Year's Day, 1983.",
+      "sfx": [
+        {
+          "word": "Year's",
+          "sound": "a paper tear"
+        }
+      ]
+    },
+    {
+      "narration": "So one day, in the middle of 1982, messages using the old rules were blocked.",
+      "sfx": [
+        {
+          "word": "blocked.",
+          "sound": "a deep stone thud"
+        }
+      ]
+    },
+    {
+      "narration": "It did not convince everyone. That autumn, they did it again, for two days."
+    },
+    {
+      "narration": "On January 1st, it was for good, apart from a few stragglers. Some wore a badge: I survived.",
+      "sfx": [
+        {
+          "word": "badge:",
+          "sound": "a small bell"
+        }
+      ]
+    },
+    {
+      "narration": "One of those new rules was the Internet Protocol: the IP in your IP address. It carried this video to you. Subscribe, and every day, find another old switch that is still on."
+    }
+  ]
+}
