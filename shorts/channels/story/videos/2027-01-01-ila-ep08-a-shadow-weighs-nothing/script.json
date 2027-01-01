@@ -1,0 +1,17 @@
+{
+  "title": "Ila and the Last Lamp, Ep 8: A Shadow Weighs Nothing",
+  "description": "Last time, at the bottom of the sea, Ila blew out her lamp to spare her own grown-up shadow, and learned that the sea took something in exchange when the lamp first saved her.\n\nEpisode 8: now she knows what it took. Three people need to go home, and the rope will hold only two. Ila finds a way to leave nobody behind, but it means letting go of the one thing that has kept the sea away. An original story told with shadow puppets, about loss, memory and holding on for someone you cannot remember.",
+  "hashtags": ["#shadowpuppets", "#animatedstory", "#fantasy", "#shorts"],
+  "tags": ["ila and the last lamp", "shadow puppet story", "animated story", "fantasy series", "story about memory", "story about loss", "mother and daughter story", "living shadow story", "under the sea story", "magic lamp story", "clockwork heron", "story with a twist", "episode 8", "original animation"],
+  "voice": "bf_emma",
+  "palette": { "bg": "#160D0A", "ink": "#FFF3DC", "accent": "#FFD23F", "muted": "#7A3618" },
+  "sources": [],
+  "scenes": [
+    { "narration": "Three people were lost under the sea. Their rope would hold only two.", "sfx": [{ "word": "rope", "sound": "a rope creak" }] },
+    { "narration": "Ila. Her mother. And Ila's own shadow, who had grown up without her. Years ago, a magic lamp won Ila back from the sea. So the sea took her mother instead." },
+    { "narration": "Leave me, said her shadow. I am only a shadow. Exactly, said Ila. Shadows weigh nothing.", "sfx": [{ "word": "weigh", "sound": "a soft whoosh" }] },
+    { "narration": "But climbing takes both hands, and Ila was still holding the lamp. One. Two. Three. She let it fall.", "sfx": [{ "word": "fall.", "sound": "a water splash" }] },
+    { "narration": "Up on the jetty, old Maren had forgotten them all. Whose rope is this? Someone you love, said Bosun, the clockwork heron, who cannot lie. So Maren pulled." },
+    { "narration": "Up they came. All three. Then the whole sea began to glow. Far below, somebody had lit the lamp. But who was left down there? Subscribe, and follow that light down with us, one episode at a time.", "sfx": [{ "word": "glow.", "sound": "a deep cinematic impact" }] }
+  ]
+}
