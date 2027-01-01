@@ -1,0 +1,109 @@
+{
+  "title": "This team never played in the NBA. Its owners got $300M",
+  "description": "In 1976 the NBA took in four teams from a rival league, the ABA. The Spirits of St. Louis were left out, and their owners agreed to fold the team for some cash plus one seventh of the national TV money of each of the four teams, for as long as the league existed. By 2014 that had brought them about 300 million dollars, according to ESPN and Forbes. A settlement that year reportedly added 500 million dollars up front and ended most of the payments. The TV contracts in the chart are averages per year: 74 million dollars over four years from 1978, and 7.4 billion over eight years from 2008.",
+  "hashtags": [
+    "#SpiritsOfStLouis",
+    "#NBAHistory",
+    "#BusinessStory",
+    "#Shorts"
+  ],
+  "tags": [
+    "spirits of st louis",
+    "silna brothers",
+    "aba nba merger",
+    "nba tv deal",
+    "best deal in sports history",
+    "aba basketball 1976",
+    "nba tv money",
+    "business history",
+    "contract in perpetuity",
+    "sports business",
+    "kentucky colonels"
+  ],
+  "voice": "am_fenrir",
+  "palette": {
+    "bg": "#F3C892",
+    "ink": "#1B1A2E",
+    "accent": "#A3123A",
+    "muted": "#7A5A36"
+  },
+  "sources": [
+    {
+      "url": "https://www.espn.com/nba/story/_/id/10258313/former-aba-owners-get-millions-nba",
+      "supports": "about 300 million dollars from the NBA and four of its teams over 37 years; conditional settlement of 2014"
+    },
+    {
+      "url": "https://www.forbes.com/sites/monteburke/2014/01/07/the-nba-finally-puts-an-end-to-the-greatest-sports-deal-of-all-time/",
+      "supports": "about 300 million dollars so far; one seventh of the TV revenue of the four teams; 500 million dollars"
+    },
+    {
+      "url": "https://www.si.com/nba/2014/01/07/nba-agreement-silna-brothers-spirits-of-st-louis-buyout-nba-tv-rights",
+      "supports": "2014 settlement, reported by the New York Times"
+    },
+    {
+      "url": "https://www.tblaw.com/wp-content/uploads/2017/03/final-wrapp-article-1.pdf",
+      "supports": "law journal account of the 1976 agreement: cash plus one seventh of each of the four teams' TV share"
+    },
+    {
+      "url": "https://www.courtlistener.com/opinion/5959319/spirits-of-st-louis-basketball-club-v-denver-nuggets-inc/",
+      "supports": "New York court decision on the 1976 agreement and its future TV revenues"
+    },
+    {
+      "url": "https://www.history.com/this-day-in-history/june-17/nba-merges-with-aba",
+      "supports": "1976 merger, four teams taken in, Kentucky's payment of about 3 million dollars"
+    },
+    {
+      "url": "http://www.insidehoops.com/nba-tv-contracts.shtml",
+      "supports": "TV contract from 1978: 74 million dollars over four years"
+    },
+    {
+      "url": "https://www.yahoo.com/now/hang-time-prime-time-business-212846212.html",
+      "supports": "the same four-year, 74 million dollar contract, from a book on the NBA's business history"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/NBA_on_television_in_the_2010s",
+      "supports": "TV contract from 2008: 7.4 billion dollars over eight years"
+    }
+  ],
+  "scenes": [
+    {
+      "narration": "This basketball team never played an NBA game. Its owners still made about 300 million dollars from the NBA.",
+      "sfx": [
+        {
+          "word": "300",
+          "sound": "a cash register"
+        }
+      ]
+    },
+    {
+      "narration": "In 1976, the NBA took four teams from a rival league. Kentucky and St. Louis were left out."
+    },
+    {
+      "narration": "Kentucky's owner took about 3 million dollars, once. The St. Louis owners took cash, and a share of television."
+    },
+    {
+      "narration": "One seventh of each of the four teams' TV money, for as long as the league existed.",
+      "sfx": [
+        {
+          "word": "seventh",
+          "sound": "a pop"
+        }
+      ]
+    },
+    {
+      "narration": "In 1978, the main TV deal paid under 20 million dollars a year. By 2008, over 900 million.",
+      "sfx": [
+        {
+          "word": "2008,",
+          "sound": "a soft whoosh"
+        }
+      ]
+    },
+    {
+      "narration": "The money came for 37 years. Then a settlement reportedly paid 500 million more, to end most of it."
+    },
+    {
+      "narration": "On the day you sign it, forever looks free. Subscribe, for a new number with a strange past every day."
+    }
+  ]
+}
