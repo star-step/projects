@@ -1,0 +1,133 @@
+{
+  "title": "Why US speedometers once had to stop at 85",
+  "description": "On January 2, 1974, during an oil shortage, a new US law pushed every state to a top speed limit of 55 miles an hour. It did not order drivers to slow down: it blocked new federal highway projects in any state with a higher limit. From September 1979, a federal standard also made speedometers in new cars stop at 85 and highlight the number 55. That standard was withdrawn in 1982, and Congress dropped the national speed limit in 1995.\n\nRoad deaths fell from 54,052 in 1973 to 45,196 in 1974. People also drove less that year, so the slower limit explains only part of the fall: a 1984 National Research Council study put it at 3,000 to 5,000 lives in 1974. The 1984 drinking age law also used highway money, but withheld a share of it. The drawings are illustrations.",
+  "hashtags": [
+    "#speedlimit",
+    "#carhistory",
+    "#onthisday",
+    "#history",
+    "#shorts"
+  ],
+  "tags": [
+    "85 mph speedometer",
+    "why speedometers stopped at 85",
+    "55 mph speed limit",
+    "national maximum speed law",
+    "double nickel",
+    "1974 oil crisis",
+    "january 2 1974",
+    "fastest speed limit in america",
+    "texas 85 mph highway",
+    "why is the drinking age 21",
+    "highway history",
+    "on this day",
+    "car history",
+    "history shorts"
+  ],
+  "voice": "bf_emma",
+  "palette": {
+    "bg": "#F1E8D2",
+    "ink": "#1C1510",
+    "accent": "#B03E00",
+    "muted": "#7A6A55"
+  },
+  "sources": [
+    {
+      "url": "https://archives.federalregister.gov/issue_slice/1980/6/16/40584-40599.pdf",
+      "supports": "primary: Standard 127, no speedometer numbers above 85 mph"
+    },
+    {
+      "url": "https://www.nhtsa.gov/interpretations/aiam3142",
+      "supports": "primary: the 85 mph cap, and its start on September 1, 1979"
+    },
+    {
+      "url": "https://www.nhtsa.gov/node/75646",
+      "supports": "primary: the number 55 had to be highlighted"
+    },
+    {
+      "url": "https://www.nhtsa.gov/interpretations/aiam3608",
+      "supports": "primary: Standard 127 was rescinded (47 FR 7250)"
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-87/pdf/STATUTE-87-Pg1046.pdf",
+      "supports": "primary: the 1974 law, no approval of federal-aid highway projects in states above 55 mph"
+    },
+    {
+      "url": "https://www.fhwa.dot.gov/byday/fhbd0102.htm",
+      "supports": "signed on January 2, 1974, because of the energy crisis"
+    },
+    {
+      "url": "https://www.gao.gov/assets/ced-77-27.pdf",
+      "supports": "all 50 states at 55 mph by March 3, 1974"
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-TD8-PURL-LPS98514/pdf/GOVPUB-TD8-PURL-LPS98514.pdf",
+      "supports": "54,052 road deaths in 1973 and 45,196 in 1974; 3,000 to 5,000 lives credited to the limit in 1974"
+    },
+    {
+      "url": "https://www.iihs.org/api/datastoredocument/bibliography/2188",
+      "supports": "driving also fell in 1974"
+    },
+    {
+      "url": "https://webarchive.library.unt.edu/web/20161031210037/http:/safety.fhwa.dot.gov/speedmgt/policy",
+      "supports": "Congress repealed the national limit in 1995"
+    },
+    {
+      "url": "https://www.texastribune.org/2012/10/25/trip-down-fastest-highway-america",
+      "supports": "Texas State Highway 130 signed at 85 mph"
+    },
+    {
+      "url": "https://www.carscoops.com/2026/04/texas-130-autonomous-trucking/",
+      "supports": "still the only US road with an 85 mph limit in 2026"
+    },
+    {
+      "url": "https://www.law.cornell.edu/supremecourt/text/483/203",
+      "supports": "the 1984 law tied highway money to a drinking age of 21"
+    },
+    {
+      "url": "https://niaaa.nih.gov/alcohols-effects-health/alcohol-policy",
+      "supports": "every state now has the age-21 standard"
+    }
+  ],
+  "scenes": [
+    {
+      "narration": "New American speedometers once had to stop at 85. The cars did not.",
+      "sfx": [
+        {
+          "word": "85.",
+          "sound": "a deep cinematic impact"
+        }
+      ]
+    },
+    {
+      "narration": "On January 2nd, 1974, short of oil, the US moved to slow everyone down to 55."
+    },
+    {
+      "narration": "It warned states, not drivers: go above 55, get no new highway money."
+    },
+    {
+      "narration": "By early March, every state obeyed. In 1979, new speedometers had to highlight 55 and stop at 85.",
+      "sfx": [
+        {
+          "word": "highlight",
+          "sound": "a soft whoosh"
+        }
+      ]
+    },
+    {
+      "narration": "In 1974, road deaths fell 16 percent. People drove less, but one study credits the limit with thousands of lives."
+    },
+    {
+      "narration": "That limit ended in 1995. Now one Texas highway allows 85, right where the dials stopped."
+    },
+    {
+      "narration": "The money trick returned in 1984, for alcohol. It is why the US drinking age is 21. Subscribe, and see who wrote the rules you follow.",
+      "sfx": [
+        {
+          "word": "Subscribe,",
+          "sound": "a soft whoosh"
+        }
+      ]
+    }
+  ]
+}
