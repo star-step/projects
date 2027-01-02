@@ -1,0 +1,24 @@
+{
+  "title": "Why your smoke alarm may be radioactive",
+  "description": "Many smoke alarms, the ionization type, hold a very small amount of americium-241. Its alpha particles charge the air between two plates, so a weak current flows. Smoke neutralizes the charged particles, the current drops, and the alarm sounds. Foil and ceramic keep the alpha particles inside, and the US Environmental Protection Agency says there is no health threat as long as the detector is not damaged and is used as directed. Another common type, the photoelectric alarm, uses light instead. The drawings are simplified illustrations: the particles are drawn far larger and far fewer than in life.",
+  "hashtags": ["#smokealarm", "#americium", "#howitworks", "#shorts"],
+  "tags": ["how does a smoke alarm work", "smoke detector", "ionization smoke detector", "americium 241", "radioactive smoke detector", "inside a smoke alarm", "ionization chamber", "alpha particles", "how things work", "everyday engineering", "smoke alarm animation"],
+  "voice": "bm_george",
+  "palette": { "bg": "#E4F0F1", "ink": "#16303A", "accent": "#B03A06", "muted": "#5B7580" },
+  "sources": [
+    { "url": "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/smoke-detectors.html", "supports": "ionization chamber smoke detectors are the most common type and use radiation to ionize the air; most contain one microcurie or less of americium-241" },
+    { "url": "https://19january2025snapshot.epa.gov/radtown/americium-ionization-smoke-detectors", "supports": "two charged plates and a flow of ions; the alarm triggers when smoke breaks that flow; foil and ceramic stop the alpha particles from leaving the detector; no health threat if undamaged and used as directed" },
+    { "url": "https://wx1.ans.org/pi/np/smoke", "supports": "American Nuclear Society: alpha particles ionize the air, which lets a weak, steady current flow between the electrodes; smoke attaches to the ions, neutralizes them and lowers the current" },
+    { "url": "https://webarchive.library.unt.edu/eot2008/20090508081904/http:/epa.gov/radiation/sources/smoke_ion.html", "supports": "the chamber is two metal plates a small distance apart; ionized air molecules have lost an electron; smoke restores ions to a neutral state" },
+    { "url": "https://webharvest.gov/peth04/20041110162153/http:/www.epa.gov/radiation/radionuclides/americium.htm", "supports": "americium is a man-made radioactive metal" }
+  ],
+  "scenes": [
+    { "narration": "There may be radioactive metal inside your smoke alarm. That is how it notices smoke." },
+    { "narration": "Many alarms hold a speck of man-made americium, between two charged plates.", "sfx": [{ "word": "alarms", "sound": "a soft whoosh" }] },
+    { "narration": "It fires tiny particles into the air, and they knock electrons loose." },
+    { "narration": "Those charged bits drift to the plates. That makes a weak, steady current through the air." },
+    { "narration": "Then smoke drifts in. It sticks to the charged bits, and cancels their charge. The current drops, and the alarm goes off.", "sfx": [{ "word": "off.", "sound": "a short soft electronic beep" }] },
+    { "narration": "And the radiation? Foil and ceramic keep those particles inside. US officials see no health threat, unless the alarm is damaged or misused." },
+    { "narration": "So it never smells the fire. It feels a current fade. Subscribe, and see what else is quietly at work above your head." }
+  ]
+}
