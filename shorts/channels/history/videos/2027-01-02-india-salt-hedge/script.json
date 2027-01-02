@@ -1,0 +1,128 @@
+{
+  "title": "Britain split India with a hedge to stop salt",
+  "description": "In the 1870s, British officials in India kept up a customs barrier to stop cheaper salt from reaching places where it was taxed more. Parliament was told in August 1878 that it was mostly a hedge of thorny trees and bushes, with stone walls and ditches, and had 8,000 guards. The customs report of 1878 counted more than 1,100 miles of hedge, some of it dry thorns. The whole customs line was once over 2,000 miles long.\n\nIn 1878 the salt duty was brought close to one rate across India, and most of the line was given up in 1879. Part of it, in the northwest, was still policed for years. The salt tax itself lasted until the 1940s.\n\nDuties are in annas per maund, an old Indian weight; 16 annas made a rupee. The route on the map is simplified, and the drawings are illustrations.",
+  "hashtags": [
+    "#saltmarch",
+    "#indianhistory",
+    "#maps",
+    "#history",
+    "#shorts"
+  ],
+  "tags": [
+    "great hedge of india",
+    "inland customs line",
+    "british india salt tax",
+    "salt tax history",
+    "hedge across india",
+    "salt smuggling",
+    "gandhi salt march",
+    "dandi 1930",
+    "colonial india history",
+    "strange borders",
+    "unusual history",
+    "history of taxes",
+    "history shorts"
+  ],
+  "voice": "bf_emma",
+  "palette": {
+    "bg": "#F1E8D2",
+    "ink": "#1C1510",
+    "accent": "#2C5E22",
+    "muted": "#7A6A55"
+  },
+  "sources": [
+    {
+      "url": "https://api.parliament.uk/historic-hansard/commons/1878/aug/13/india-east-india-revenue-accounts-the",
+      "supports": "primary: a barrier mostly of thorny trees and bushes, at one time 2,400 miles, guarded by 8,000 men; one even salt duty planned"
+    },
+    {
+      "url": "https://api.parliament.uk/historic-hansard/commons/1874/aug/03/committee",
+      "supports": "primary: the line ran from the upper Indus to Burhanpur, and on to the Bay of Bengal"
+    },
+    {
+      "url": "https://hansard.parliament.uk/Commons/1878-01-25/debates/c4894d8f-e229-4ab8-902a-4b5f1a8559e7/India%E2%80%94TheSaltTax",
+      "supports": "primary: unequal salt duties, and ending the customs line by evening them out"
+    },
+    {
+      "url": "https://hansard.parliament.uk/Commons/1878-04-02/debates/013e9bd6-ad8a-46fb-a4e0-9b5e4b0a65fe/EastIndia(IncreaseOfTaxation)",
+      "supports": "primary: salt duty by province, in annas a maund, and the move to 2 rupees 8 annas (40 annas)"
+    },
+    {
+      "url": "https://api.parliament.uk/historic-hansard/commons/1878/dec/17/adjourned-debate-resumed",
+      "supports": "primary: duty in Northern India reduced to 2 rupees 8 annas"
+    },
+    {
+      "url": "https://www.atlasobscura.com/articles/colonial-india-british-hedge-salt-tax",
+      "supports": "the 1878 customs report: more than 1,100 miles of hedge"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inland_Customs_Line",
+      "supports": "route, abandoned in 1879"
+    },
+    {
+      "url": "https://www.dnaindia.com/analysis/column-why-british-built-the-great-hedge-of-india-2648602",
+      "supports": "route, and its end in 1879"
+    },
+    {
+      "url": "https://asiwalkintothesettingsun.substack.com/p/the-great-hedge-of-india-by-roy-moxham",
+      "supports": "quotes the customs commissioner: 10 to 14 feet high"
+    },
+    {
+      "url": "https://livehistoryindia.com/story/religious-places/the-great-hedge-of-india",
+      "supports": "a small embankment found in 1998 is all that was left"
+    },
+    {
+      "url": "https://southasia.ucla.edu/history-politics/gandhi/dandi-march",
+      "supports": "Gandhi broke the salt law at Dandi on April 6, 1930"
+    },
+    {
+      "url": "https://www.history.com/topics/asia/salt-march",
+      "supports": "Gandhi picked up natural salt on the shore"
+    },
+    {
+      "url": "https://uvm.edu/d10-files/documents/2024-06/Gas_Tax.pdf",
+      "supports": "review of research on drivers crossing state lines because of gas taxes"
+    }
+  ],
+  "scenes": [
+    {
+      "narration": "Britain once split India with a hedge, to stop salt.",
+      "sfx": [
+        {
+          "word": "hedge,",
+          "sound": "leaves rustling"
+        }
+      ]
+    },
+    {
+      "narration": "In the north, the tax on salt was far higher than in Bombay. So smugglers carried it across."
+    },
+    {
+      "narration": "By the 1870s, officials had a barrier more than a thousand miles long, mostly thorny trees and bushes."
+    },
+    {
+      "narration": "At its best, the hedge stood 10 to 14 feet tall. In 1878, Parliament heard that 8,000 men guarded the line."
+    },
+    {
+      "narration": "Then the tax was evened out. Lower in the north, higher in Bombay. In 1879, most of the line was abandoned.",
+      "sfx": [
+        {
+          "word": "abandoned.",
+          "sound": "a soft whoosh"
+        }
+      ]
+    },
+    {
+      "narration": "But the salt tax stayed. In 1930, Gandhi broke the law by picking up salt from a beach."
+    },
+    {
+      "narration": "Today, hardly a trace of the hedge is left. But if you have ever crossed a border for cheaper gas, you know why it was there. Subscribe, and meet the strange ideas that once ran whole countries.",
+      "sfx": [
+        {
+          "word": "Subscribe,",
+          "sound": "a soft whoosh"
+        }
+      ]
+    }
+  ]
+}
