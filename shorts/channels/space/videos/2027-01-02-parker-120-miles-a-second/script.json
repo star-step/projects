@@ -1,0 +1,33 @@
+{
+  "title": "This spacecraft covers 120 miles every second",
+  "description": "NASA's Parker Solar Probe reaches about 430,000 miles an hour (692,000 km an hour) at its closest to the Sun, a speed first hit on December 24, 2024. That is about 119 miles (192 km) a second, measured relative to the Sun, and roughly the distance from Philadelphia to Washington. The speed comes from falling toward the Sun. Seven passes of Venus took orbital energy away from the probe, so that it could fall closer, down to 3.8 million miles (6.2 million km) above the surface. The trip to the nearest star is our own sum: 4.25 light-years at a constant 430,000 miles an hour takes about 6,600 years. The probe is not heading there, and only holds its top speed near the Sun. The orbit, the football field and the shield are drawn to scale where the screen says so; everything else is an illustration.",
+  "hashtags": ["#parkersolarprobe", "#sun", "#nasa", "#space", "#shorts"],
+  "tags": ["parker solar probe", "fastest spacecraft ever", "fastest human made object", "430000 mph", "parker solar probe speed", "parker solar probe heat shield", "closest to the sun", "venus gravity assist", "how fast is parker solar probe", "nasa sun mission", "nearest star travel time", "space facts"],
+  "voice": "af_heart",
+  "palette": { "bg": "#070404", "ink": "#FFF6EA", "accent": "#FF9A2E", "muted": "#B3A59B" },
+  "sources": [
+    { "url": "https://science.nasa.gov/science-research/heliophysics/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun/", "supports": "NASA: 430,000 miles an hour, faster than any human-made object; 3.8 million miles above the surface; four yards from the end zone if the Sun and Earth were a football field apart" },
+    { "url": "https://www.guinnessworldrecords.com/world-records/66135-fastest-spacecraft-speed", "supports": "fastest spacecraft: 192.22 km a second (430,000 miles an hour) on 24 December 2024" },
+    { "url": "https://www.airmilescalculator.com/distance/phl-to-dca/", "supports": "Philadelphia to Washington distance" },
+    { "url": "https://www.thesuntoday.org/missions/parker-solar-probe/", "supports": "Philadelphia to Washington in about one second" },
+    { "url": "https://scienceblog.com/t-parker-seven-venus-flybys-speed-record/", "supports": "the speed comes from falling into the Sun's gravity; the onboard thrusters only steer" },
+    { "url": "https://blogs.nasa.gov/parkersolarprobe/2023/08/23/venus-flyby-sends-parker-solar-probe-toward-record-setting-flights-around-the-sun", "supports": "NASA: Venus passes reduce the probe's orbital speed and energy so that it goes closer to the Sun" },
+    { "url": "https://jhuapl.edu/news/news-releases/241108-venus-gravity-assist-7", "supports": "the seventh and final Venus pass, November 6, 2024" },
+    { "url": "https://discovermagazine.com/the-sciences/solar-probe-survives-record-breaking-closest-ever-encounter-with-sun", "supports": "the Sun's four-yard line" },
+    { "url": "https://www.nasa.gov/missions/parker-solar-probe/traveling-to-the-sun-why-wont-parker-solar-probe-melt/", "supports": "NASA: shield 8 feet wide and 4.5 inches thick, designed for about 2,500 degrees Fahrenheit, instruments at about 85 degrees" },
+    { "url": "https://aerospaceamerica.aiaa.org/features/taking-on-the-sun/", "supports": "shield 2.43 m wide and 11.4 cm thick" },
+    { "url": "https://www.nasa.gov/wp-content/uploads/2018/02/parkersolarprobe_presskit_august2018_final.pdf", "supports": "dimensions of the spacecraft" },
+    { "url": "https://en.wikipedia.org/wiki/Parker_Solar_Probe", "supports": "88-day orbit, farthest point 0.73 of the Earth-Sun distance" },
+    { "url": "https://imagine.gsfc.nasa.gov/features/cosmic/nearest_star_info.html", "supports": "nearest star 4.25 light-years away" },
+    { "url": "https://spacedaily.com/t-closest-star-four-light-years-fastest-spacecraft-civilization/", "supports": "about 6,600 years to the nearest star at Parker's top speed" }
+  ],
+  "scenes": [
+    { "narration": "The fastest spacecraft ever built covers about 120 miles every second.", "sfx": [{ "word": "120", "sound": "a soft whoosh" }] },
+    { "narration": "At that speed, Philadelphia to Washington takes one second. It is NASA's Parker Solar Probe." },
+    { "narration": "Its thrusters did not do that. The Sun did. The probe falls toward it, faster and faster, then swings out.", "sfx": [{ "word": "swings", "sound": "a soft whoosh" }] },
+    { "narration": "But falling that close is hard. Seven times, it used Venus as a brake, to drop nearer." },
+    { "narration": "Put the Sun and Earth at opposite ends of a football field. The probe gets within four yards of the Sun.", "sfx": [{ "word": "four", "sound": "a deep cinematic impact" }] },
+    { "narration": "Its shield is four and a half inches thick, built to take 2,500 degrees. Behind it, most instruments stay near room temperature." },
+    { "narration": "Even at top speed, the nearest star is over 6,000 years away. Subscribe, and bring one more impossible distance down to Earth every day.", "sfx": [{ "word": "6,000", "sound": "a deep cinematic impact" }] }
+  ]
+}
