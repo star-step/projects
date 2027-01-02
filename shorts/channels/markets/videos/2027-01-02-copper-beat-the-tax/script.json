@@ -1,0 +1,31 @@
+{
+  "title": "America stockpiled a year of copper before taxing it",
+  "description": "On December 30th, 2026, the US president signed a proclamation putting a 15 percent tariff on imported refined copper from January 1st, 2027, rising to 30 percent on January 1st, 2028. Traders had been shipping metal in ahead of it since an official probe opened in February 2025.\n\nThe stockpile, about 1.7 million tonnes or roughly a year of US use, is an estimate by the consultancy CRU, not an official count. Imports are US Geological Survey figures: 903,000 tonnes in 2024 and an estimated 1.7 million in 2025.\n\nThe price gap with London moved through December 31st: reports put it at 7.1, 8.3 and about 9 percent at different moments. The stockpile is the main reason given for it staying under 15 percent; hopes of exemptions are another. The jumps in London and India are highs or readings during that day, not closing prices.\n\nFor information only. Not investment advice.",
+  "hashtags": ["#copper", "#tariffs", "#supplychain", "#commodities", "#shorts"],
+  "tags": ["copper tariff", "refined copper tariff 2027", "copper price explained", "us copper stockpile", "comex lme copper premium", "section 232 copper", "copper imports usa", "mcx copper", "why copper prices jumped", "how tariffs affect prices", "copper supply chain"],
+  "voice": "bm_daniel",
+  "palette": { "bg": "#7E3315", "ink": "#FFF3E2", "accent": "#8DF0D4", "muted": "#D09A7C" },
+  "sources": [
+    { "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/", "supports": "primary: 15 percent from January 1st 2027, 30 percent from January 1st 2028 (read through search)" },
+    { "url": "https://www.koreatimes.co.kr/world/20270101/trump-hits-refined-copper-imports-with-15-tariff", "supports": "Reuters: the tariff; CRU estimate of 1.7 million tonnes, one year of consumption; CRU expects metal to keep flowing to the US in 2027 and supply to stay tight elsewhere; London up as much as 9 percent" },
+    { "url": "https://www.federalregister.gov/documents/2025/02/28/2025-03439/addressing-the-threat-to-national-security-from-imports-of-copper", "supports": "primary: copper probe ordered on February 25th 2025" },
+    { "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf", "supports": "primary, US Geological Survey: imports of 903,000 tonnes in 2024 and about 1.7 million in 2025; 42 percent of use in building construction (read through search and secondary reports)" },
+    { "url": "https://bbabsalmines.com/insight-us-refined-copper-imports-2025.html", "supports": "the same USGS import figures" },
+    { "url": "https://www.statista.com/statistics/254870/use-of-copper-and-copper-alloys-in-the-us-by-purpose", "supports": "42 percent of US copper use in building construction" },
+    { "url": "https://www.stonex.com/en-us/insights/section-232-refined-copper-tariff-what-does-it-mean-for-the-copper-market/", "supports": "US premium over London of 7.1 percent, held under the tariff by record US stocks and hopes of exemptions" },
+    { "url": "https://www.ctol.digital/news/trump-refined-copper-tariffs-comex-lme-premium-us-stockpiles/", "supports": "US premium of 8.3 percent on December 31st, short of the tariff because of stockpiles" },
+    { "url": "https://discoveryalert.com/news/us-copper-tariff-price-surge-december-2026/", "supports": "premium of about 9 percent at the day's highs" },
+    { "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2922902-us-sets-15pc-tariff-on-refined-copper-imports-from-2027", "supports": "London copper up more than 9 percent; large US inventories limit the premium" },
+    { "url": "https://english.gujaratsamachar.com/news/business/us-copper-tariff-triggers-global-price-rally-mcx-copper-jumps-6percent-indian-metal-and-cable-stocks-surge-39958144044", "supports": "Indian copper futures up 6 percent on December 31st" },
+    { "url": "https://upstox.com/news/market-news/commodities/mcx-copper-rallies-9-as-trump-imposes-15-us-tariff-on-refined-copper-imports-amid-supply-crunch-key-things-to-know/article-205870/", "supports": "Indian copper futures up as much as 9 percent early that day" }
+  ],
+  "scenes": [
+    { "narration": "America piled up a year's supply of copper before the tax on it arrived.", "sfx": [{ "word": "tax", "sound": "a heavy thud" }] },
+    { "narration": "Since January 1st, imported refined copper pays 15 percent at the US border. From 2028, 30 percent." },
+    { "narration": "Traders saw it coming. Washington opened a copper probe in February 2025, and imports nearly doubled that year.", "sfx": [{ "word": "nearly", "sound": "a ship horn" }] },
+    { "narration": "So the pile softens it. On December 31st, US copper traded 7 to 9 percent above London's price, not 15." },
+    { "narration": "Analysts expect America to keep pulling metal in, leaving less elsewhere. London copper briefly jumped about 9 percent, Indian futures at least 6." },
+    { "narration": "Copper is in your walls, too. Buildings take about 42 percent of what America uses." },
+    { "narration": "The pile buys time. It does not cancel the tax. Subscribe, and see what is stacked up behind the next price.", "sfx": [{ "word": "Subscribe,", "sound": "a soft whoosh" }] }
+  ]
+}
