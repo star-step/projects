@@ -1,0 +1,24 @@
+{
+  "title": "Africa is 14 times bigger than Greenland",
+  "description": "On the classic Mercator world map, Greenland and Africa look about the same size. In fact Africa covers about 30.4 million square kilometers and Greenland about 2.17 million: 14 times less. The map stretches everything more and more toward the poles. In return, any straight line on it is one constant compass direction, which is why sailors used it. Outlines in this video are computed from Natural Earth map data, and Greenland really is moved across the same projection.",
+  "hashtags": ["#maps", "#greenland", "#africa", "#geography", "#shorts"],
+  "tags": ["greenland vs africa", "true size of africa", "true size of greenland", "mercator projection", "mercator map", "map distortion", "why greenland looks so big", "world map", "map projections", "geography facts", "maps", "shorts"],
+  "voice": "am_michael",
+  "palette": { "bg": "#F6B3C1", "ink": "#211A4D", "accent": "#C4260C", "muted": "#DE8CA0" },
+  "sources": [
+    { "url": "https://www.wolfram.com/language/11/geo-computation/area-distortion-by-a-projection.html", "supports": "computed from geodata: Africa is more than 14 times larger than Greenland, though Mercator shows them alike" },
+    { "url": "https://data.europa.eu/apps/data-visualisation-guide/map-projections", "supports": "European Union data guide: Greenland 2.17 million and Africa 30.4 million square kilometers" },
+    { "url": "https://npr.org/2026/01/07/nx-s1-5668482/greenland-mercator-map-size-distortion", "supports": "Mercator exaggerates land closest to the poles, including Greenland; made to ease travel by sea" },
+    { "url": "https://webarchive.library.unt.edu/eot2008/20090305012458/http://erg.usgs.gov/isb/pubs/MapProjections/projections.html", "supports": "US Geological Survey: used for navigation, any straight line is a line of constant direction, distortion grows away from the equator and is extreme in polar regions" },
+    { "url": "https://www.esri.com/arcgis-blog/products/product/mapping/mercators-500th-birthday", "supports": "Mercator's world map of 1569 and its use in navigation" },
+    { "url": "https://www.ebsco.com/research-starters/history/mercator-publishes-his-world-map", "supports": "Mercator published the map in 1569" }
+  ],
+  "scenes": [
+    { "narration": "On the classic world map, Greenland looks as big as Africa. Africa is 14 times bigger.", "sfx": [{ "word": "14", "sound": "a heavy thud" }] },
+    { "narration": "Watch what happens when Greenland slides down to the equator. Same map, same island. It just shrinks.", "sfx": [{ "word": "slides", "sound": "a soft whoosh" }] },
+    { "narration": "Now count. Covering the area of Africa takes 14 Greenlands." },
+    { "narration": "The trouble is that Earth is a ball, and the map is a rectangle. To fill the corners, everything near the poles gets stretched." },
+    { "narration": "That was the price of a brilliant idea. Gerardus Mercator drew it in 1569, for sailors. Any straight line on his map is one steady compass direction." },
+    { "narration": "Sailors got their straight lines. The rest of us got a giant Greenland. Subscribe, and we will keep taking a ruler to the things everybody knows.", "sfx": [{ "word": "Subscribe,", "sound": "one clear ringing note" }] }
+  ]
+}
