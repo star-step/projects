@@ -1,0 +1,29 @@
+{
+  "title": "Why drawing a word can beat writing it down",
+  "description": "In a study from the University of Waterloo, 30 students drew some words and wrote others over and over. They later recalled more than twice as many of the drawn words. The edge survived when the time per word was cut to 4 seconds, and even preparing to draw, without drawing, helped memory. Free doodling did not.\n\nA 2024 review of 65 papers found a medium to large benefit overall, but there are limits. In a 2025 dissertation from the University of Southern Mississippi, the benefit disappeared when 80 percent of the list was drawn. Another experiment, with 91 people learning scientific terms, found no difference between drawing, paraphrasing and writing.\n\nThe cards, pages and figures are illustrations. The clock face, the row of ten cards and the crowd of 91 are drawn to scale.",
+  "hashtags": ["#drawingeffect", "#memory", "#psychology", "#shorts"],
+  "tags": ["drawing effect", "drawing and memory", "drawing vs writing memory", "does doodling help memory", "how memory works", "memory experiment", "psychology experiment", "university of waterloo memory study", "remember words by drawing", "psychology facts", "stick figure psychology"],
+  "voice": "af_sarah",
+  "palette": { "bg": "#FBFAF2", "ink": "#1B2A6B", "accent": "#C4161C", "muted": "#66749F" },
+  "sources": [
+    { "url": "https://journals.sagepub.com/doi/10.1080/17470218.2015.1094494", "supports": "the original 2016 paper: drawn words recalled better than written ones, also with less time per word" },
+    { "url": "https://uwspace.uwaterloo.ca/items/1766ac2b-2c40-46c2-9cc7-ade3a9adf135", "supports": "30 students in the first experiment, more than twice as many drawn words recalled" },
+    { "url": "https://uwaterloo.ca/news/news/need-remember-something-better-draw-it-study-finds", "supports": "simple words such as apple, 40 seconds to draw or write repeatedly, more than twice as many recalled, still an advantage with 4 seconds" },
+    { "url": "https://link.springer.com/article/10.3758/s13423-018-1477-y", "supports": "preparing to draw, without drawing, improved memory compared with writing" },
+    { "url": "https://www.researchgate.net/publication/331848951_Comparing_the_influence_of_doodling_drawing_and_writing_at_encoding_on_memory", "supports": "free-form doodling while listening led to the poorest recall, compared with drawing or writing" },
+    { "url": "https://www.psychologicalscience.org/publications/observer/obsonline/for-learning-drawing-a-picture-may-really-be-worth-a-thousand-words.html", "supports": "overview of the drawing research, including the 4 second condition" },
+    { "url": "https://devpsy.bnu.edu.cn/EN/10.16187/j.cnki.issn1001-4918.2024.01.04", "supports": "2024 meta-analysis of 65 papers: medium to large benefit, d = 0.65" },
+    { "url": "https://link.springer.com/article/10.3758/s13421-024-01551-6", "supports": "another laboratory found the effect again, and larger when drawn and written words are mixed" },
+    { "url": "https://aquila.usm.edu/dissertations/2347/", "supports": "effect larger when 20 percent of the list is drawn, gone when 80 percent is" },
+    { "url": "https://journals.sagepub.com/doi/10.1177/02762374241303266", "supports": "91 people learning scientific terms: no difference between drawing, paraphrasing and writing" }
+  ],
+  "scenes": [
+    { "narration": "Students remembered more than twice as many words when they drew them, instead of writing them.", "sfx": [{ "word": "twice", "sound": "a pop" }] },
+    { "narration": "In Canada, 30 students saw simple words, like apple. They spent 40 seconds drawing each one, or writing it over and over." },
+    { "narration": "A later test gave them just 4 seconds a word. Drawing still won." },
+    { "narration": "Even getting ready to draw helped, when the drawing never happened.", "sfx": [{ "word": "never", "sound": "a soft whoosh" }] },
+    { "narration": "But random doodling did not. In another study, people who doodled freely while listening remembered the least." },
+    { "narration": "A review of 65 papers found a clear boost, with limits. When 80 percent of a list was drawn, the edge vanished. And 91 people learning science terms got no boost at all." },
+    { "narration": "So a drawing works best as the odd one out. Subscribe, and let these stick people sketch another corner of your mind each day.", "sfx": [{ "word": "Subscribe,", "sound": "a soft whoosh" }] }
+  ]
+}
