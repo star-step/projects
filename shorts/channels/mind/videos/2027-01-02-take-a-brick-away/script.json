@@ -1,0 +1,26 @@
+{
+  "title": "The fix most people miss: take something away",
+  "description": "A wobbly Lego roof, one brick holding it up, and a fix that cost nothing. In an experiment published in Nature in 2021, only 41 percent of people without a hint took the brick away. A reminder that removing pieces is free raised that to 61 percent. The Lego experiment had 197 people in two groups.\n\nA French replication with 477 people, published in 2025, found far more ideas that add than ideas that take away. A smaller 2024 study found only partial support: the result changed with age, country and task.\n\nThe brick tower, the crowd and the dial are illustrations. The two walls and the two stacks are drawn to scale.",
+  "hashtags": ["#subtractionneglect", "#psychology", "#problemsolving", "#shorts"],
+  "tags": ["subtraction neglect", "additive bias", "people overlook subtractive changes", "lego experiment psychology", "leidy klotz subtract", "problem solving psychology", "less is more psychology", "cognitive bias", "psychology experiment", "how the mind works", "psychology facts"],
+  "voice": "af_sarah",
+  "palette": { "bg": "#FFAD8F", "ink": "#24141B", "accent": "#12398F", "muted": "#9A4F3A" },
+  "sources": [
+    { "url": "https://www.nature.com/articles/s41586-021-03380-y", "supports": "the original 2021 experiments: people overlook changes that take something away" },
+    { "url": "https://phys.org/news/2021-04-brains-opportunities.html", "supports": "Lego roof on a single block above a figurine, 197 people, pieces cost 10 cents, removing the block was the cheaper fix" },
+    { "url": "https://ideas.darden.virginia.edu/add-value-through-subtraction", "supports": "59 percent added bricks without the reminder, 39 percent with the reminder that removing pieces is free" },
+    { "url": "https://scienceblog.com/only-11-of-suggestions-sent-to-a-new-university-president-proposed-removing-something-part-of-research-showing-people-overlook-improvement-by-subtraction/", "supports": "11 percent of ideas sent to a new university president proposed removing something" },
+    { "url": "https://news.virginia.edu/content/when-it-comes-problem-solving-new-uva-study-finds-less-more", "supports": "the university's account of the experiments and the reminder" },
+    { "url": "https://hal.science/hal-05497016v1", "supports": "2025 French replication: 477 people, 1155 additive and 297 subtractive ideas" },
+    { "url": "https://www.nature.com/articles/s41598-024-51549-y", "supports": "2024 study: the effect differs with age, culture and task" }
+  ],
+  "scenes": [
+    { "narration": "Most people paid to fix a wobbly roof, when taking away one brick was free.", "sfx": [{ "word": "free.", "sound": "a pop" }] },
+    { "narration": "In a Lego test, a roof sat on a single brick and had to hold a heavy weight. Each extra brick cost 10 cents." },
+    { "narration": "They tested 197 people. With no hint, 41 percent took the brick away. Told that removing is free, 61 percent did." },
+    { "narration": "A new university president asked for ideas. Only 11 percent were about removing something." },
+    { "narration": "A French study of 477 people found the same. 1,155 ideas to add, just 297 to take away.", "sfx": [{ "word": "297", "sound": "a soft whoosh" }] },
+    { "narration": "A smaller study got mixed results, by age, country and task. So it's a habit, not a law." },
+    { "narration": "The easiest fix may be the piece you forgot to remove. Subscribe, and catch your own mind skipping the simple answer.", "sfx": [{ "word": "Subscribe,", "sound": "a soft whoosh" }] }
+  ]
+}
