@@ -1,0 +1,25 @@
+{
+  "title": "T. rex is closer in time to you than to Stegosaurus",
+  "description": "Stegosaurus and Tyrannosaurus rex never met. Stegosaurus lived about 150 million years ago, in the Late Jurassic. T. rex lived about 68 to 66 million years ago, at the very end of the Cretaceous. That leaves a gap of about 80 million years between them, longer than the 66 million years between the last T. rex and today. In this video one step stands for one million years, and every footprint on the path is drawn. Dates of fossils are estimates, and sources give slightly different ranges, but the comparison holds across them.",
+  "hashtags": ["#dinosaurs", "#trex", "#stegosaurus", "#science", "#shorts"],
+  "tags": ["t rex", "tyrannosaurus rex", "stegosaurus", "t rex and stegosaurus", "dinosaur facts", "when did dinosaurs live", "deep time", "jurassic", "cretaceous", "paleontology", "science facts", "shorts"],
+  "voice": "am_michael",
+  "palette": { "bg": "#CFDF7A", "ink": "#20260F", "accent": "#8A1550", "muted": "#94A84A" },
+  "sources": [
+    { "url": "https://www.usgs.gov/faqs/did-all-dinosaurs-live-together-and-same-time", "supports": "USGS: Stegosaurus had been extinct for about 80 million years before Tyrannosaurus appeared" },
+    { "url": "https://www.amnh.org/explore/ology/paleontology/apex", "supports": "American Museum of Natural History: Stegosaurus about 150 million years ago, 80 million years before T. rex, which lived closer in time to humans" },
+    { "url": "https://www.ipm.org/show/amomentofscience/2022-05-03/dino-eating-dino-not-for-t-rex-and-stegosaurus", "supports": "Indiana University: Stegosaurus would have been a fossil by the time T. rex evolved" },
+    { "url": "https://australian.museum/learn/dinosaurs/fact-sheets/tyrannosaurus-rex/", "supports": "T. rex lived 68 to 66 million years ago" },
+    { "url": "https://www.amnh.org/dinosaurs/dinosaur-facts", "supports": "non-avian dinosaurs died out 66 million years ago" },
+    { "url": "https://www.mpg.de/11322481/", "supports": "Max Planck Society: oldest known Homo sapiens fossils, about 300,000 years old" }
+  ],
+  "scenes": [
+    { "narration": "T-Rex lived closer in time to you than to Stegosaurus.", "sfx": [{ "word": "Stegosaurus.", "sound": "a heavy thud" }] },
+    { "narration": "Imagine walking back through time. Every step is one million years." },
+    { "narration": "The oldest known fossils of our species are about 300 thousand years old. So our whole story fits in about a third of one step.", "sfx": [{ "word": "third", "sound": "one clear ringing note" }] },
+    { "narration": "Keep going. After 66 steps, you meet the last T-Rex.", "sfx": [{ "word": "meet", "sound": "a heavy thud" }] },
+    { "narration": "Surely Stegosaurus is just behind it? No. You need about 80 more steps." },
+    { "narration": "When T-Rex arrived, Stegosaurus had already been extinct for about 80 million years. T-Rex has been gone for only 66.", "sfx": [{ "word": "extinct", "sound": "a soft whoosh" }] },
+    { "narration": "The age of dinosaurs lasted so long, it had its own ancient dinosaurs. Subscribe, and every day, the world you picture shifts a little.", "sfx": [{ "word": "Subscribe,", "sound": "a soft whoosh" }] }
+  ]
+}
