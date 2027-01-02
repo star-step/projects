@@ -1,0 +1,31 @@
+{
+  "title": "This asteroid gives way like a pit of plastic balls",
+  "description": "On October 20, 2020, NASA's OSIRIS-REx touched the asteroid Bennu at 10 centimeters (4 inches) a second. The surface gave way so easily that the sampling arm sank almost half a meter (about 1.5 feet) in nine seconds, and NASA says the spacecraft would have sunk into Bennu had it not fired its thrusters. Bennu is a loose pile of rubble about 490 meters across, with less than one hundred-thousandth of Earth's gravity. The probe brought home 121.6 grams (4.29 ounces) of it and left a crater about 8 meters (26 feet) wide, dug by the sampler's gas jet and the thrusters together. The walking comparison uses a usual pace of 1.31 meters a second. The depth, the speeds and the crater are drawn to scale where the screen says so; the rocks, the sinking probe and the ball pit are illustrations.",
+  "hashtags": ["#bennu", "#osirisrex", "#asteroid", "#space", "#shorts"],
+  "tags": ["bennu", "asteroid bennu", "osiris-rex", "bennu surface", "bennu ball pit", "asteroid sample return", "rubble pile asteroid", "can you stand on an asteroid", "bennu gravity", "nasa asteroid mission", "spacecraft touches asteroid", "space facts"],
+  "voice": "af_heart",
+  "palette": { "bg": "#050508", "ink": "#F7F5EE", "accent": "#C9F24B", "muted": "#A3A3AE" },
+  "sources": [
+    { "url": "https://svs.gsfc.nasa.gov/vis/a010000/a014100/a014179/Thirty_Seconds_On_Bennu_Transcript.html", "supports": "NASA: the arm sank almost half a meter by about nine seconds after contact; without its thrusters the spacecraft would have sunk into Bennu" },
+    { "url": "https://news.arizona.edu/news/osiris-rex-scientists-taking-asteroid-sample-was-punching-ball-pit", "supports": "University of Arizona: the arm sank 1.5 feet, still sinking when the thrusters fired; like a ball pit" },
+    { "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/35857450", "supports": "Walsh et al., Science Advances 2022: contact at 10 cm a second, near-zero cohesion, large gaps near the surface" },
+    { "url": "https://www.nasa.gov/missions/surprise-again-asteroid-bennu-reveals-its-surface-is-like-a-plastic-ball-pit", "supports": "NASA: very little resistance, stepping onto Bennu would feel like a pit of plastic balls, crater 26 feet (8 m) wide" },
+    { "url": "https://link.springer.com/article/10.1007/s11214-026-01285-8", "supports": "the crater was dug by the gas-driven sampler and the thrusters together" },
+    { "url": "https://www.nature.com/articles/s41550-019-0731-1.pdf", "supports": "Bennu is a rubble pile covered in boulders" },
+    { "url": "https://www.scientificamerican.com/article/asteroids-bumpiness-threatens-us-plan-to-return-a-sample-to-earth/", "supports": "Bennu is 490 meters wide" },
+    { "url": "https://www.nasa.gov/wp-content/uploads/2016/06/osiris-rex_press_kit_0.pdf", "supports": "dimensions of the spacecraft and its arm" },
+    { "url": "https://pubmed.ncbi.nlm.nih.gov/33030707/", "supports": "usual walking pace of 1.31 m a second" },
+    { "url": "https://solarsystem.nasa.gov/asteroids-comets-and-meteors/asteroids/101955-bennu/in-depth.amp", "supports": "NASA: gravity less than one hundred-thousandth of Earth's; about as wide as the Empire State Building is tall" },
+    { "url": "https://www.syfy.com/syfy-wire/on-the-asteroid-bennu-how-much-you-weigh-depends-on-where-you-are", "supports": "astronomer Phil Plait: about 8 millionths of Earth's gravity at the pole" },
+    { "url": "https://science.nasa.gov/blogs/osiris-rex/2024/02/15/nasa-announces-osiris-rex-bulk-sample-mass/", "supports": "121.6 grams (4.29 ounces) returned" }
+  ],
+  "scenes": [
+    { "narration": "A spacecraft pressed on an asteroid, and the ground barely pushed back.", "sfx": [{ "word": "barely", "sound": "a soft whoosh" }] },
+    { "narration": "This is Bennu, a pile of rubble about as wide as the Empire State Building is tall. It looks solid." },
+    { "narration": "In 2020, a NASA probe came down at 4 inches a second. You walk more than ten times faster." },
+    { "narration": "But its arm kept going. In nine seconds, it sank a foot and a half.", "sfx": [{ "word": "sank", "sound": "a deep cinematic impact" }] },
+    { "narration": "By then, its thrusters were firing. Without them, NASA says, the probe would have sunk into Bennu." },
+    { "narration": "Gravity there is less than one hundred-thousandth of ours, so the rocks lie loose. Stepping on it would feel like a pit of plastic balls." },
+    { "narration": "The probe left with four ounces of Bennu, and a hole 26 feet wide. Subscribe, and touch down somewhere stranger every day.", "sfx": [{ "word": "hole", "sound": "a deep cinematic impact" }] }
+  ]
+}
