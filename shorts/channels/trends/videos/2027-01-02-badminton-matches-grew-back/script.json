@@ -1,0 +1,29 @@
+{
+  "title": "Why badminton games are dropping from 21 points to 15",
+  "description": "From January 4, 2027, the standard badminton game is played to 15 points instead of 21. In 2006 the sport changed its scoring to shorten matches. Studies found shorter matches at first, and then match times climbed again.\n\nOne study of men's singles at the world championships compared 2006 with 2017: rallies lasted 62.2 percent longer, rests 49.3 percent longer and games 54 percent longer, while the number of points played showed no significant change. A separate study of Super Series tournaments also found longer rallies, rests and matches in 2017 than in 2007.\n\nThe federation gives several reasons for the change, including shorter and more predictable matches, more close points and player welfare. Not every player agrees. Games must still be won by two points, up to a limit of 21, and 21-point games stay available as an alternative. The rally and rest bars and the clock are to scale; the other drawings are illustrations.",
+  "hashtags": ["#badminton", "#BWF", "#3x15", "#sports", "#shorts"],
+  "tags": ["badminton 15 point scoring", "badminton new rules 2027", "3x15 scoring system", "bwf new scoring system", "why badminton changed scoring", "badminton 21 points", "badminton scoring explained", "badminton rally length", "malaysia open 2027 badminton", "badminton history", "badminton match duration"],
+  "voice": "af_bella",
+  "palette": { "bg": "#FF7F2A", "ink": "#0B1636", "accent": "#0A2C80", "muted": "#C9530A" },
+  "sources": [
+    { "url": "https://bwfbadminton.com/news-single/2026/04/25/bwf-members-approve-3x15-scoring-system", "supports": "members approved games to 15 points, in force from January 4, 2027" },
+    { "url": "https://bwfbadminton.com/news-single/2026/04/26/key-changes-under-the-3x15-scoring-system", "supports": "first to 15, win by two, limit of 21; 21-point games stay as an alternative" },
+    { "url": "https://www.olympics.com/en/news/badminton-adopts-change-scoring-system-from-2027-3x15", "supports": "15 points instead of 21 from January 2027" },
+    { "url": "https://res.cloudinary.com/badminton/images/v1770864558/wordpress_assets_test/3x15-Scoring-System-Official-Report-Paper/3x15-Scoring-System-Official-Report-Paper.pdf", "supports": "the federation's reasons: shorter, more predictable matches and more exciting points" },
+    { "url": "https://www.researchgate.net/publication/374890777_Does_a_decade_of_the_rally-point_scoring_system_impact_the_characteristics_of_elite_badminton_matches", "supports": "men's singles at world championships, 2006 to 2017: rally time up 62.2 percent, rest time up 49.3, game duration up 54.0, total points not significantly changed" },
+    { "url": "https://www.mdpi.com/2075-4663/8/2/19", "supports": "independent study: rally time, rest time and match duration all rose from 2007 to 2017" },
+    { "url": "https://www.jstage.jst.go.jp/article/jiss/2/0/2_21/_article/-char/en", "supports": "the 2006 change aimed to shorten matches; match durations then rose again" },
+    { "url": "https://www.researchgate.net/publication/228771441_Temporal_structure_comparison_of_the_new_and_conventional_scoring_systems_for_men's_badminton_singles_in_Taiwan", "supports": "matches were significantly shorter under the new system than under the old one" },
+    { "url": "https://worldbadminton.com/laws/history.htm", "supports": "21-point rally scoring adopted in 2006" },
+    { "url": "https://www.worldbadminton.net/history-of-badminton/", "supports": "before 2006 only the server could score, and matches could run long" }
+  ],
+  "scenes": [
+    { "narration": "Badminton cut its matches short in 2006. Then they grew back.", "sfx": [{ "word": "short", "sound": "a soft whoosh" }] },
+    { "narration": "Before that, only the server could score, so games could drag. The fix? Every rally wins a point. First to 21." },
+    { "narration": "It worked. Then the rallies stretched. At the world championships, by 2017, men's singles rallies lasted 62 percent longer.", "sfx": [{ "word": "62", "sound": "a deep cinematic impact" }] },
+    { "narration": "The rests between them grew too, by 49 percent. But the number of points? No clear change." },
+    { "narration": "Same points, slower points. So one game took 54 percent longer." },
+    { "narration": "The sport wants shorter matches and more close finishes. So from January 4th, the target drops. Not 21. 15.", "sfx": [{ "word": "15.", "sound": "a deep cinematic impact" }] },
+    { "narration": "Will it work? It did last time. For a while. Subscribe, and catch the slow change behind the next sudden headline." }
+  ]
+}
