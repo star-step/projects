@@ -1,0 +1,25 @@
+{
+  "title": "Why four dresses sold better at a higher price",
+  "description": "Two researchers, Eric Anderson and Duncan Simester, worked with a US mail-order catalog that sold women's clothing. Randomly chosen customers got different versions, with the same four dresses at a price ending in 9, at 5 dollars less, or at 5 dollars more. The price ending in 9 sold 66 dresses, against 46 at the lower price and 45 at the higher one. It was a small test. Two more experiments also found that a 9 helped, mostly for new items, and the size of the effect varies from study to study. In a separate study of one large US grocery chain, prices ending in 9 were higher than other prices by as much as 18 percent, although among sale prices they really were lower.",
+  "hashtags": ["#pricing", "#psychologyofprices", "#businessstory", "#shorts"],
+  "tags": ["why prices end in 9", "charm pricing", "price endings", "anderson simester experiment", "psychological pricing", "99 cent pricing", "pricing experiment", "catalog price test", "business story", "how stores set prices"],
+  "voice": "am_fenrir",
+  "palette": { "bg": "#F6B7A9", "ink": "#1F1747", "accent": "#3A1FB0", "muted": "#7C4250" },
+  "sources": [
+    { "url": "https://link.springer.com/article/10.1023/A:1023581927405", "supports": "Anderson and Simester 2003: the catalog experiments; a 9 ending raised demand in all three; 66 dresses against 46" },
+    { "url": "https://dspace.mit.edu/bitstream/handle/1721.1/28682/59006092-MIT.pdf?sequence=2", "supports": "MIT thesis describing the test: four dresses at 39, 49, 59 and 79 dollars, and 5 dollars below and above; 66, 46 and 45 sold" },
+    { "url": "https://pubmed.ncbi.nlm.nih.gov/12964397/", "supports": "Harvard Business Review abstract: demand for a dress rose by a third when its price went from 34 to 39 dollars" },
+    { "url": "https://www.chicagobooth.edu/review/yours-only-1999", "supports": "demand almost identical at the prices 5 dollars below and above, and higher at the 9 ending" },
+    { "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=232542", "supports": "the researchers' explanation: the ending tells customers that a price is relatively low" },
+    { "url": "https://mpra.ub.uni-muenchen.de/96614/", "supports": "Snir and Levy: over 98 million price observations; 9 endings higher by as much as 18 percent; lower among sale prices" }
+  ],
+  "scenes": [
+    { "narration": "These four dresses sold better when they cost 5 dollars more." },
+    { "narration": "Two researchers tested it, with a real clothing catalog. Three versions, mailed to random customers. Same dresses, three prices.", "sfx": [{ "word": "mailed", "sound": "a soft whoosh" }] },
+    { "narration": "One dress was 34 dollars, 39, or 44. The others moved the same way." },
+    { "narration": "At the low price, they sold 46. Five dollars higher, 66. Another five, and sales dropped back to 45.", "sfx": [{ "word": "66.", "sound": "a pop" }] },
+    { "narration": "The middle prices all ended in 9. The researchers think shoppers read that as a good deal.", "sfx": [{ "word": "9.", "sound": "a small bell ding" }] },
+    { "narration": "But economists checked 98 million prices from one grocery chain. Those ending in 9 were higher, by up to 18 percent. Only sale prices were really lower.", "sfx": [{ "word": "higher,", "sound": "a low punchy hit" }] },
+    { "narration": "A price can whisper bargain, without being one. Subscribe, and see what other small numbers are quietly telling you." }
+  ]
+}
