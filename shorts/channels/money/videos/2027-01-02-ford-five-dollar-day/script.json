@@ -1,0 +1,26 @@
+{
+  "title": "Ford hired 50,000 people to keep 14,000 jobs filled",
+  "description": "In 1913, Ford hired 50,448 people to keep an average workforce of 13,623. That is a labor turnover of about 370 percent. In January 1914 it announced the five dollar day: more than double the old daily pay of $2.34, for a shorter day. Much of it was a profit-sharing bonus with conditions, checked by visits to workers' homes, and at first it was for men only. Turnover fell to 54 percent in 1914 and 16 percent in 1915. Estimates of the 1913 figures vary a little: The Henry Ford museum gives 380 percent, and Henry Ford himself wrote of about 53,000 hires a year.",
+  "hashtags": ["#henryford", "#businesshistory", "#fivedollarday", "#shorts"],
+  "tags": ["henry ford", "five dollar day", "ford 1914", "why ford doubled wages", "employee turnover", "assembly line history", "business history", "highland park plant", "ford sociological department", "efficiency wages", "business story"],
+  "voice": "am_fenrir",
+  "palette": { "bg": "#CFE0C3", "ink": "#16201A", "accent": "#1D3FA8", "muted": "#5E7358" },
+  "sources": [
+    { "url": "https://www.nber.org/system/files/working_papers/w2101/w2101.pdf", "supports": "Raff and Summers: the 1913 turnover of 370 percent, its fall after 1914, queues for Ford jobs" },
+    { "url": "https://ebsco.com/research-starters/history/ford-announces-five-dollar-eight-hour-workday", "supports": "50,448 hired in 1913 for an average force of 13,623; 370 percent; visits to homes" },
+    { "url": "https://www.thehenryford.org/collections/explore/articles/fords-five-dollar-day", "supports": "announced January 1914; the raise was a bonus with requirements" },
+    { "url": "https://www.thehenryford.org/collections/explore/sets/detail/henry-ford-5-day", "supports": "2.34 dollars for a nine-hour day before; 5 dollars for eight hours after; aim of cutting turnover" },
+    { "url": "https://www.thehenryford.org/collections/explore/sets/detail/henry-ford-sociological-department", "supports": "the Sociological Department, set up to check the conditions for the bonus" },
+    { "url": "https://qjae.mises.org/api/v1/articles/30828-alert-judgment-ford-s-entrepreneurial-five-dollar-day.pdf", "supports": "turnover of 370, 54 and 16 percent in 1913, 1914 and 1915, from Slichter" },
+    { "url": "https://www.kellogg.northwestern.edu/academics-research/research/detail/2023/henry-fords-five-dollar-day/", "supports": "Ford's words: one of the finest cost-cutting moves we ever made" }
+  ],
+  "scenes": [
+    { "narration": "In one year, Ford hired 50,000 people, to keep about 14,000 jobs filled." },
+    { "narration": "It was 1913. The new assembly line made work fast, and dull. Workers kept leaving.", "sfx": [{ "word": "assembly", "sound": "a heavy metal clank" }] },
+    { "narration": "Turnover hit 370 percent. As if every job was filled almost four times." },
+    { "narration": "In January 1914, Ford offered to more than double the pay. From 2 dollars 34 a day, to 5, for eight hours, not nine.", "sfx": [{ "word": "5,", "sound": "a cash register bell" }] },
+    { "narration": "There was a catch. About half was a bonus, and investigators visited homes, to check who qualified.", "sfx": [{ "word": "visited", "sound": "a knock on a wooden door" }] },
+    { "narration": "But people stayed. Turnover fell to 54 percent. The next year, 16." },
+    { "narration": "Henry Ford called it one of their finest cost-cutting moves. Cutting costs, by raising wages. Subscribe, and see the strange arithmetic behind famous companies.", "sfx": [{ "word": "Subscribe,", "sound": "a soft whoosh" }] }
+  ]
+}
