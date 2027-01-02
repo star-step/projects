@@ -1,0 +1,30 @@
+{
+  "title": "The rupee has lost to the dollar nine years running",
+  "description": "India's rupee closed 2026 at 93.45 to the US dollar on December 31st, a fall of 3.9 percent in the year, according to the news agency PTI. The close is provisional, and the official reference rate that day was slightly different, 93.77. The last year the rupee gained was 2017, when it ended at 63.87.\n\nOil is one reason, alongside foreign investors moving money out and a strong dollar. From April to November 2026, India imported 1.6 percent more crude than a year before, but paid 54 percent more in dollars: 126.4 billion, up from 82.3 billion. That jump comes from dearer oil, not from the rupee.\n\nThe 5 percent example is a scenario in the Reserve Bank of India's October 2026 Monetary Policy Report: inflation about 0.4 percentage points higher, and growth about 0.25 points higher through exports. It is not a prediction. The cooking oil share, 56 percent, is the government's figure for 2023-24.\n\nFor information only. Not investment advice.",
+  "hashtags": ["#rupee", "#dollar", "#IndianEconomy", "#crudeoil", "#shorts"],
+  "tags": ["rupee vs dollar", "rupee 2026", "why is the rupee falling", "usd inr explained", "indian rupee", "india oil imports", "india crude import bill", "weak rupee effects", "rupee and inflation", "exchange rate explained", "indian economy explained"],
+  "voice": "bm_daniel",
+  "palette": { "bg": "#CFE3B4", "ink": "#1D2A1A", "accent": "#A3125F", "muted": "#6F8560" },
+  "sources": [
+    { "url": "https://www.deccanherald.com/business/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop-4273415", "supports": "PTI news agency: 93.45 close on December 31st 2026, down 3.90 percent, ninth annual drop" },
+    { "url": "https://www.zeebiz.com/markets/currency/news-usd-vs-inr-rupee-logs-ninth-straight-annual-fall-will-it-breach-94-against-the-dollar-407969", "supports": "ninth straight annual fall" },
+    { "url": "https://www.nseindia.in/report-detail/rbi-reference-rate-statistics", "supports": "exchange: official reference rate of 93.7658 on December 31st 2026" },
+    { "url": "https://www.business-standard.com/amp/article/markets/rupee-ends-2017-on-bullish-note-hits-4-mth-peak-of-63-87-117123000048_1.html", "supports": "PTI: 63.87 at the end of 2017, a year of gains" },
+    { "url": "https://www.simianx.ai/stories/us-dollar-exchange-rate-by-year-every-year-1971-2026-table", "supports": "year-end rates 2018 to 2025 used in the chart" },
+    { "url": "https://theprint.in/economy/indias-crude-oil-import-bill-jumped-54-to-126-bn-in-april-nov-despite-marginal-rise-in-volumes/3133716/", "supports": "oil ministry (PPAC) data: 88.1 percent import dependence, volume up 1.6 percent, bill up 54 percent to 126.4 billion dollars, April to November" },
+    { "url": "https://indianopinion.org/crude-import-bill-jumps-54-in-november-and-april-november", "supports": "the same PPAC figures" },
+    { "url": "https://upstox.com/learning-center/commodity/why-does-the-rupee-fall-when-crude-oil-prices-rise/article-1708/", "supports": "oil is priced in dollars, and dearer oil raises importers' demand for dollars" },
+    { "url": "https://rbidocs.rbi.org.in/rdocs/Bulletin/PDFs/04MPR231020266449D479F2EF4C749DE59B43B8E02522.PDF", "supports": "primary, Reserve Bank of India: a rupee 5 percent weaker than assumed adds about 40 basis points to inflation" },
+    { "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025128722301.pdf", "supports": "primary, Indian government: imports meet about 56 percent of edible oil demand, 2023-24" },
+    { "url": "https://www.theweek.in/news/biz-tech/2026/04/16/electronics-trade-deficit-fy25-26.html", "supports": "electronics are among India's large imports" }
+  ],
+  "scenes": [
+    { "narration": "India's rupee has lost ground to the dollar nine years in a row.", "sfx": [{ "word": "row.", "sound": "a heavy thud" }] },
+    { "narration": "A dollar cost under 64 rupees at the end of 2017. On December 31st, it closed at 93.45." },
+    { "narration": "One big reason is oil. India imports about 88 percent of its crude, priced in dollars.", "sfx": [{ "word": "oil.", "sound": "a ship horn" }] },
+    { "narration": "From April to November, India bought just 1.6 percent more crude. The bill jumped 54 percent, to 126 billion dollars.", "sfx": [{ "word": "jumped", "sound": "a cash register" }] },
+    { "narration": "To pay it, importers swap rupees for dollars. That lifts the dollar, and the next barrel costs more rupees." },
+    { "narration": "Over half of India's cooking oil is imported too. The Reserve Bank says a rupee 5 percent weaker than expected adds about 0.4 points to inflation." },
+    { "narration": "So the rupee's rate is a price tag on India's imports. Subscribe, and see the string behind a new headline every day.", "sfx": [{ "word": "Subscribe,", "sound": "a soft whoosh" }] }
+  ]
+}
