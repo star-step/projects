@@ -1,0 +1,25 @@
+{
+  "title": "Why a zipper holds tight, then opens with one finger",
+  "description": "Each tooth of a zipper has a bump on one side and a hollow on the other. When the zipper is shut, every bump sits in the hollow of the next tooth, so the two rows are hard to pull apart. The slider bends the rows as it passes, which opens the gaps and lets the teeth in or out one after another. The drawings show a simplified metal zipper: real teeth vary in shape, the gaps are drawn larger than in life, and nylon coil zippers use a spiral instead of separate teeth. Many sliders also have a small locking pin, which is not shown.",
+  "hashtags": ["#zipper", "#howitworks", "#mechanism", "#shorts"],
+  "tags": ["how does a zipper work", "zipper", "zipper mechanism", "inside a zipper slider", "zipper teeth", "zip fastener", "how zippers work animation", "slide fastener", "everyday engineering", "how things work", "zipper slider wedge", "interlocking teeth"],
+  "voice": "bm_george",
+  "palette": { "bg": "#FFE9D6", "ink": "#1B2340", "accent": "#B3261E", "muted": "#6B6478" },
+  "sources": [
+    { "url": "https://science.howstuffworks.com/innovation/everyday-innovations/zipper2.htm", "supports": "each tooth combines a hook and a hollow; closed teeth are very difficult to separate by pulling the strips apart; the slide is a collection of wedges that push the strips together, or push between the teeth and pivot each one off the next" },
+    { "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4236683", "supports": "patent: metal teeth have a tapered projection on one side and a matching recess on the other" },
+    { "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4326319", "supports": "patent: the two rows enter on either side of a post in the slider, and the teeth are brought into engagement progressively as it moves" },
+    { "url": "https://patents.google.com/patent/US3129479", "supports": "patent: two diverging channels at the wide end of the slider join into one at the narrow end" },
+    { "url": "https://patents.google.com/patent/WO2010082291A1/it", "supports": "patent: the rows must be bent sideways when the teeth engage and separate" },
+    { "url": "https://en.wikipedia.org/wiki/Zipper", "supports": "the slider contains a Y-shaped channel that meshes or separates the rows, depending on its direction" }
+  ],
+  "scenes": [
+    { "narration": "Your zipper can hold against two hands, then open for one finger.", "sfx": [{ "word": "open", "sound": "a soft whoosh" }] },
+    { "narration": "Look at one tooth. It has a bump on one side, and a hollow on the other." },
+    { "narration": "When the zipper is shut, every bump sits in a hollow. Pull the rows apart, and the teeth hold each other." },
+    { "narration": "But bend a row, and the gaps between its teeth open. Now a tooth can slip in, or slip out.", "sfx": [{ "word": "in,", "sound": "a switch click" }] },
+    { "narration": "That is what the slider is for. Inside is a channel shaped like a Y. Pull it up, and the walls press the two rows together, tooth by tooth." },
+    { "narration": "Pull it down, and the wedge in the middle pushes them apart again." },
+    { "narration": "So the slider is only the key. The teeth are the lock. Subscribe, and see the clever shapes hiding in things you touch every day.", "sfx": [{ "word": "lock.", "sound": "a switch click" }] }
+  ]
+}
