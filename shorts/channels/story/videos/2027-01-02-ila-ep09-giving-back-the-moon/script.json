@@ -1,0 +1,18 @@
+{
+  "title": "Ila and the Last Lamp, Ep 9: Giving Back the Moon",
+  "description": "Last time, Ila let her lamp fall to the bottom of the sea so that her mother and her own shadow could climb home, and then somebody down there lit it.\n\nEpisode 9: the sea starts to give back everything it stole: the moon, an island, a lighthouse. But someone is paying for it with her own memories, and Ila learns who she is. To save her, Ila has to give something very large back to the sea. An original story told with shadow puppets, about loss, memory and the parts of ourselves we leave behind.",
+  "hashtags": ["#shadowpuppets", "#animatedstory", "#fantasy", "#shorts"],
+  "tags": ["ila and the last lamp", "shadow puppet story", "animated story", "fantasy series", "story about memory", "story about loss", "story about the moon", "girl who remembers", "lighthouse story", "sea story", "clockwork heron", "story with a twist", "episode 9", "original animation"],
+  "voice": "bf_emma",
+  "palette": { "bg": "#160D0A", "ink": "#FFF3DC", "accent": "#FFD23F", "muted": "#7A3618" },
+  "sources": [],
+  "scenes": [
+    { "narration": "The sea gave back the moon it stole. Then an island. Then a lighthouse, still lit. And that was the problem.", "sfx": [{ "word": "moon", "sound": "a magic shimmer" }] },
+    { "narration": "Because far below, somebody had found Ila's magic lamp. And that lamp burns memories." },
+    { "narration": "It is a girl, said Bosun, the clockwork heron, who cannot lie. She is the part of you the sea kept. The part that remembers.", "sfx": [{ "word": "clockwork", "sound": "a clock ticking" }] },
+    { "narration": "With each thing she sent home, the girl grew fainter. One more, and she would be gone." },
+    { "narration": "The sea always trades, said Ila. So she waded out to the moon. One. Two. Three. And she pushed it back under.", "sfx": [{ "word": "pushed", "sound": "a water splash" }] },
+    { "narration": "The night went black. Below, the lamp went out. And up, into Ila's arms, floated the girl.", "sfx": [{ "word": "out.", "sound": "blowing out a candle" }] },
+    { "narration": "I remember everything, she whispered. The sea never stole from us. I asked it to forget. But why would anybody ask for that? Subscribe, and wade a little deeper into Ila's story with us every day.", "sfx": [{ "word": "forget.", "sound": "a deep cinematic impact" }] }
+  ]
+}
