@@ -1,0 +1,131 @@
+{
+  "title": "Why laptops with 8 GB of memory are coming back",
+  "description": "8 GB laptops are making a comeback, and a big reason is the memory inside AI chips. Nvidia's Rubin chip is listed with 288 GB, as much as 36 laptops with 8 GB each.\n\nThat memory, called HBM, is stacked in layers and wired straight through for speed. Micron says it takes about three times the silicon of ordinary DDR5 memory for the same capacity, and expects the gap to reach nearly four times with HBM4E and over five with HBM5. IDC calls the result a zero-sum game: a wafer used for AI memory is one that phones and laptops do not get.\n\nThe market share is for DRAM, by revenue, in the third quarter of 2026 (Counterpoint). The flat December price is the contract price that large PC makers pay, not the price in a shop. The stack and the wafer are illustrations; the memory squares, bars and market share are to scale.",
+  "hashtags": [
+    "#RAM",
+    "#Laptops",
+    "#AI",
+    "#CES2027",
+    "#shorts"
+  ],
+  "tags": [
+    "8gb ram laptop 2027",
+    "ram shortage explained",
+    "why is ram so expensive",
+    "hbm memory explained",
+    "ai memory shortage",
+    "laptop memory",
+    "macbook neo 8gb",
+    "nvidia rubin 288gb",
+    "hbm vs ddr5",
+    "ces 2027 laptops",
+    "dram prices 2027",
+    "micron hbm"
+  ],
+  "voice": "af_bella",
+  "palette": {
+    "bg": "#C9F031",
+    "ink": "#17121F",
+    "accent": "#5A1FD1",
+    "muted": "#8DAE12"
+  },
+  "sources": [
+    {
+      "url": "https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72",
+      "supports": "288 GB of HBM4 on each Rubin GPU; 288 / 8 = 36"
+    },
+    {
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-delivers-first-vera-rubin-ai-gpu-samples-to-customers-88-core-vera-cpu-paired-with-rubin-gpus-with-288-gb-of-hbm4-memory-apiece",
+      "supports": "288 GB per GPU, in 12-high stacks"
+    },
+    {
+      "url": "https://www.tomshardware.com/laptops/8gb-of-ram-is-back-on-laptops-companies-are-lowering-memory-offerings-to-make-affordable-notebooks-during-component-crisis",
+      "supports": "8 GB laptops are back because of the memory shortage"
+    },
+    {
+      "url": "https://macrumors.com/2024/10/30/entire-mac-lineup-now-at-least-16gb-ram",
+      "supports": "every Mac started at 16 GB from October 2024"
+    },
+    {
+      "url": "https://www.apple.com/uk/macbook-neo/specs/",
+      "supports": "MacBook Neo has 8 GB"
+    },
+    {
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-says-the-silicon-gap-between-hbm-and-ddr5-is-widening-with-every-generation",
+      "supports": "about three times the wafer area; the layers' wiring and data paths take die area"
+    },
+    {
+      "url": "https://newsletter.semianalysis.com/p/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm",
+      "supports": "through-silicon wiring makes the chips less dense"
+    },
+    {
+      "url": "https://cryptobriefing.com/micron-ceo-hbm5-wafers-standard-dram/",
+      "supports": "Micron's chief executive: about 3 to 1 now, near 4 to 1 for HBM4E, over 5 to 1 for HBM5"
+    },
+    {
+      "url": "https://www.tikr.com/blog/each-hbm-generation-is-an-increasing-headwind-to-supply-growth-says-microns-ceo-a-dram-glut-keeps-receding",
+      "supports": "the same ratio rising from 3 to 4 to 5"
+    },
+    {
+      "url": "https://counterpointresearch.com/insights/global-dram-and-hbm-market-share",
+      "supports": "third quarter 2026 DRAM revenue: 38, 29 and 21 percent"
+    },
+    {
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2609/11/news083.html",
+      "supports": "TrendForce: the three together had 87.6 percent in the second quarter of 2026"
+    },
+    {
+      "url": "https://www.idc.com/resource-center/blog/global-memory-shortage-crisis-market-analysis-and-the-potential-impact-on-the-smartphone-and-pc-markets-in-2026/",
+      "supports": "zero-sum: wafers for AI memory are not available for phones and laptops"
+    },
+    {
+      "url": "https://arabhardware.net/en/news/dram-contract-prices-december",
+      "supports": "PC memory contract prices flat in December 2026"
+    },
+    {
+      "url": "https://sesamedisk.com/pc-dram-prices-stall-trendforce-q1-2027-forecast",
+      "supports": "TrendForce, December 31: PC memory prices largely flat in December"
+    }
+  ],
+  "scenes": [
+    {
+      "narration": "One AI chip holds as much memory as 36 basic laptops.",
+      "sfx": [
+        {
+          "word": "36",
+          "sound": "a soft whoosh"
+        }
+      ]
+    },
+    {
+      "narration": "In 2024, Apple made 16 gigabytes the minimum for every Mac. Last year, its new budget MacBook had 8.",
+      "sfx": [
+        {
+          "word": "8.",
+          "sound": "a deep cinematic impact"
+        }
+      ]
+    },
+    {
+      "narration": "A big reason is AI. Its chips need very fast memory, stacked 12 layers tall, and wired straight through."
+    },
+    {
+      "narration": "That takes room. One gigabyte needs about three times the silicon of ordinary memory. Micron expects four, then five."
+    },
+    {
+      "narration": "Three companies sell almost 90 percent of working memory. And silicon that goes to AI can't go to a laptop."
+    },
+    {
+      "narration": "In December, the prices computer makers pay stopped climbing. But they didn't come down."
+    },
+    {
+      "narration": "Your laptop isn't behind. It was outbid. Subscribe, and see who else is in line for the things you use.",
+      "sfx": [
+        {
+          "word": "outbid.",
+          "sound": "a soft knock"
+        }
+      ]
+    }
+  ]
+}
