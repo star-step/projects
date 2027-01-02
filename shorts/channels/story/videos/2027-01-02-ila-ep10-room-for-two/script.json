@@ -1,0 +1,18 @@
+{
+  "title": "Ila and the Last Lamp, Ep 10: Room for Two",
+  "description": "Last time, Ila pushed the moon back under the sea to save the part of herself that remembers, and the girl told her that the sea never stole anything: she had asked it to forget.\n\nEpisode 10, the end of the first chapter: Ila learns what she wanted so badly to forget, and how much went missing along with it. She can have it all back, if she is willing to let it hurt. An original story told with shadow puppets, about loss, memory and a coat that was always too big.",
+  "hashtags": ["#shadowpuppets", "#animatedstory", "#fantasy", "#shorts"],
+  "tags": ["ila and the last lamp", "shadow puppet story", "animated story", "fantasy series", "story about grief", "story about memory", "story about loss", "mother and daughter story", "two moons story", "sea story", "clockwork heron", "chapter ending", "episode 10", "original animation"],
+  "voice": "bf_emma",
+  "palette": { "bg": "#160D0A", "ink": "#FFF3DC", "accent": "#FFD23F", "muted": "#7A3618" },
+  "sources": [],
+  "scenes": [
+    { "narration": "The sea was never a thief. It did what a child had asked.", "sfx": [{ "word": "sea", "sound": "ocean wave crash" }] },
+    { "narration": "Ila lost her mother to the waves. She begged them. Make me forget." },
+    { "narration": "But the sea cannot forget just one thing. It forgot the song. The island. The moon.", "sfx": [{ "word": "song.", "sound": "a soft whoosh" }] },
+    { "narration": "A girl made of light held every lost memory. Take them back, she said, and it will hurt. True, said Bosun, the clockwork heron." },
+    { "narration": "One. Two. Three. Ila opened her coat, always too big for her. It was just right for two.", "sfx": [{ "word": "two.", "sound": "a magic shimmer" }] },
+    { "narration": "It hurt. But this time, her mother was there to hold her. Up came the moon. Then the other one.", "sfx": [{ "word": "Up", "sound": "a bell chime" }] },
+    { "narration": "Everyone is home, said Ila. No, said Bosun. Somebody used to wind my key. Subscribe, and keep a light on each day for whoever is missing.", "sfx": [{ "word": "wind", "sound": "a clock ticking" }] }
+  ]
+}
